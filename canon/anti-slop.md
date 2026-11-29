@@ -86,6 +86,8 @@ ce ține de AI GENERIC". Repeated for latoma.ro on 24 Oct 2026.
   them from a CDN.**
 - **Premium sites:** a foundry font, or a free font outside these lists, with the reason written
   down. Of 17 premium sites measured on 8 Nov 2026, none used a free Google font as its main face.
+- **The only approved font exception:** PT Performance Lab keeps Schibsted Grotesk + Geist (Geist
+  Mono only for years and codes), chosen on 28 Sep 2026 and kept by the owner on 30 Nov 2026.
 - **Max 3 families** (display + body + one outlier). Four is slop.
 - **No italicized word inside an otherwise-upright heading** (`Built to <em>think</em>`) — one of
   the most reliable AI tells.

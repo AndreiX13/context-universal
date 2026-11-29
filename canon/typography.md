@@ -50,7 +50,8 @@ Weight and color do more work than size. Demote deliberately; one focal point pe
   Manrope, Plus Jakarta, Geist, Space Grotesk, Instrument Serif, Fraunces, Satoshi, General Sans,
   system-ui-only. See [`canon/anti-slop.md`](anti-slop.md).
 - **Premium sites:** a foundry font, or a free font outside these lists, with the reason written
-  down (owner, 8 Nov 2026).
+  down (owner, 8 Nov 2026). The only approved exception: PT Performance Lab keeps Schibsted Grotesk
+  + Geist (owner, 30 Nov 2026).
 - **Max 3 families** (display + body + one outlier).
 - **Embed brand fonts, never load from a CDN.** A dropped CDN must not silently downgrade a product
   to the generic system stack.
