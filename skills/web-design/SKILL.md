@@ -16,6 +16,15 @@ The differentiator: it insists on **structural variety**, not just visual variet
 
 > **Project canon.** The cross-cutting rules this skill enforces (anti-slop tells, motion, typography, color, copy) also live — deduplicated and authoritative — in the repo's `canon/` directory. When this skill and `canon/` disagree, `canon/` wins. This skill adds the marketing-page-specific structure (macrostructures, component archetypes, genres, themes) on top of that shared floor.
 
+> **Owner overrides (29 Nov 2026).** For the owner's projects this skill is a **checklist, not a
+> source of style.** Don't pick a theme, genre or macrostructure from its catalogue to invent a page:
+> every section starts from a measured real reference
+> ([`canon/references.md`](../../canon/references.md)), rebuilt faithfully in structure and measured
+> proportions, with the reference shown next to the result; a section without a reference doesn't
+> ship (owner rules, 7–8 and 15 Nov 2026). Use the slop gates and `audit` to check the result. Also
+> overriding this skill: no eyebrows or section tags at all, no thin lines, the extended banned-font
+> list, nothing invented ([`canon/anti-slop.md`](../../canon/anti-slop.md)).
+
 ---
 
 ## How to use this skill

@@ -56,8 +56,8 @@ Review through each lens **independently** — one concern at a time, so finding
 - One hue across surfaces shifting only lightness, or different hues fragmenting the space? Does the palette feel like it came from the product's world?
 
 **Lens C · Surfaces & depth**
-- Elevation steps whisper-quiet (a few percent), or dramatic jumps? Borders low-opacity and findable-not-loud, or harsh 1px solid gray?
-- One depth strategy committed, or mixed (borders + heavy shadows ad hoc)? Sidebar same-canvas + border, or a different-colored "sidebar world"?
+- Elevation steps whisper-quiet (a few percent), or dramatic jumps? Any border or divider doing the work of space? (Thin lines are banned by owner rule; only the exceptions in `canon/anti-slop.md` stay.)
+- One depth strategy committed, or mixed (borders + heavy shadows ad hoc)? Sidebar on the same canvas, set apart by space or a surface step, or a different-colored "sidebar world"?
 - Nested radii concentric (`outer = inner + padding`)? Squint with borders mentally removed — is structure still perceptible through surface alone?
 
 **Lens D · Composition & rhythm**
@@ -116,7 +116,7 @@ Do not approve because it renders and aligns. To pass:
 - a clear focal point and readable hierarchy (survives the squint test)
 - typography with real size + weight + color hierarchy, not defaulted fonts or size-only tiers
 - restrained, meaningful color (one accent, ~60/30/10, motivated)
-- subtle layering — quiet elevation, findable-not-harsh borders, one committed depth strategy
+- subtle layering — quiet elevation, structure from space and surface steps, one committed depth strategy
 - composition with rhythm, and proportions that state relationships
 - complete states, adequate polish, purposeful sub-300ms motion
 - reuses the project's components/system and accessible primitives — no hand-rolled control that a primitive should own

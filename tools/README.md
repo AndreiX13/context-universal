@@ -27,3 +27,29 @@ python tools/verifica-diacritice.py <fonts-directory>
 ```
 
 Exits non-zero if any glyph is missing — CI-friendly. Run it whenever a brand font changes.
+
+## `verifica-slop.mjs` **[RO]**
+
+Counts the AI tells that can be counted in a project's sources, against the owner's rules in
+`canon/anti-slop.md`, `canon/copy.md` and `canon/interaction.md`. Zero dependencies (Node 18+).
+Run it before any visual delivery (directive 10).
+
+```bash
+node tools/verifica-slop.mjs <folder|file> [...]     # grouped report, 5 cases per rule
+node tools/verifica-slop.mjs <folder> --toate          # every case
+node tools/verifica-slop.mjs <folder> --json           # machine-readable
+```
+
+Rules: `liniuta-lunga`, `linii`, `majuscule-rarite`, `punct-median`, `font-interzis`, `font-cdn`,
+`degrade`, `text-in-degrade`, `umbra-lata`, `date-inventate`, `emoji`, `cursiv-in-titlu`,
+`transition-all`, `formule-ai`. Form fields, focus rings and forced-colours blocks are not counted
+as lines. Exit `0` clean, `1` with findings, `2` on a usage error. The report is grouped: a count
+is not a task list (directive 6).
+
+An exception the owner approved goes in `.verifica-slop-permis` at the root of the checked folder,
+one per line: `<rule> <part-of-path> <reason and date>` (`*` for every rule), or on the line itself
+with a comment containing `verifica-slop: permis <reason>`. A scrim over a photograph, kept for
+legibility, is marked that way.
+
+What it can't see: structure, the photograph, hierarchy, proportions against the reference. Those are
+judged on a screenshot, next to the reference.

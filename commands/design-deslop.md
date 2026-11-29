@@ -33,7 +33,7 @@ Now read what the branch changed and fix the concrete tells. Stay in the diff; t
 
 **Typography** — system/Inter default where a direction exists → the chosen face · size-only hierarchy → add weight + color · slack tracking on large headings → tighten · updating numbers proportional → `tabular-nums`.
 
-**Surfaces & depth** — harsh 1px solid borders → low-opacity rgba or a shadow · dramatic elevation jumps → a few percent lightness per step · sidebar a different color → same canvas + subtle border · mixed depth strategies → pick one · same radius on nested parent/child → concentric (`outer = inner + padding`).
+**Surfaces & depth** — 1px borders or dividers used as structure → space or a surface step (thin lines are banned by owner rule; exceptions in `canon/anti-slop.md`) · dramatic elevation jumps → a few percent lightness per step · sidebar a different color → same canvas, set apart by space or one surface step · mixed depth strategies → pick one · same radius on nested parent/child → concentric (`outer = inner + padding`).
 
 **States & motion** — missing interaction states (hover/focus/active/disabled) → add them, the fastest tell of unfinished UI · `transition: all` → exact properties · `ease-in`/default easing → custom ease-out under 300ms · no press feedback → `scale(0.97)` on `:active` · animation on a keyboard-repeated action → remove · hit areas under 44×44px (40 min) → extend. *(A wholly-absent empty/loading/error state is build work, not a surgical cleanup — note it and leave it to `/interface-design:design-review`.)*
 

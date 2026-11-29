@@ -7,6 +7,9 @@
 
 ## The grid
 
+- **A measured reference wins over this grid.** When a section is rebuilt from a real reference,
+  its computed values are kept as measured, even off the grid; the grid is for what has no
+  reference value. See [`canon/references.md`](references.md). Owner rule, 8 and 23 Nov 2026.
 - **Base unit = 4px. Space in multiples of 4, prefer multiples of 8.**
   `4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96`. No `13px`, no `27px`, no `hero padding: 70px`.
 - Expose it as tokens and use them by name — never inline arbitrary pixel gaps:
@@ -25,14 +28,15 @@
 
 - A label and its value are ONE unit — small gap between them, larger gap to the next pair. Getting
   this backward (equal gaps everywhere) is why a layout feels like undifferentiated soup.
-- Group by a step change in spacing, not by drawing a box around everything. A hairline divider or a
-  bigger gap beats another border. (Boxing every group is the "equal boxes" AI tell — see
-  [`canon/anti-slop.md`](anti-slop.md).)
+- Group by a step change in spacing, not by drawing a box around everything. A bigger gap or a
+  background step does the job; a divider line does not (thin lines are banned by owner rule, see
+  [`canon/anti-slop.md`](anti-slop.md#no-thin-lines-owner-rule)). Boxing every group is the "equal
+  boxes" AI tell.
 - The gap *inside* a group must be visibly smaller than the gap *between* groups. If they're equal,
   there are no groups.
 - **Watch the affordance trap:** removing a box to reduce clutter can leave a "dead gap" that loses
-  the relationship. Replace the box's job (grouping) with proximity + a divider, or fold helper text
-  into the field — don't just delete the container.
+  the relationship. Replace the box's job (grouping) with proximity and a background step, or fold
+  helper text into the field. Don't just delete the container.
 
 ## Whitespace is structure, not leftover
 

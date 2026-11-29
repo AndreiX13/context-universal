@@ -19,6 +19,10 @@ Weight and color do more work than size. Demote deliberately; one focal point pe
 
 ## Scale
 
+- **A measured reference wins over this scale.** When a section is rebuilt from a real reference,
+  keep its measured sizes, even when two steps are closer than 1.25. Example approved by the owner on
+  23 Nov 2026 ("Da, A"): the Pappers cards on depuneri.ro, label 14px grey `#505661`, value 15px at
+  weight 400, title 18/28. See [`canon/references.md`](references.md).
 - Type scale is a **ratio**, not by-feel. Dense UI `1.2`, product `1.25`, expressive `1.333`.
 - **Minimum 1.25 between steps.** A worked product scale at 14px / 1.25:
   `caption 11 · body 14 · h4 16 · h3 18 · h2 22 · h1 28 · display 44+`.
@@ -43,12 +47,16 @@ Weight and color do more work than size. Demote deliberately; one focal point pe
 ## Fonts
 
 - **Banned as brand/identity fonts:** Inter, Roboto, Open Sans, Lato, Poppins, Montserrat, DM Sans,
-  Manrope, Plus Jakarta, system-ui-only. See [`canon/anti-slop.md`](anti-slop.md).
+  Manrope, Plus Jakarta, Geist, Space Grotesk, Instrument Serif, Fraunces, Satoshi, General Sans,
+  system-ui-only. See [`canon/anti-slop.md`](anti-slop.md).
+- **Premium sites:** a foundry font, or a free font outside these lists, with the reason written
+  down (owner, 8 Nov 2026).
 - **Max 3 families** (display + body + one outlier).
 - **Embed brand fonts, never load from a CDN.** A dropped CDN must not silently downgrade a product
   to the generic system stack.
 - **`tabular-nums`** mandatory on any changing number (money, counts, timers, tables) so digits
-  don't jitter. Mono (e.g. IBM Plex Mono / Geist Mono) for metadata and code.
+  don't jitter. Mono (e.g. IBM Plex Mono) for metadata and code; not Geist Mono, which is on the
+  banned list with Geist.
 - Respect the user's OS text-size setting — size type in relative units, not hard px, for
   user-facing body copy.
 
@@ -57,6 +65,15 @@ Weight and color do more work than size. Demote deliberately; one focal point pe
 - Display: **Bricolage Grotesque** · UI/text: **Atkinson Hyperlegible Next** · mono: **IBM Plex Mono**.
 - Bricolage at 24px+ needs `-0.02em` computed from the style's size (Material 3's `letterSpacing: 0`
   left it looking spaced out).
+
+## Documents **[owner rule]**
+
+Offers, contracts, estimates, sheets, letters, guides and price lists (PDF, Word, Excel), including
+the files our platforms generate for clients: **Times New Roman, black text (`#000000`)**, headings,
+tables, header and footer included. Contract text 11pt; dense PDFs 10–10.5pt; tables 9–10pt. Logos,
+watermarks and chart bars are not text and keep their colour. Websites, posts and emails follow their
+own rules. Owner rule, 20 Nov 2026 ("de acum înainte, toate documentele să fie scrise cu Times New
+Roman, scris negru").
 
 ## Romanian diacritics **[RO]**
 
