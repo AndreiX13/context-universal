@@ -12,6 +12,14 @@ Build product interfaces with the craft of a top design team — Linear, Vercel,
 
 > **Project canon.** Motion, typography, color, spacing (8pt), anti-slop, and copy rules are deduplicated and authoritative in the repo's `canon/` directory. This skill applies them to product UI; where they disagree, `canon/` wins.
 
+> **Owner overrides (29 Nov 2026).** This skill predates the owner's rules; where it says otherwise,
+> these win: no borders, dividers or 1px rings as structure (only the exceptions named in
+> [`canon/anti-slop.md`](../../canon/anti-slop.md#no-thin-lines-owner-rule)); depth by surface steps
+> or tight shadows; the visual direction comes from a measured real reference
+> ([`canon/references.md`](../../canon/references.md)), never from the model's own taste; nothing
+> invented on screen (data, names, photos); interaction rules in
+> [`canon/interaction.md`](../../canon/interaction.md).
+
 ## Scope
 
 **Use for:** Dashboards, admin panels, SaaS apps, tools, settings pages, data interfaces.
@@ -140,11 +148,11 @@ Regardless of direction, this applies to everything. You should *barely notice t
 
 **Surface elevation.** Surfaces stack: a dropdown sits above a card sits above the page. Build a numbered system — base, then increasing levels. Each jump is only a few percentage points of lightness — e.g. dark mode base → +7% → +9% → +12%; light mode stays light and adds shadow instead. You can barely see one step in isolation, but stacked, the hierarchy emerges. Whisper-quiet shifts you feel rather than see.
 
-- **Sidebars:** same background as canvas, not a different color. Different colors fragment the space into "sidebar world" and "content world." A subtle border is enough.
+- **Sidebars:** same background as canvas, not a different color. Different colors fragment the space into "sidebar world" and "content world." Space or one surface step sets it apart, not a border (owner rule).
 - **Dropdowns/popovers:** one level above their parent surface, or they blend in and layering is lost.
 - **Inputs:** slightly *darker* than surroundings, not lighter. Inputs are inset — they receive content. A darker fill signals "type here" without heavy borders.
 
-**Borders.** Should disappear when you're not looking for them, but be findable when you need structure. Low-opacity rgba blends with the background and defines an edge without demanding attention; solid hex borders look harsh by comparison. Dark mode lives around `rgba(255,255,255,0.06–0.12)`, light mode slightly higher. Build a progression — standard, softer separation, emphasis, focus-ring — and match intensity to the importance of the boundary.
+**Borders.** Not used as structure in the owner's projects (thin lines are banned, 11 Oct 2026; exceptions in `canon/anti-slop.md`). What stays: the focus ring and the visible boundary of a form field (a darker fill or an outline with 3:1 contrast, WCAG 1.4.11).
 
 **The squint test:** blur your eyes at the interface. You should still perceive hierarchy — what's above what, where sections divide — but nothing should jump out. No harsh lines, no jarring shifts. Just quiet structure. Get this wrong and nothing else matters.
 
@@ -166,7 +174,7 @@ Every product exists in a world, and that world has colors. Before reaching for 
 Intent:     [who is this human, what must they do, how should it feel]
 Hierarchy:  [the focal element, and how it wins — size / weight / contrast / space]
 Palette:    [colors from your exploration — and WHY they fit this world]
-Depth:      [borders / subtle shadows / layered — and WHY it fits the intent]
+Depth:      [surface shifts / subtle shadows / layered — and WHY it fits the intent]
 Surfaces:   [your elevation scale — and WHY this temperature]
 Typography: [typeface + the size/weight/color levers — and WHY]
 Spacing:    [base unit + chosen density]
@@ -206,7 +214,7 @@ The token, spacing, and depth architecture beneath every craft decision.
 - **Depth — choose ONE and commit.** Borders-only (clean, technical, dense tools) · subtle shadows (approachable) · layered shadows (premium, dimensional) · surface-color shifts (tints, no shadows). Don't mix strategies.
 - **Border radius — a scale.** Small for inputs/buttons, medium for cards, large for modals. Don't mix sharp and soft randomly.
 - **Control tokens.** Inputs/selects/checkboxes get dedicated background, border, and focus tokens — don't reuse surface tokens, so you can tune controls independently. Native `<select>`/`<input type="date">` can't be styled — compose a headless primitive instead of hand-rolling one (see "Use What Exists").
-- **Dark mode.** Shadows are weak on dark — lean on borders. Desaturate semantic colors slightly. Same hierarchy system, inverted values. Keep one hue; shift only lightness across surfaces.
+- **Dark mode.** Shadows are weak on dark: lean on surface steps, not borders. Desaturate semantic colors slightly. Same hierarchy system, inverted values. Keep one hue; shift only lightness across surfaces.
 
 ---
 
@@ -221,7 +229,7 @@ A hundred small details compound into "feels great." These are the highest-lever
 - **Optical alignment.** When geometric centering looks off, fix it optically — icon-side padding ≈ text-side − 2px; nudge play triangles ~2px right.
 - **States are not optional.** Every interactive element needs default, hover, active, focus, disabled. Data needs loading, empty, error. Missing states feel broken — they're the fastest tell of an unfinished interface.
 - **Hit areas — 44×44px (WCAG), 40 at minimum.** If the visible control is smaller (a 20px checkbox), extend with a pseudo-element. Never let two hit areas overlap.
-- **Shadows over borders for elevation.** For cards/buttons/containers that lift, prefer a layered transparent `box-shadow` (it adapts to any background); keep real borders for dividers and input outlines. Light-mode lift stacks three layers — a 1px ring + two soft depths, e.g. `0 0 0 1px rgba(0,0,0,.06), 0 1px 2px -1px rgba(0,0,0,.06), 0 2px 4px rgba(0,0,0,.04)`; dark mode collapses to a single ring `0 0 0 1px rgba(255,255,255,.08)` (depth shadows don't read on dark).
+- **Shadows over borders for elevation.** For cards/buttons/containers that lift, prefer a layered transparent `box-shadow` (it adapts to any background); no divider lines (owner rule). Light-mode lift uses two soft depths without the 1px ring, e.g. `0 1px 2px -1px rgba(0,0,0,.06), 0 2px 4px rgba(0,0,0,.04)`; on dark, use a surface step (depth shadows don't read on dark).
 - **Text wrapping.** `text-wrap: balance` on headings; `text-wrap: pretty` on body/captions to kill orphans.
 - **Font smoothing.** `-webkit-font-smoothing: antialiased` on the root (macOS renders heavy otherwise).
 - **Image outlines.** 1px inset outline, pure `rgba(0,0,0,0.1)` light / `rgba(255,255,255,0.1)` dark — never a tinted near-black/white (reads as dirt on the edge).

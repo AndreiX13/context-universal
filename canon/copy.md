@@ -31,8 +31,9 @@ Delight, Magical.* ("Seamless" has no antonym — it signals non-specificity.)
 ## Honest copy — no fabricated proof
 
 Invented numbers are slop the moment they're written: *"+47% conversion," "trusted by 50,000+
-teams," "10× faster," "5-star rated."* Use a **real** figure or an em-dash placeholder plus
-"*metric to confirm*." Never fabricate testimonials, logos, or counts. On public-source / scraped
+teams," "10× faster," "5-star rated."* Use a **real** figure with its source and date, or a visible
+gap (`[de completat: sursa]`) and a question to the owner. Never fabricate testimonials, logos, or
+counts. Owner rule, 22–23 Nov 2026: "niciodată nu mergem pe presupuneri". On public-source / scraped
 data, show **signals with source + date, never categorical verdicts.**
 
 ## Microcopy & errors
@@ -55,6 +56,29 @@ data, show **signals with source + date, never categorical verdicts.**
   - Verify: `grep -c '—' file` should return 0 (or single digits with a reason).
   - **[RO]** In Romanian prose the em-dash reads even more artificial — hold the line at zero. This
     rule applies to this repo's own docs, not just product copy.
+
+## Romanian tells the owner has rejected **[RO]**
+
+Collected from the owner's own rejections, with the date where one was recorded. One tell proves little; a cluster, or
+the same device repeated, is the signal (the idea comes from taste-skill's `copy-tells.md`, MIT).
+
+- **Formula openings:** „Iată…”, „Știați că…?”, rhetorical questions, triads (three adjectives or
+  three parallel clauses), the dramatic dash. Posts, 11 Oct 2026.
+- **Labels with a middle dot** as decoration (`INVESTIGAȚIE DEPUNERI · …`). Posts, 28–29 Sep 2026.
+- **Places by compass point** instead of by name („în nordul…”): „sună generic AI”. Posts,
+  13 Nov 2026.
+- **Sensation metaphors** („se topește în gură”, „crusta cedează”) and explaining how the product is
+  made. Product copy, 16 Nov 2026.
+- **Foreign words dropped in to sound upmarket** (French words on a pastry page). 11–13 Nov 2026.
+- **Verb forms that make the reader hesitate** („Se umplu de mână”: umple or umplu?). Use a
+  participle or a noun („umplut de mână”). 16 Nov 2026.
+- **The same word in the headline and in the small line**, and the same formula in consecutive
+  posts. 11 and 27 Nov 2026.
+- **Aphorisms and poetic one-liners** in place of a fact (short title with a full stop, then a poetic
+  line). Websites, 7 Nov 2026.
+- **Promises the product can't keep** (a feature the site doesn't have). Posts.
+- **Lines that carry no information** for the reader: "would a serious newsroom put this on its
+  cover?" If not, cut it.
 
 ## Voice
 

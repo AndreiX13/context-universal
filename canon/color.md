@@ -11,7 +11,9 @@
 
 ## Neutrals
 
-- **No pure `#000` / `#fff`.** They read flat and synthetic.
+- **No pure `#000` / `#fff` on screens.** They read flat and synthetic. Exceptions: documents
+  (Times New Roman, black text, owner rule 20 Nov 2026), a measured reference that uses them, and a
+  deliberate owner choice.
 - **Tint every neutral toward the anchor hue** (minimum ~0.005 chroma). Warm neutrals by default;
   cold greys only when the product is deliberately clinical.
 - Text has four levels, not two: primary · secondary · tertiary · muted.
@@ -20,27 +22,27 @@
 
 Choose a single depth language for the whole surface:
 
-1. **Borders only** — hairline `1px` low-opacity dividers.
-2. **Subtle shadows** — tight, short-offset.
-3. **Layered shadows** — the elevation recipe below.
-4. **Surface-color shifts** — each level a few % lighter.
+1. **Surface-color shifts** (the default): each level a few % lighter or darker.
+2. **Subtle shadows:** tight, short-offset.
+3. **Layered shadows:** the elevation recipe below.
 
-Never combine two. Mixing is a top generated-UI tell.
+Never combine two. Mixing is a top generated-UI tell. **Borders are not a depth strategy here:** thin
+lines are banned by owner rule (11 Oct 2026); the rule and its only exceptions are in
+[`canon/anti-slop.md`](anti-slop.md#no-thin-lines-owner-rule).
 
-- **Borders:** low-opacity rgba, not solid hex. `rgba(255,255,255,0.06–0.12)` on dark,
-  `rgba(0,0,0,0.06–0.12)` on light. A hairline border usually beats a wide-blur shadow.
 - **Surface elevation:** each step only a few % lightness. Dark: base → +7% → +9% → +12%.
-  Sidebars are the **same canvas + a border**, not a different color. Inputs sit slightly *darker*
-  (inset). Dropdowns one level above their parent.
-- **Elevation shadow recipe** (when you choose layered shadows):
+  Sidebars are the **same canvas**, set apart by space or one surface step, not by a border or a
+  different hue. Inputs sit slightly *darker* (inset). Dropdowns one level above their parent.
+- **Elevation shadow recipe** (when you choose layered shadows), without the `0 0 0 1px` ring the
+  source repos add, because a 1px ring is a line:
   ```css
-  /* light */ box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 1px 2px -1px rgba(0,0,0,.06), 0 2px 4px rgba(0,0,0,.04);
-  /* dark  */ box-shadow: 0 0 0 1px rgba(255,255,255,.08);   /* collapses to a single ring */
+  /* light */ box-shadow: 0 1px 2px -1px rgba(0,0,0,.06), 0 2px 4px rgba(0,0,0,.04);
+  /* dark  */ /* shadows barely read on dark: use one surface step instead */
   ```
 
 ## Dark mode
 
-- Lean on **borders**, not shadows (shadows barely read on dark).
+- Lean on **surface steps**, not shadows (shadows barely read on dark) and not borders.
 - **Desaturate semantic colors** — full-chroma red/green vibrate on dark. Shift lightness, not hue.
 - Warm-not-white body text on near-black (`#e8ddd3`-ish over `#0a0a0a`), never `#fff` on `#000`.
 - No flat-black + neon glow; no purple/blue AI glow.

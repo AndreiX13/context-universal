@@ -50,6 +50,14 @@ These are not style preferences. They override the urge to produce fast, generic
    out: a second, independent count compared line by line, every difference resolved on the drawing,
    and the same figures in every document. See [`canon/quantities.md`](canon/quantities.md). Owner
    rule, 22–23 Nov 2026.
+10. **Zero AI slop, checked, and kept current.** Owner, 29 Nov 2026: "Vreau să fim la zi cu
+    tendințele din UI UX. Vreau să nu avem nici măcar 1% ai slop în proiecte." Before any visual
+    delivery, run `node tools/verifica-slop.mjs <folder>`: what it can count comes out at zero, and an
+    exception exists only if the owner approved it (written in `.verifica-slop-permis` with the reason
+    and the date). What it can't count is judged on a screenshot by the owner. Owner rules beat the
+    source repos, and canon writes them with their dates. A trend is never a rule: a new real site
+    enters [`canon/references.md`](canon/references.md) after it is measured, and the vetted sources
+    are checked once a month ([`docs/sources-watch.md`](docs/sources-watch.md)).
 
 ---
 
@@ -60,13 +68,15 @@ disagrees with canon, **canon wins.**
 
 | File | Governs |
 |---|---|
-| [`canon/anti-slop.md`](canon/anti-slop.md) | The "made not generated" bar; the tell catalog + self-checks |
+| [`canon/references.md`](canon/references.md) | How a design is made: a measured real reference per section; the vetted and the excluded sources |
+| [`canon/anti-slop.md`](canon/anti-slop.md) | The "made not generated" bar; the tell catalog, the no-lines rule and its exceptions, self-checks |
 | [`canon/motion.md`](canon/motion.md) | Easing, curves, durations, press feedback, reduced motion |
 | [`canon/typography.md`](canon/typography.md) | Hierarchy, scale, 11px floor, tracking, fonts, diacritics |
 | [`canon/color.md`](canon/color.md) | OKLCH, 60/30/10, neutrals, depth strategy, dark mode, semantics |
 | [`canon/spacing-8pt.md`](canon/spacing-8pt.md) | 8pt grid, proximity, whitespace, radius, hit targets |
 | [`canon/copy.md`](canon/copy.md) | Clear-before-clever, banned openings, errors, em-dash rule |
 | [`canon/honesty.md`](canon/honesty.md) | State = mark + text; signals not verdicts; no dead controls |
+| [`canon/interaction.md`](canon/interaction.md) | Forms, focus, targets, states, feedback, Romanian number and date formats |
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
@@ -76,13 +86,17 @@ published artifacts follow the same grid, motion, and anti-slop rules.
 
 ## Design router
 
-Classify the surface first, then load the specialist. **Both paths then obey `canon/`.**
+**Start from the reference, every time** ([`canon/references.md`](canon/references.md)): one measured
+real reference per section, shown next to the result. The skills below help build and check; they
+are never the source of the look (owner rules, 15 and 29 Nov 2026).
 
-- **Product / application UI** — dashboards, admin, settings, tables, data, tools →
-  [`skills/interface-design`](skills/interface-design/SKILL.md)
-- **Marketing / landing / brand pages** — heroes, feature pages, sites →
-  [`skills/web-design`](skills/web-design/SKILL.md)
-- **Review / cleanup** — `/design-review` (strict craft review), `/design-deslop` (strip AI tells).
+- **Product / application UI** (dashboards, admin, settings, tables, data, tools):
+  [`skills/interface-design`](skills/interface-design/SKILL.md) for the craft process.
+- **Marketing / landing / brand pages** (heroes, feature pages, sites):
+  [`skills/web-design`](skills/web-design/SKILL.md) as a **checklist** (slop gates, `audit`). Don't
+  pick a theme, genre or macrostructure from its catalogue.
+- **Review / cleanup:** `node tools/verifica-slop.mjs`, then `/design-review` (strict craft review)
+  and `/design-deslop` (strip AI tells).
 
 Do **not** let the maximalist marketing aesthetics bleed into everyday product UI, or vice-versa.
 

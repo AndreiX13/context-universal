@@ -15,6 +15,9 @@ vendored material. Full license texts of every vendored source are in
 | `skills/android-reverse-engineering`, `commands/decompile` | android-reverse-engineering-skill — Simone Avogadro | **Apache-2.0** | path flattened for Windows; broad `trigger:` folded into description; scope = specialized |
 | `tools/verifica-diacritice.py`; the RO rules in `canon/*` (`honesty`, brand locks, diacritics, em-dash) | standard-design — repo owner | owner's own | the owner's studio standard; used directly and as the basis for canon |
 | `docs/flutter-best-practices.md` | distilled from awesome-flutter — Solido | **CC0** | re-written distillation, not the list itself |
+| `canon/interaction.md` (distilled, re-written) | web-interface-guidelines (Vercel); ui-ux-pro-max-skill `ux-guidelines.csv`, Critical and High rows (Next Level Builder) | **MIT**; **MIT** | re-written rules, no file vendored; read 29 Nov 2026 |
+| `canon/references.md` (values cited) | govuk-frontend (Government Digital Service, Crown copyright) | **MIT** | type and spacing values cited from `src/govuk/settings/`; no file vendored |
+| `canon/copy.md`, the "count the tells, a cluster is the signal" idea | taste-skill `references/copy-tells.md` (Leon, Leonxlnx) | **MIT** | idea only; the Romanian list comes from the owner's own rejections |
 
 ## The `canon/` directory
 
