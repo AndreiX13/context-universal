@@ -26,6 +26,7 @@ Any visual or written deliverable answers to these; when a skill or habit disagr
 - spacing, 8pt grid, proximity, whitespace → `__CU_ROOT__/canon/spacing-8pt.md`
 - microcopy, marketing copy, errors, em-dash → `__CU_ROOT__/canon/copy.md`
 - state display, signals-not-verdicts, no dead controls → `__CU_ROOT__/canon/honesty.md`
+- a verifiable source next to every claim (owner rule, 6 Dec 2026) → `__CU_ROOT__/canon/sources.md`
 
 ## Design router
 Classify the surface, then load the specialist from `__CU_ROOT__/skills/`; both then obey canon.
