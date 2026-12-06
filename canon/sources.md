@@ -41,6 +41,14 @@ Something the owner can open and check on his own, without asking how it was fou
   "the supplier page shows no price"). Never fill the gap with a quiet estimate.
 - An estimate that can't be avoided is written as an estimate, with who confirms it.
 
+## Documents that leave the company
+
+Owner decision, 6 Dec 2026: in a document for a client or a third party (an offer, a contract, an
+estimate), only public sources stay in the document: the law article, the public notice number, the
+manufacturer's data sheet. The internal ones (file paths, internal notes, database reads) go to a
+source sheet kept alongside the document, in the internal folder. Every claim still has its source;
+the reader of the document sees the public ones.
+
 ## Self-check before anything is sent
 
 Read the answer or the document one claim at a time: does each one have its source beside it, and
