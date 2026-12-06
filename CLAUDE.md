@@ -58,6 +58,14 @@ These are not style preferences. They override the urge to produce fast, generic
     source repos, and canon writes them with their dates. A trend is never a rule: a new real site
     enters [`canon/references.md`](canon/references.md) after it is measured, and the vetted sources
     are checked once a month ([`docs/sources-watch.md`](docs/sources-watch.md)).
+11. **A verifiable source next to every claim.** Owner, 6 Dec 2026: "atunci când cer ceva, vreau surse
+    verificabile lângă fiecare afirmație" (when I ask for something, I want verifiable sources next to
+    every claim). In every answer, document, proposal and note made for the owner, each claim has its
+    source beside it, not in a list at the end: the link with the date read, the file path with page
+    or line, the commit or pull request, the query or route with the time it was run, the owner's
+    message quoted with its date, or the formula and inputs of a calculation. Memory, an earlier summary, another AI's answer and search snippets are not sources.
+    What has no source is marked "unverified", with the reason, next to the claim. See
+    [`canon/sources.md`](canon/sources.md).
 
 ---
 
@@ -78,6 +86,7 @@ disagrees with canon, **canon wins.**
 | [`canon/honesty.md`](canon/honesty.md) | State = mark + text; signals not verdicts; no dead controls |
 | [`canon/interaction.md`](canon/interaction.md) | Forms, focus, targets, states, feedback, Romanian number and date formats |
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
+| [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.
