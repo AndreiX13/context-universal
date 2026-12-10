@@ -66,6 +66,20 @@ These are not style preferences. They override the urge to produce fast, generic
     message quoted with its date, or the formula and inputs of a calculation. Memory, an earlier summary, another AI's answer and search snippets are not sources.
     What has no source is marked "unverified", with the reason, next to the claim. See
     [`canon/sources.md`](canon/sources.md).
+12. **Every document: check whether it has expired, unasked.** Owner, 10 Dec 2026: "Când trimit
+    niște documente, de fiecare dată să fii atent dacă expiră/sunt expirate, chiar dacă nu cer eu"
+    (whenever I send documents, check every time whether they expire or have expired, even if I
+    don't ask). It applies to any document the owner sends or a task uses: permits, authorisations,
+    certificates, attestations, IDs and passports, insurance policies, registry and tax certificates,
+    planning certificates, offers and price lists with a validity period. Check it before anything
+    else, even when the task is only to translate, copy or file the document. Read the expiry date on
+    the document. When none is printed, find the term in the law or from the issuer and cite it, and
+    if it can't be found write "validity not shown on the document, to be checked". Compare with
+    today's date (computed, not recalled) and with the date the document will be used (a tender
+    deadline, a filing, a site start). Say it first: expired since X, valid until X (N days left),
+    expires before it is used, or validity unknown. Like every new rule, it applies backwards to the
+    documents in work in progress. Why: a work permit was translated without anyone noticing that it
+    had expired; the permit itself prints no expiry date.
 
 ---
 
