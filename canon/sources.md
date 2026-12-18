@@ -43,11 +43,14 @@ Something the owner can open and check on his own, without asking how it was fou
 
 ## Documents that leave the company
 
-Owner decision, 6 Dec 2026: in a document for a client or a third party (an offer, a contract, an
-estimate), only public sources stay in the document: the law article, the public notice number, the
-manufacturer's data sheet. The internal ones (file paths, internal notes, database reads) go to a
-source sheet kept alongside the document, in the internal folder. Every claim still has its source;
-the reader of the document sees the public ones.
+Owner decision, 18 Dec 2026: a document for a client or a third party (an offer, a proposal, a
+contract, an estimate) carries no sources: no source list at the end and no numbered references.
+Every source, public ones included, goes to the source sheet kept alongside the document, in the
+internal folder. Every claim still has its source; the owner sees all of them there. The text may
+still name a law when that is part of what it says ("art. 210 of Law 98/2016").
+
+Replaced: 6 Dec 2026, public sources (law article, notice number, data sheet) stayed in the document
+and only the internal ones went to the source sheet.
 
 ## Self-check before anything is sent
 
