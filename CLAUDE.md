@@ -80,6 +80,20 @@ These are not style preferences. They override the urge to produce fast, generic
     expires before it is used, or validity unknown. Like every new rule, it applies backwards to the
     documents in work in progress. Why: a work permit was translated without anyone noticing that it
     had expired; the permit itself prints no expiry date.
+13. **Social posts: research before writing, and no signature line at the end.** Owner, 22 Dec 2026:
+    "Nu vreau să ne semnăm cu carmangeria ... la final" (I don't want us to sign off with the shop's
+    name at the end) and "vreau să avem research-ul făcut" (I want the research done). Asked what
+    applies to every project, the owner chose these two points. (a) The story, custom, figure or case
+    a post description stands on already exists in the project's research file, with its source and
+    page beside it (directive 11), before the text is written. What is not in the research does not go
+    into the description, and an emotional link to today is written as our thought, never as a fact.
+    (b) The description never ends with a signature line naming the company ("Carmangeria La Toma,
+    Târgu Jiu", "Echipa X"): the page already shows who posts. The call to action and the practical
+    line a project requires stay (depuneri.ro: the Alerte plan and "Linkul e în primul comentariu.").
+    Warm story-led descriptions and the closing red heart are La Toma's own voice, not this rule.
+    Like every new rule, it applies backwards to posts made but not yet scheduled. Why: a description
+    written first and checked later invented a shop practice ("a package tied with twine") that the
+    shop does not have.
 
 ---
 
