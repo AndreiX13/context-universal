@@ -106,8 +106,8 @@ These are not style preferences. They override the urge to produce fast, generic
     le facem, indiferent de proiect, ne trebuie un intro cu hook captivant si outro prin care sa zicem
     sa ne urmareasca" (every clip, whatever the project, needs a captivating hook at the start and an
     outro that asks people to follow us). The hook is a true, surprising statement (not a question) in
-    the first 5 seconds, on real footage, readable from frame 0. The outro asks for the follow and says
-    what the viewer gets and how often. In between, one sentence says what makes us different from the
+    the first 5 seconds, on real footage, readable from frame 0. The outro asks for the follow, says
+    what more the viewer gets and what they could miss (true FOMO), with no announced rhythm. In between, one sentence says what makes us different from the
     others, without naming them. Real footage comes before photos. See [`canon/video.md`](canon/video.md).
 
 ---

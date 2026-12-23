@@ -26,9 +26,11 @@
 3. **What makes us different**, in one sentence, in every clip that presents a product or a service. Say
    what we do, checked in the product or in its price page. No competitor names, no "the only one", no
    "the cheapest": we have not seen the inside of the others.
-4. **The outro, the last 4–6 seconds: "Urmărește-ne".** Said and written, with the reason next to it:
-   what the viewer gets and how often ("În fiecare săptămână, un clip despre licitații."). Promise only
-   the rhythm we keep.
+4. **The outro, the last 4–6 seconds: "Urmărește-ne".** Said and written, in the form
+   "Urmărește-ne pentru mai multe … despre <subiect>" (follow us for more … about the subject), plus a
+   true reason not to miss the next one ("Următoarea poate fi din domeniul tău."). No announced rhythm
+   ("every week"): it ties us down and gives nobody a reason to follow (owner, 23 Dec 2026: "trebuie sa
+   facem un FOMO", we need some FOMO). The fear must be true: no invented numbers, no false deadline.
    - The offer or the price comes before it, in its own scene. One request per screen.
    - Keep it neutral ("Urmărește-ne", not "Abonează-te" or "like and share"), so the same file works
      on every network.
