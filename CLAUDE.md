@@ -94,6 +94,14 @@ These are not style preferences. They override the urge to produce fast, generic
     Like every new rule, it applies backwards to posts made but not yet scheduled. Why: a description
     written first and checked later invented a shop practice ("a package tied with twine") that the
     shop does not have.
+14. **What one project teaches is written for all of them.** Owner, 23 Dec 2026: "Tot ce lucrăm, vreau
+    să notezi și universal, pentru că ne poate ajuta și la alte proiecte. Tot research-ul pe care îl
+    faci la un proiect poate fi util și pentru celelalte" (whatever we work on, note it universally
+    too; research done for one project can serve the others). When a task ends, split what was learned:
+    what is true only for that project stays in its notes; the method, the evidence and the lesson go
+    here, in the `canon/` file of that subject, with sources and the date read, in the same session.
+    Before starting research, look here and in the owner's research index first. This repository is
+    public: no client names, no internal figures, no addresses, no keys.
 
 ---
 
@@ -115,6 +123,7 @@ disagrees with canon, **canon wins.**
 | [`canon/interaction.md`](canon/interaction.md) | Forms, focus, targets, states, feedback, Romanian number and date formats |
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
+| [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.

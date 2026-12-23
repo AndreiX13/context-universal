@@ -37,6 +37,7 @@ wins. It applies to **any** visual output — app UI, slides, PDFs, diagrams, ar
 - **color** — OKLCH, 60/30/10, tinted neutrals, one depth strategy, dark mode
 - **spacing-8pt** — *newly authored*: the 8pt grid, proximity, whitespace, concentric radius
 - **copy** — clear-before-clever, banned openings, error structure, the em-dash rule
+- **emails** — one obstacle, one click, few reminders; what is proven and what isn't
 - **honesty** — state = mark + text; signals not verdicts; no dead controls (safety-product ethics)
 
 ## The skills

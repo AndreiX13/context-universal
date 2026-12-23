@@ -8,6 +8,9 @@ metadata:
 
 # Email Sequence Design
 
+> **Canon first:** [`canon/emails.md`](../../canon/emails.md) holds the owner's rules and the evidence. Where this
+> skill disagrees (sequence length, number of reminders, images), canon wins.
+
 You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and move people toward conversion.
 
 ## Initial Assessment
