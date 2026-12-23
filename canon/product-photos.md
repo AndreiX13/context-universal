@@ -21,7 +21,11 @@ The customer must see the real product. The generator changes what is around it,
    Because the prompt kept the angle, the two aligned with feature matching (SIFT, RANSAC homography, mean
    error 1 px at 2160 px wide). Keep the scene's own outline for the last few pixels so no halo appears,
    and match only the broad brightness, not the colours.
-   If the alignment is not clean, do not composite: stay with the generated image or ask for a new one.
+   When the generator has shifted the perspective a little, one homography is not enough (mean error 5 px on
+   the second scene). A smooth thin-plate spline through matched points brought it to 0.8 px. Optical flow
+   bent the top edge of the cake, where the surface has no detail to follow.
+   When the new background is as colourful as the product, take the mask from a neutral photo of it.
+   If the alignment is still not clean, do not composite: stay with the generated image or ask for a new one.
 6. **Zoom to 300% on every edge you touched.** Here, removing invented creases left a square grey notch at
    the end of the cleaned area. It was invisible at full size and missed by the first check.
 
