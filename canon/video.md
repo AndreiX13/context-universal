@@ -129,6 +129,26 @@ the rendered file.
 - An assistant cannot hear the clip. Before delivery, a local speech-to-text model transcribes the final mix
   without being given the script, and the result is compared word by word with the script. Numbers written in
   digits are expected differences; anything added, missing or repeated is a fault. The owner still listens.
+- Stillness is measured on the edges of objects (text, cards), not averaged over the frame: on a plain
+  background the average reports "still" while the shot moves, and hides a real stop behind a moving photo.
+  A scene that stops for more than 0.3 s gets a slow push-in of 1–2% per second.
+
+## Scheduling on TikTok and Shorts (pages read on 23 December 2026)
+
+- **YouTube:** a Short longer than one minute with an active copyright claim is blocked worldwide
+  (YouTube Help 15424877). Upload as private first, and keep a second mix without music ready.
+- **TikTok:** after scheduling, the caption, the clip and the time cannot be edited, only deleted and uploaded
+  again. The official pages disagree on how far ahead (10 or 30 days), so plan at most 10.
+- **TikTok:** promoting your own business requires the content disclosure setting, "Your brand". The pages
+  disagree on whether a generic generated voice needs the AI label; it stays on, because officially it does not
+  reduce reach, and it cannot be removed later.
+- **Music:** the TikTok commercial library may not be used outside TikTok. One file for every network needs
+  music licensed for all of them.
+- **Links** in comments and in Shorts descriptions are not clickable: "the link is in our profile".
+- **Posting times** rest on vendor correlations only. Pick fixed slots, read the numbers after 10 days, and let
+  the first four weeks be the baseline.
+- Each post is a folder: clip, clip without music, cover (the first frame), caption, title, first comment,
+  subtitles. The calendar page and the folders are generated from one list, so they cannot disagree.
 
 ## Before it leaves
 
