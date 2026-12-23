@@ -85,8 +85,50 @@ stays as it is.
 - **Cuts land on whole frames.** Background and text use the same rounded frame number; otherwise one of them
   changes a frame early and the viewer sees a flash. Check frames -2, -1, 0 and +1 around every cut in the
   rendered file.
+- **How the match is built** (approved by the owner on 23 Dec 2026, for every project). The object is drawn once
+  in its own size and flown between its place in the old scene and its place in the new one, both computed from
+  the scene's own camera, never typed by eye. The cut falls in the middle of the flight; the object is hidden in
+  both scenes while it flies. Two or three per clip, each with a meaning.
 - **What we do not know:** we found no study that measures whether transitions raise watch time in clips under
   90 seconds. They are a matter of clarity and craft; the published clips' own statistics decide.
+
+## Motion inside a scene
+
+> Owner, 23 Dec 2026, on the six proposals made after studying launch clips: "Da, poti face toate punctele
+> mentionate mai sus si sa tii cont de ele si pe viitor pentru alte proiecte" (yes, do all the points above, and
+> keep them in mind for other projects too).
+
+1. **Match cuts**, two or three per clip (above).
+2. **The ending stays alive.** The last seconds never stand still: the reason to follow changes in place, a
+   word at a time, and stops when the voice says it.
+3. **The camera goes where the voice is.** When the voice names a figure, the frame moves to that figure and the
+   rest goes slightly out of focus. The figure is complete at least one second before the cut.
+4. **Focus changes, like a lens.** A photo is sharp when it appears and leaves focus when the interface comes in
+   front of it.
+5. **Real footage instead of photos**, wherever a licensed clip exists.
+6. **Words light up with the voice** in the vertical version (below).
+
+A scene should not hold still for more than about half a second, except when a figure must be read. Measure it on
+the rendered file.
+
+## The vertical version (TikTok, Shorts, Reels)
+
+- **Rearranged, never cropped.** Same voice, same timing, same facts; every scene is laid out again for
+  1080×1920. Lists and timelines stand up, cards stack, the phone moves to the middle.
+- **The safe area**, measured on TikTok's own template (In-Feed, 23 Dec 2026): text between x 120 and 960,
+  y 240 and 1260; below y 840 the right side ends at 780, because of the buttons.
+- **The spoken text sits at the top**, in groups of at most 48 characters, broken at sentences, then at picture
+  cuts, never inside quotation marks. The whole group is visible from the start; each word changes colour when it
+  is said. Only the colour changes, the lines do not move.
+- **Zoomed interface lives inside a window** with rounded corners under the spoken text, so the camera can go in
+  without covering the words. No row may be cut in half by the edge of the window.
+- **Frame 0** has the complete hook, the exact figure and the brand mark. It is also the cover.
+
+## Listening without ears
+
+- An assistant cannot hear the clip. Before delivery, a local speech-to-text model transcribes the final mix
+  without being given the script, and the result is compared word by word with the script. Numbers written in
+  digits are expected differences; anything added, missing or repeated is a fault. The owner still listens.
 
 ## Before it leaves
 
