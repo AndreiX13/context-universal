@@ -102,6 +102,13 @@ These are not style preferences. They override the urge to produce fast, generic
     here, in the `canon/` file of that subject, with sources and the date read, in the same session.
     Before starting research, look here and in the owner's research index first. This repository is
     public: no client names, no internal figures, no addresses, no keys.
+15. **Every clip has a hook and ends with "Urmărește-ne".** Owner, 23 Dec 2026: "la clipurile pe care
+    le facem, indiferent de proiect, ne trebuie un intro cu hook captivant si outro prin care sa zicem
+    sa ne urmareasca" (every clip, whatever the project, needs a captivating hook at the start and an
+    outro that asks people to follow us). The hook is a true, surprising statement (not a question) in
+    the first 5 seconds, on real footage, readable from frame 0. The outro asks for the follow, says
+    what more the viewer gets and what they could miss (true FOMO), with no announced rhythm. In between, one sentence says what makes us different from the
+    others, without naming them. Real footage comes before photos. See [`canon/video.md`](canon/video.md).
 
 ---
 
@@ -124,6 +131,7 @@ disagrees with canon, **canon wins.**
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
+| [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.
