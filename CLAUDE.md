@@ -108,7 +108,10 @@ These are not style preferences. They override the urge to produce fast, generic
     outro that asks people to follow us). The hook is a true, surprising statement (not a question) in
     the first 5 seconds, on real footage, readable from frame 0. The outro asks for the follow, says
     what more the viewer gets and what they could miss (true FOMO), with no announced rhythm. In between, one sentence says what makes us different from the
-    others, without naming them. Real footage comes before photos. See [`canon/video.md`](canon/video.md).
+    others, without naming them. Real footage comes before photos. Six rules of motion (owner, 23 Dec 2026): match
+    cuts with a meaning, a living ending, the camera on what the voice says, focus that changes like a lens, real
+    footage, and a vertical version that is rearranged, not cropped, with words that light up as they are spoken.
+    See [`canon/video.md`](canon/video.md).
 
 ---
 
