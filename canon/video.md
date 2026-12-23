@@ -64,6 +64,30 @@ stays as it is.
 - A generated voice needs a licence for commercial use and the platform's AI label (Meta, TikTok).
 - Final level −14 LUFS, peak −1 dBTP; music 14–16 LU under the voice; at most 11 sound effects.
 
+- **A generated voice can leak the next line.** With text-to-speech that receives the following text as
+  context, a take sometimes ends with the first sound of the next line (found 23 Dec 2026: one "L" of
+  0.1 s, after 0.4 s of silence, heard as a stutter). Every take is checked at its end: a short sound
+  that touches the end of the file after at least 0.15 s of silence is cut, and the build stops if one is
+  left. Look at the end of every take, not only at the one that was reported.
+
+## Cuts and transitions
+
+- **The plain cut is the base.** In six product launch clips broken down shot by shot on
+  [Cutsheet](https://cutsheet.studio/launch-videos) (read 23 Dec 2026), it was the most frequent
+  transition in all six; an object that turns into another appeared in two of six
+  ([Mercury Books](https://cutsheet.studio/launch-videos/mercury-books-launch-video-2026),
+  [Attio](https://cutsheet.studio/launch-videos/attio-ask-universal-context-launch-video-2026)).
+- **Cut on match, a few times per clip.** One object of the old scene becomes an object of the new one: same
+  place, similar shape ([School of Motion](https://www.schoolofmotion.com/blog/match-cuts)). Cut while it
+  moves fastest: in a move of 12 frames, cut on frame 6. "Use match cuts sparingly, with purpose"
+  ([Adobe](https://www.adobe.com/creativecloud/video/discover/match-cut)). It must also mean something: the
+  row chosen in a list is the title of the email.
+- **Cuts land on whole frames.** Background and text use the same rounded frame number; otherwise one of them
+  changes a frame early and the viewer sees a flash. Check frames -2, -1, 0 and +1 around every cut in the
+  rendered file.
+- **What we do not know:** we found no study that measures whether transitions raise watch time in clips under
+  90 seconds. They are a matter of clarity and craft; the published clips' own statistics decide.
+
 ## Before it leaves
 
 - Cuts fall on the beat, measured on the music file. One frame every half second is checked from the
