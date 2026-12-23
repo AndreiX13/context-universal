@@ -31,6 +31,19 @@
   2026-08-05)", not "Legitimate ✓".
 - Let the user judge; give them the evidence, not your conclusion dressed as fact.
 
+## A public total is only as good as its largest rows
+
+Lesson from a production check, 23 Dec 2026: a headline sum built from public procurement data was inflated by two
+mistyped records that made up over a tenth of it. It had been on the site for months.
+
+- **Read the 20 largest rows before you publish a sum.** Typing errors (cents instead of units, an ID in the value
+  column) always end up at the top.
+- **For "a typical X", use the median, not the mean.** Here the mean was 17 times the median.
+- **One number, one label.** The same field was shown on two pages under two different names; one was wrong.
+- **Tie a price to the plan's name in code,** so changing the highlighted plan can't leave the wrong label behind.
+- **A list and the page it links to use the same query.** Otherwise the row and the page disagree.
+- **When you check new code against real data, bypass every saved copy.** A cached page proves only the old code.
+
 ## No technical leakage on screen
 
 - Internal statuses (`in_transit`, `pending_2fa`, enum values, stack traces) never reach the user.
