@@ -139,9 +139,12 @@ the rendered file.
   (YouTube Help 15424877). Upload as private first, and keep a second mix without music ready.
 - **TikTok:** after scheduling, the caption, the clip and the time cannot be edited, only deleted and uploaded
   again. The official pages disagree on how far ahead (10 or 30 days), so plan at most 10.
-- **TikTok:** promoting your own business requires the content disclosure setting, "Your brand". The pages
-  disagree on whether a generic generated voice needs the AI label; it stays on, because officially it does not
-  reduce reach, and it cannot be removed later.
+- **TikTok:** promoting your own business requires the content disclosure setting, "Your brand". **The
+  AI label stays off** (owner, 23 Dec 2026): our clips use real footage and a generic narrator voice, and TikTok's
+  Creator Academy says disclosure isn't needed for "generic text-to-speech (TTS) narration, when the TTS isn't a
+  recognizable voice". The label cannot be removed after posting. YouTube asks only about real people, altered
+  places, invented realistic scenes and generated music. A clip with realistic AI images, or with a known
+  person's voice, does need the label: tell the owner before posting, and prefer real footage.
 - **Music:** the TikTok commercial library may not be used outside TikTok. One file for every network needs
   music licensed for all of them.
 - **Links** in comments and in Shorts descriptions are not clickable: "the link is in our profile".
