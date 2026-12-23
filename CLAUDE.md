@@ -112,6 +112,14 @@ These are not style preferences. They override the urge to produce fast, generic
     cuts with a meaning, a living ending, the camera on what the voice says, focus that changes like a lens, real
     footage, and a vertical version that is rearranged, not cropped, with words that light up as they are spoken.
     See [`canon/video.md`](canon/video.md).
+16. **Clips are posted by a system, and ads start with a sum.** Owner, 23 Dec 2026: "Vreau sa faci
+    research ca sa avem un sistem bine pus la punct, din toate pucntele de vedere", then "sa tinem cont
+    de el in memorie si pe viitor pt toate proiectele. Fa si pe parte de Google Ads, Meta Ads" (a
+    well-built system, kept for every project, paid ads included). Subject before rhythm; 3 clips a week,
+    then 5 with 8 in stock; no template with another number; judged at 3 and 10 days against our own
+    median. See [`canon/social.md`](canon/social.md). No ad account, campaign or spend without the
+    owner's written amount, period and stop rule; no pixel before consent. See
+    [`canon/ads.md`](canon/ads.md).
 
 ---
 
@@ -135,6 +143,8 @@ disagrees with canon, **canon wins.**
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
 | [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
+| [`canon/social.md`](canon/social.md) | Short videos on TikTok, Shorts, Reels: rhythm, subjects, AI labels, links, how a clip is judged and measured |
+| [`canon/ads.md`](canon/ads.md) | Paid ads: the sum before the first leu, Google and Meta settings, consent, stop rules, prices for Romania |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.

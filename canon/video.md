@@ -6,6 +6,7 @@
 > "Tot research ul pe care il faci ramane in memorie si in instructiuni, ca sa folosim si in alte
 > proiecte." Applies to every clip we make in code (Remotion) or edit, on any channel.
 > All links below were read on 23 Dec 2026.
+> What to post, how often and how to judge it: [`social.md`](social.md). Paid ads: [`ads.md`](ads.md).
 
 ## The four parts of every clip
 
