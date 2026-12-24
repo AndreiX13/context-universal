@@ -184,6 +184,7 @@ Load a skill when its trigger matches; otherwise stay lean. Full authoring rules
 - **Marketing** — `product-marketing` (the positioning hub the others read first), `copywriting`,
   `cro`, `seo-audit`, `ai-seo`, `analytics`, `emails`, `marketing-psychology`, `pricing`,
   `customer-research`.
+- **Video** — `remotion-effects`: which zoom, transition or text effect fits which moment, with tested code.
 - **Specialized (gated — only on explicit request)** — `android-reverse-engineering`.
 - **Personas** — reusable agent identities in [`agents/personas/`](agents/personas/).
 - **References** — [`docs/flutter-best-practices.md`](docs/flutter-best-practices.md),

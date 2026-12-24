@@ -17,6 +17,7 @@ vendored material. Full license texts of every vendored source are in
 | `docs/flutter-best-practices.md` | distilled from awesome-flutter — Solido | **CC0** | re-written distillation, not the list itself |
 | `canon/interaction.md` (distilled, re-written) | web-interface-guidelines (Vercel); ui-ux-pro-max-skill `ux-guidelines.csv`, Critical and High rows (Next Level Builder) | **MIT**; **MIT** | re-written rules, no file vendored; read 29 Nov 2026 |
 | `canon/references.md` (values cited) | govuk-frontend (Government Digital Service, Crown copyright) | **MIT** | type and spacing values cited from `src/govuk/settings/`; no file vendored |
+| `skills/remotion-effects` (written here; the `zbor` formula) | d3-interpolate `zoom.js` (Mike Bostock, © 2010-2026) | **ISC** | notice kept in the file; other ideas credited in the skill (remocn, hyperframes, video-shotcraft, OpenScreen, Supercut, motionmaxxing, gl-transitions); read 24 Dec 2026 |
 | `canon/copy.md`, the "count the tells, a cluster is the signal" idea | taste-skill `references/copy-tells.md` (Leon, Leonxlnx) | **MIT** | idea only; the Romanian list comes from the owner's own rejections |
 
 ## The `canon/` directory

@@ -90,6 +90,13 @@ stays as it is.
   in its own size and flown between its place in the old scene and its place in the new one, both computed from
   the scene's own camera, never typed by eye. The cut falls in the middle of the flight; the object is hidden in
   both scenes while it flies. Two or three per clip, each with a meaning.
+- **The larger count agrees** (read 24 Dec 2026): in 61 launch films with 1,659 transitions, 83% were plain cuts,
+  dissolves 5%, blur 3%, shared element 3%, matching shapes 2%, zoom through 2%, whip 1%
+  ([Cutsheet](https://cutsheet.studio/insights/launch-video-report); a chosen collection, mostly software). Their rule:
+  plain cut plus one signature transition.
+- **Which effect for which moment**, with tested code: the [`remotion-effects`](../skills/remotion-effects/SKILL.md)
+  skill. Owner, 24 Dec 2026: "Vreau sa ai in biblioteca cele mai noi si mai estetice animatii si tranzitii pentru
+  remotion, zoom uri etc." (have the newest and most beautiful animations and transitions in the library).
 - **What we do not know:** we found no study that measures whether transitions raise watch time in clips under
   90 seconds. They are a matter of clarity and craft; the published clips' own statistics decide.
 
