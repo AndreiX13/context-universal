@@ -59,6 +59,10 @@ it on day one.
 - The walk covers what breaks in real life: server down, app killed and reopened, wrong code, no list on
   the free plan, back gesture, link from an email, large text, notification tapped.
 - Test the shrunk release build too, not only the debug one.
+- Touch gestures can be tested on the desktop: Chrome DevTools `Input.dispatchTouchEvent` sends real touches,
+  `Network.emulateNetworkConditions` takes the network away. Keep the paid iPhone minutes for the last check.
+- A virtual Android phone starved of CPU during the build shows its own "isn't responding" windows over the
+  app. Set `hide_error_dialogs` right after boot and close what is left before taking pictures.
 
 ## 5. Store texts and pictures
 
@@ -77,3 +81,21 @@ it on day one.
   Check what each API call records before calling it from a new client.
 - A legal figure copied from an old page (years to keep invoices) was out of date. Read the law again
   before repeating a number.
+- A tap on a notification with the app fully closed opened the list, not the item. With the SwiftUI/scene
+  life cycle, Capacitor starts listening after iOS has already delivered the tap. The app delegate must be the
+  `UNUserNotificationCenter` delegate from `didFinishLaunching` and hand the response over later.
+- The WebView's own back gesture needs a history entry; a page opened from a notification has none. We follow
+  the finger ourselves from the left edge, over the list that is already mounted underneath.
+- Refresh token rotation on a phone: the answer gets lost in a tunnel and the user is signed out. Accept the
+  parent of a token that was never used, and close the lost one, so one session stays one session. Supabase
+  does the same (https://supabase.com/docs/guides/auth/sessions, read 2026-12-24).
+- Only 401 and 403 mean "signed out". A 503 or 429 while renewing the session is a passing error.
+- `URLSearchParams.size` does not exist on iOS 16: every filter was dropped, with no error. Compare each new
+  Web API with the oldest system the app supports.
+- TanStack Query: `setQueryData` clears the "invalidated" mark, so a small local patch can cancel a refetch that
+  was due; `offlineFirst` pauses retries when offline and leaves the loading state on screen forever.
+- A list that shows the first 50 items must say so. An item moved to a final state must still be reachable.
+- A legal page opened from the app still had the website's menu and footer, with prices in them (App Store
+  3.1.3). Open it with a parameter that hides them.
+- A mandatory phone number at sign-up can be refused by Apple (guideline 5.1.1(v): no personal data that the
+  core function does not need). Decide this before the first submission.
