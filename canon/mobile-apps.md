@@ -41,6 +41,9 @@ it on day one.
 - Android: target API 36 or later, 16 KB memory pages (`zipalign -c -P 16`), R8 on, adaptive icon with a
   monochrome layer. New apps get three signing keys; put all three fingerprints in `assetlinks.json`
   ([Play App Signing](https://support.google.com/googleplay/android-developer/answer/9842756)).
+- A Mac without Java cannot run `keytool`. macOS `openssl` makes the same upload key: `openssl req -x509`, then
+  `openssl pkcs12 -export -name <alias> -keypbe PBE-SHA1-3DES -certpbe PBE-SHA1-3DES`. The same recipe was run on Linux on
+  2026-12-24: Java 25 read the PKCS12 file and `jarsigner` signed with it.
 - Vitals that hide an app in Google Play: crashes 1.09%, ANR 0.47%
   ([Android vitals](https://support.google.com/googleplay/android-developer/answer/9844486)).
 - Push: send directly to APNs (HTTP/2, ES256 token) and FCM HTTP v1. `AndroidConfigV2` is still a preview
