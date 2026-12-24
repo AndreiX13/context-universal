@@ -106,16 +106,16 @@ it on day one.
   3.1.3). Open it with a parameter that hides them.
 - A mandatory phone number at sign-up can be refused by Apple (guideline 5.1.1(v): no personal data that the
   core function does not need). Make it optional in the app; the website can keep its own rule.
-- The privacy form said "app functionality" for name, email and phone, while the sales team calls new
-  accounts. That use is "Developer's Advertising or Marketing"
+- The store privacy forms ask what each field is used for by the whole company, not only by the code. If
+  anyone calls or writes to new accounts, that use is "Developer's Advertising or Marketing"
   ([App privacy details](https://developer.apple.com/app-store/app-privacy-details/)); declare it in the
-  form and in `PrivacyInfo.xcprivacy`. Ask who inside the company uses each field, not only what the code does.
+  form and in `PrivacyInfo.xcprivacy`.
 - Account deletion and the CRM: Apple wants the account removed "along with any data associated with the
   account that the developer isn't legally required to maintain". If the owner wants the person kept in the
   sales records, say it on the deletion screen, give a checkbox that erases them there too, and set a hard end
   date counted from the deletion, not from the last contact.
-- A promise about backups ("deleted after 30 days") was written while nothing deleted them. Delete old copies
-  right after a new one is verified, only by our own file-name pattern, and never below a minimum count.
+- If the policy gives a term for backups, some code must enforce it. Delete old copies right after a new one
+  is verified, only by our own file-name pattern, and never below a minimum count.
 
 ## 7. Romanian public data: the right to show it (sources read 2026-12-24)
 
