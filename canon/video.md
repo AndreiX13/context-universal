@@ -16,6 +16,12 @@
      engagement on all seven networks measured, and a bold statement did better
      ([Vista Social, 26 Nov 2026](https://www.martechcube.com/?p=328362); a vendor's correlation, not an
      experiment).
+   - **The first second (24 Dec 2026, in test until 7 Jan 2027):** at most 8–9 words, spoken within about 3 seconds,
+     and the first word is about the viewer, not about the market or the law. The voice starts within 0.1 s. The
+     footage keeps its own colours and is already moving; one line sits on a brand-colour band; the logo is small and
+     low. We measured 915 Shorts on 20 channels in dry niches: most of the ones far above their channel's median open
+     on a person talking to the camera (a correlation; weak clips have people too). Two tender platforms that publish
+     one template with no person have medians of 19 and 3 views.
    - TikTok asks for the proposition in the first 3 seconds and the hook in the first 6
      ([TikTok](https://ads.tiktok.com/help/article/creative-best-practices?lang=en)).
    - Good material: a real figure with its period, a real case with its value, a belief the viewer
