@@ -119,6 +119,23 @@ ce ține de AI GENERIC". Repeated for latoma.ro on 24 Oct 2026.
 Two different briefs must not yield the same **hero → 3-feature → CTA → footer** rhythm. Vary the
 *macrostructure*, not just the colors. A colour-swap of the same skeleton is still slop.
 
+**The shuffle test (24 Dec 2026).** Reorder the sections of a landing page in your head. If nothing breaks, the page is a
+list, not a story. Fix it with one thread:
+
+- **One real object, carried from the hero to the last section** (a case, an order, a project), whose state changes as you
+  scroll. Every feature appears at the moment that object needs it, and prices show how far each plan takes it.
+- **References read on 24 Dec 2026:** linear.app (the same project in the hero and further down), stotles.com ("One platform,
+  from first signal to signed contract."), gov.uk step by step (named steps, one under another), deel.com (Today, Hours
+  later, Tomorrow), sendcloud.com (Checkout to Returns).
+- **Before moving a section, write the map:** each old section, its new place, and what gets lost on the way.
+- **Two-tone headlines** (second half in grey or in the accent) repeated on every section are a tell. Use one colour.
+- A public list of the tells: [utsubo.com](https://www.utsubo.com/blog/built-with-ai-trust-signals-2026) (23 Jun 2026).
+
+**Checking a whole site.** Measure every page at 320, 390, 820, 1280 and 1440 px and count the distinct H1 styles, text
+sizes, button shapes and left margins: the drift shows in the counts, not in single screenshots. Then look by eye at list
+rows on the phone, and at floating buttons over drawers and pagination. Take delivery screenshots while really
+scrolling; full-page captures leave lazy images blank.
+
 ## Fake data
 
 - **Nothing invented, not even "realistic" values.** No `John Doe` / `Acme` / `Nexus`, no made-up
