@@ -16,6 +16,10 @@
   payments. A service sold to organisations can be consumed without buying in the app (Apple 3.1.3(c)
   Enterprise; Google "consumption-only"). Then the app shows no prices, no "subscribe", no link to pay.
   Test it: scan every screen for those words on each run.
+- **3.1.3(c) covers organisations only:** "Consumer, single user, or family sales must use in-app purchase".
+  If the website also sells to private persons, the app signs up companies only (ask for the company tax ID)
+  and a personal account gets the free level in it, from the first screen after sign-in. 3.1.3(f) does not
+  help: it lists VoIP, cloud storage, email and web hosting.
 - **Leave out what a store forbids even if the site has it:** pages that compile people's data from
   public sources (Apple 5.1.1(viii)), an AI third party without consent (5.1.2(i)), references to the
   other platform (2.3.10).
@@ -28,7 +32,7 @@
 | Company account | D-U-N-S number, 99 USD a year | D-U-N-S number, 25 USD once; identical name and address in the payments profile |
 | EU trader status (address, phone, email become public) | [DSA](https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/) | in the account details |
 | Demo account with full data, server on during review | 2.1 | App access |
-| Government data | right to show it (5.2.2) | source link and non-affiliation in the description |
+| Government data | right to show it (5.2.2), proof on request: see section 7 | source link and non-affiliation in the description |
 | Testing before production | TestFlight, optional | 12 testers for 14 days, personal accounts only |
 | First upload | record made by hand in App Store Connect | first bundle uploaded by hand |
 
@@ -101,4 +105,29 @@ it on day one.
 - A legal page opened from the app still had the website's menu and footer, with prices in them (App Store
   3.1.3). Open it with a parameter that hides them.
 - A mandatory phone number at sign-up can be refused by Apple (guideline 5.1.1(v): no personal data that the
-  core function does not need). Decide this before the first submission.
+  core function does not need). Make it optional in the app; the website can keep its own rule.
+- The privacy form said "app functionality" for name, email and phone, while the sales team calls new
+  accounts. That use is "Developer's Advertising or Marketing"
+  ([App privacy details](https://developer.apple.com/app-store/app-privacy-details/)); declare it in the
+  form and in `PrivacyInfo.xcprivacy`. Ask who inside the company uses each field, not only what the code does.
+- Account deletion and the CRM: Apple wants the account removed "along with any data associated with the
+  account that the developer isn't legally required to maintain". If the owner wants the person kept in the
+  sales records, say it on the deletion screen, give a checkbox that erases them there too, and set a hard end
+  date counted from the deletion, not from the last contact.
+- A promise about backups ("deleted after 30 days") was written while nothing deleted them. Delete old copies
+  right after a new one is verified, only by our own file-name pattern, and never below a minimum count.
+
+## 7. Romanian public data: the right to show it (sources read 2026-12-24)
+
+- **Procurement notices (SEAP):** published as open data under CC BY 4.0 by the Authority for the
+  Digitalization of Romania ([Achiziții publice 2026](https://data.gov.ro/dataset/achizitii-publice-2026)).
+  The [licence page](https://data.gov.ro/pages/licence) asks for credit, a link to the licence and a note
+  of the changes. Put all three in the app.
+- **Law 179/2022** (transposes Directive (EU) 2019/1024): documents of public bodies are reusable for
+  commercial or non-commercial purposes (art. 3), free of charge (art. 9)
+  ([text](https://legislatie.just.ro/Public/DetaliiDocument/256414)). Logos and personal data are excluded.
+- **EU notices (TED):** "can be freely reused, for commercial or non-commercial purposes"
+  ([legal notice](https://ted.europa.eu/en/legal-notice)).
+- **Invoices:** kept 5 years, counted from 1 July of the year after the financial year ends (Law 36/2023,
+  new art. 25 of the Accounting Law 82/1991, [text](https://legislatie.just.ro/Public/DetaliiDocument/263884)).
+  Many privacy policies still say 10.
