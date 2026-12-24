@@ -170,3 +170,8 @@ the rendered file.
 - Every figure is read again from its source on the day of publishing.
 - Checklist: hook in frame 0; statement, not question; real footage; the difference said; price scene;
   "Urmărește-ne" with a reason; licences written; nothing published without the owner's yes.
+- **Free the disk before a long render.** Remotion copies the whole `public/` folder into the system temp folder
+  at every render and every still, and leaves it there: 61 copies had filled 9 GB, and a finished render died at
+  the last step with "No space left on device" (24 Dec 2026). With no render running, delete the
+  `remotion-webpack-bundle-*` folders that hold this project's files. Two renders in parallel: check that **both**
+  exit codes are 0, not only the last one.
