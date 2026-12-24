@@ -75,6 +75,16 @@ ask for a search by name or for a message instead.
 - **We found no source** for a "200-view jail", "warming up" an account, or a "70% at 3 seconds" bar.
 - Early likes and shares from friends do not count towards the baseline.
 
+## "It does not reach people": how to look (24 December 2026)
+
+- **Open the clip's analytics first.** TikTok shows a restriction there, with the reason and an appeal button. No
+  evidence for a hidden "shadowban"; [low views do not necessarily mean a broken rule](https://www.tiktok.com/community-guidelines/en/fyf-standards) **[official]**.
+- **Tell two problems apart:** not shown (few impressions) or shown and skipped (many impressions, few who stay).
+  The second is about the first second and the length, not about the account.
+- **A cover fixes the profile page, not the reach:** Shorts viewers do not see it in the feed.
+- **Do not re-upload to restart a clip.** Check cover, text and settings before posting; let the content check finish.
+- **Judge an account after about 20 clips.** We found no study on brand-new accounts.
+
 ## Measuring what it brings
 
 - Every link carries `utm_source` (the network), `utm_medium=video`, `utm_campaign` (the series),

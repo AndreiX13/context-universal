@@ -131,7 +131,11 @@ the rendered file.
   is said. Only the colour changes, the lines do not move.
 - **Zoomed interface lives inside a window** with rounded corners under the spoken text, so the camera can go in
   without covering the words. No row may be cut in half by the edge of the window.
-- **Frame 0** has the complete hook, the exact figure and the brand mark. It is also the cover.
+- **Frame 0** has the complete hook, the exact figure and the brand mark.
+- **The cover is a separate image**, in the style of the project's posts, 1080×1920 (2160×3840 for YouTube), with
+  everything that matters between rows 285 and 1635, so the profile grid does not cut it. It is set while
+  uploading: in TikTok Studio on the web it could not be changed after posting (seen 24 December 2026). YouTube asks
+  for a phone-verified channel before it accepts a custom Shorts thumbnail.
 
 ## Listening without ears
 
