@@ -107,7 +107,7 @@ Progressive disclosure keeps it cheap — it does **not** load the whole repo ev
 
 | Always loaded (small) | Loaded only when relevant |
 |---|---|
-| the 6 directives + the canon index (Option A), or the 24 short skill descriptions (Option B) | a specific `canon/*.md`, a skill body, its `references/` |
+| the 6 directives + the canon index (Option A), or the 25 short skill descriptions (Option B) | a specific `canon/*.md`, a skill body, its `references/` |
 
 ### Update
 

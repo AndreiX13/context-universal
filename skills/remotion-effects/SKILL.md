@@ -49,6 +49,10 @@ They read width and height from the composition; on 1080×1920 they were not all
 | A sum, a count | `Odometru` | text | 1.2–1.6 s |
 | Trend, comparison, share, place | `Linie`, `Bare`, `Grila`, `Harta` | text | then ≥ 1.2 s still |
 | Mark a word by hand | `Semn` with `cerc`, `linieMana` | text | 0.33 s; 0.8 s; one per frame |
+| A label carried by a card | `Purtat` (the label trails 0.05 s behind) | obiecte | 0.6 s |
+| The right one appears among others | `Vecini` (the neighbours give way) | obiecte | 0.4 s, once per scene |
+| Objects laid by hand | `Piesa` (four held positions) | obiecte | 0.1 s each; food and craft only |
+| The answer arrives | `Culoare` (a grey scene gains colour) | obiecte | 0.9 s, once per clip; not on food |
 | Only the right ones remain | `ListaFiltrata` | imagine | 0.3 s, then 0.8–1 s still |
 | Warm brand, food, handmade | `PozaPeMasa`, `MasaLaGeam`, `LuminaPePoza`, `LUMINA` | imagine, treceri | 0.7 s; light once per clip |
 | Clips from different sources | `FilmareLegata` | imagine | same curve and grain on all |
@@ -78,6 +82,7 @@ They read width and height from the composition; on 1080×1920 they were not all
 - `assets/treceri.tsx`: transitions for `TransitionSeries`. Durations are in frames at 60 fps; halve them at 30.
 - `assets/text.tsx`: titles, captions, counters, charts, map, hand marks, typing. `Harta` needs county outlines:
   [Natural Earth 1:10m](https://github.com/nvkelso/natural-earth-vector), public domain, 42 units.
+- `assets/obiecte.tsx`: moves that link objects: trailing label, neighbours, hand-laid pieces, earned colour.
 - `assets/imagine.tsx`: photos, light, cursor, lists, floating screen, colour match, notifications.
 
 Packages: `@remotion/transitions`, `paths`, `noise`, `effects`, `media`, `layout-utils`, `captions`, all at the same
@@ -116,5 +121,6 @@ Remotion itself is free for individuals and for companies of up to three people
 ## Cross-References
 
 - [`canon/video.md`](../../canon/video.md): hook, ending, voice, sound, footage licences, vertical version.
+- [`canon/film.md`](../../canon/film.md): the idea, one motion page per brand, filming, cutting, the agency-level check.
 - [`canon/social.md`](../../canon/social.md): what to post and how a clip is judged.
 - [`canon/motion.md`](../../canon/motion.md): motion on web pages. [`canon/anti-slop.md`](../../canon/anti-slop.md): what never enters.

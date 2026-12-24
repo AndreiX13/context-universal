@@ -97,6 +97,7 @@ stays as it is.
 - **Which effect for which moment**, with tested code: the [`remotion-effects`](../skills/remotion-effects/SKILL.md)
   skill. Owner, 24 Dec 2026: "Vreau sa ai in biblioteca cele mai noi si mai estetice animatii si tranzitii pentru
   remotion, zoom uri etc." (have the newest and most beautiful animations and transitions in the library).
+- **The idea, the filming, the finish:** [`film.md`](film.md).
 - **What we do not know:** we found no study that measures whether transitions raise watch time in clips under
   90 seconds. They are a matter of clarity and craft; the published clips' own statistics decide.
 
