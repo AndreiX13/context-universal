@@ -44,6 +44,19 @@ mistyped records that made up over a tenth of it. It had been on the site for mo
 - **A list and the page it links to use the same query.** Otherwise the row and the page disagree.
 - **When you check new code against real data, bypass every saved copy.** A cached page proves only the old code.
 
+### Derived answers: percentages, counts, dates (24 Dec 2026)
+
+Same product, next day: sentences computed on the page from data already loaded were wrong, while the data was right.
+
+- **A percentage takes its top and bottom from the same query.** "The top 3 suppliers hold 3%" divided a list without
+  joint ventures by a total that had them; the real figure was 82%.
+- **The length of a list with a LIMIT is not a count.** "Clients (6)" was the page size. Send the real count along.
+- **"Most often" needs its own sort.** Looking for it inside a top 12 by value gives the wrong name.
+- **Import date is not publication date.** Check a displayed date on rows imported in bulk, not only on today's.
+- **A period in a caption ("last 5 years") must be a filter in the query,** or be written from the oldest row.
+- **Merging two sources needs a duplicate check first.** About a quarter of the second source repeated the first.
+- **The same fact, one place.** Status, warning, summary and score read one value, or a bankrupt company is "active".
+
 ## No technical leakage on screen
 
 - Internal statuses (`in_transit`, `pending_2fa`, enum values, stack traces) never reach the user.
