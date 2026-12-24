@@ -56,6 +56,13 @@ Same product, next day: sentences computed on the page from data already loaded 
 - **A period in a caption ("last 5 years") must be a filter in the query,** or be written from the oldest row.
 - **Merging two sources needs a duplicate check first.** About a quarter of the second source repeated the first.
 - **The same fact, one place.** Status, warning, summary and score read one value, or a bankrupt company is "active".
+- **Read the whole row before you call a jump an error.** A contract that went from 1.4 to 3.6 billion looked like a
+  typo; its title listed two lots, so the larger figure was the full notice.
+- **A search box in a list must find what the site-wide search finds.** Common names worked in one and not the other.
+- **Need more from a rate-limited source? Audit the requests you already make.** Most re-read the same records; moving
+  those to the missing ones filled the gap with no extra calls.
+- **Before merging, build without what only your machine has.** A package installed locally, but not declared, kept
+  every local test green while the CI build failed.
 
 ## No technical leakage on screen
 
