@@ -72,7 +72,7 @@ the no-assumptions rule behind directive 9.*
 
 ## Official data files: read them, then prove you read them right
 
-Learned on 25 Dec 2026 from the quarterly contract files on [data.gov.ro](https://data.gov.ro/organization/agentia-pentru-agenda-digitala-a-romaniei),
+Learned on 25 Dec 2026 from the quarterly contract files on data.gov.ro ([2023](https://data.gov.ro/dataset/achizitii-publice-2023), [2024](https://data.gov.ro/dataset/achizitii-publice-2024)),
 read file by file. The same publisher changes the file from one quarter to the next.
 
 - **Day and month:** the extension does not tell the order. One quarter writes `31/03/2022`, the next
