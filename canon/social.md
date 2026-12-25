@@ -69,6 +69,10 @@ experiments elsewhere. Wording effects are small. Use this to choose what to try
 11. **"What you lose" is not proven stronger than "what you gain"** in messages. The 1.96 ratio is about choices with
     money. If a closing line uses the fear of missing out, it must be true, and it is worth testing.
 
+**Script patterns worth trying** (from the same 48 clips; links with views, not causes): the road of an ordinary thing;
+two almost identical things and one difference, in numbers; a small gesture and a large loss; a new right, then its conditions;
+numbered steps with the answer delayed once. Titles built on a percentage ("94%", "99%") were below the median.
+
 ## AI labels: check per network, before posting
 
 | Network | What it asks | Read on |

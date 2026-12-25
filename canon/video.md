@@ -90,6 +90,20 @@ stays as it is.
     the probability of each word; the time spent per letter; a free transcript compared with the script, numbers
     compared as values. The build refuses a take that has not passed.
   - **The gates are tested first,** on takes with known faults and takes the owner approved: 23 of 23 correct.
+- **A pronunciation dictionary, not a warning.** Acronyms differ: some are read as a word (Romanian CUI, SEAP, CAEN), some
+  letter by letter with the letters' names (CPV, TVA), some in English (IT = "ai ti"). One file lists each acronym with
+  its kind, what is sent to the voice, what stays on screen, and the wrong reading the gate looks for. Tested on three
+  voices, 25 Dec 2026: CUI and DUAE in capitals were spelled out by all three; written as "cui" and "du-a-e", none did.
+  A hyphen can change a sound ("ai-ti" came out as "aiți", "ai ti" did not). Where a transcript writes the same thing for
+  both readings, measure the sound itself (the first vowel of "ai ti" is open, that of "it" is closed).
+- **One take per clip, with a direction on every line.** Lines bought one by one all start and end alike, and sound read
+  word by word. The whole script goes in one request, each line with a short direction for tone that follows the meaning
+  ("matter-of-fact, clear", then "warm, encouraging"). Measured on one clip and one voice: the pitch difference between
+  lines rose from 0.2 to 1.1 semitones, the pace from 4.2 to 4.8 syllables per second. Then cut the take into lines at
+  the silence measured in the audio: the returned timings were 0.1–0.2 s late, and cutting by them left the start of the
+  next line at the end of the previous one. A line is verified again after every new cut.
+- **More than one voice:** each voice has a role (numbers and law; stories and courage; explanations), and the same voice
+  never runs two days in a row. The clip keeps one voice from start to end.
 - **Choosing a voice:** the same two sentences for every candidate, all brought to the same loudness, because the
   louder one sounds better. Measure background noise, pace and pitch range, leave out voices people know from
   television, then let the owner choose by ear.
@@ -125,6 +139,12 @@ stays as it is.
   90 seconds. They are a matter of clarity and craft; the published clips' own statistics decide.
 
 ## Motion inside a scene
+
+**Text that belongs to the place** (48 short clips of a Romanian creator studio, public frames read on 25 Dec 2026; the clips
+were not watched in motion): the title sits on the wall or the beam, in its perspective, and the person walks in front of it.
+The list grows line by line with the voice. The caption has at most five words and one bigger key word. Three fixed zones: title
+on top, face in the middle, caption below. The effect alone brought no views: clips with text in the scene had a median of 2,389,
+all 48 had 2,313. The subject decided: the four clips on how an ordinary thing is made had 5,809 to 18,274.
 
 > Owner, 23 Dec 2026, on the six proposals made after studying launch clips: "Da, poti face toate punctele
 > mentionate mai sus si sa tii cont de ele si pe viitor pentru alte proiecte" (yes, do all the points above, and
