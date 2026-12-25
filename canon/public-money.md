@@ -1,0 +1,60 @@
+# Canon: Rankings and tables from public spending data
+
+> Owner, 25 Dec 2026: "vreau să facem paginile autorităților să arate foarte ușor și desfășurat top 10
+> firme către care s-au dus banii" (authority pages should show, easily and in full, the top 10 firms the
+> money went to). Applies to any ranking built from public procurement or other open data.
+
+## The rules
+
+1. **Audit the data before drawing the table.** Compare your database with the official bulk files by record
+   code, not by monthly totals. A ranking built on a gap is wrong in a way nobody can see.
+2. **Look for four faults.** Months with almost no rows. Shifted columns (a supplier name made only of
+   digits, a value that is really a date). Values above the legal ceiling for that procedure. Rows
+   counted twice, or a shared contract added in full to every winner.
+3. **Wrong values are listed, not summed.** Say how many there are and which ones.
+4. **All money, one list.** Tenders and direct purchases together, with a column for each. A top built on
+   tenders alone hides firms that live from many small purchases.
+5. **Consortium contracts stand apart.** The amount belongs to the group, so it goes to no single firm. Show
+   them in their own table: they are often the largest contracts.
+6. **Write the base next to the number.** Period, contract types, kind of value (awarded, estimated, paid),
+   with or without VAT, source, date of the data. Two honest tables differ when these differ.
+7. **"The first 10 took X% of Y" goes above the table.** Then each firm opens to its contracts.
+8. **The table leaves the page easily.** Spreadsheet download and copy, with filters and source written inside.
+9. **No accusation.** Amounts, dates, source. Never "suspicious" or "favoured".
+
+## Faults to look for in bulk imports (25 Dec 2026)
+
+Each of these can go unnoticed for a long time, because the pages still look full.
+
+- **One winner kept per notice.** If the notice number is the unique key, a notice with many lots or many
+  winners keeps only its first row. Key contracts by notice, authority, contract number and winner.
+- **Old notice numbers repeat.** Two authorities can share a number, and one record replaces the other.
+- **Day and month swapped.** Files switch between day-first and month-first. Decide per file, from a value
+  above 12, and check that every date falls inside the file's own quarter.
+- **"Missing" can mean "undated".** Rows without a date vanish from monthly counts. Search by code before
+  saying that data is missing.
+- **The same purchase under two identifiers.** Live rows and bulk rows may use different keys. Match them
+  before an import, or it doubles them.
+- **A re-import that only fills blanks repairs nothing wrong.** Bad values need their own correction.
+- **A whole file type never imported.** List what the publisher offers and tick each type.
+- **The publisher errs too.** One quarter was a copy of the next; one file had unquoted commas while a second
+  copy was clean. Files are also replaced later: record size and date, and compare again.
+
+Run the comparison monthly by script and send an alert above 1%.
+
+## What others do (read 25 Dec 2026)
+
+| Site | Worth taking |
+|---|---|
+| USAspending (agency page) | year filter at the top, award types as tabs, sortable table, a note on the data under it |
+| Hlídač státu (authority page) | yearly totals with the current year darker, areas with amounts, suppliers on their own page, email alerts |
+| Gobierto Contratación | "main awardees" with count and amount, share taken by the first 5 and 10, link to the awards |
+
+## What reporters needed (three Romanian articles, 2026)
+
+A list with both parties and their tax numbers, date, object, value and a link to the source; ready totals per
+authority, supplier, pair and year; the period and filters stated. None of the articles had such a table.
+
+## Not verified
+
+No measured effect of these pages on traffic or on press citations was found.
