@@ -101,7 +101,11 @@ These are not style preferences. They override the urge to produce fast, generic
     what is true only for that project stays in its notes; the method, the evidence and the lesson go
     here, in the `canon/` file of that subject, with sources and the date read, in the same session.
     Before starting research, look here and in the owner's research index first. This repository is
-    public: no client names, no internal figures, no addresses, no keys.
+    public: no client names, no internal figures, no addresses, no keys. Owner, 25 Dec 2026: "când te
+    pun să faci research, memorează și în instrucțiuni, context, Obsidian" (when I ask for research,
+    also save it in the instructions, in context and in Obsidian). So every research task ends with
+    three writes, unasked: the short rule in the owner's global instructions, the method here, the full
+    note and the index row in the owner's notes.
 15. **Every clip has a hook and ends with "Urmărește-ne".** Owner, 23 Dec 2026: "la clipurile pe care
     le facem, indiferent de proiect, ne trebuie un intro cu hook captivant si outro prin care sa zicem
     sa ne urmareasca" (every clip, whatever the project, needs a captivating hook at the start and an
@@ -142,9 +146,11 @@ disagrees with canon, **canon wins.**
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
+| [`canon/greetings.md`](canon/greetings.md) | Greetings and holiday cards: one idea from the trade's own words, no salutation, no offer; what the evidence says about humour and thanks |
 | [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
 | [`canon/social.md`](canon/social.md) | Short videos on TikTok, Shorts, Reels: rhythm, subjects, AI labels, links, how a clip is judged and measured |
 | [`canon/ads.md`](canon/ads.md) | Paid ads: the sum before the first leu, Google and Meta settings, consent, stop rules, prices for Romania |
+| [`canon/mobile-apps.md`](canon/mobile-apps.md) | iOS and Android apps for an existing product: what stores reject, accounts and papers, technical floor, builds on GitHub, store texts and pictures |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.
