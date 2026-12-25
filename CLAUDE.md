@@ -151,6 +151,7 @@ disagrees with canon, **canon wins.**
 | [`canon/social.md`](canon/social.md) | Short videos on TikTok, Shorts, Reels: rhythm, subjects, AI labels, links, how a clip is judged and measured |
 | [`canon/ads.md`](canon/ads.md) | Paid ads: the sum before the first leu, Google and Meta settings, consent, stop rules, prices for Romania |
 | [`canon/mobile-apps.md`](canon/mobile-apps.md) | iOS and Android apps for an existing product: what stores reject, accounts and papers, technical floor, builds on GitHub, store texts and pictures |
+| [`canon/releases.md`](canon/releases.md) | Releasing a website: old hashed files, 404s that stick in the browser, checking a release, tests that expire on a date |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.
