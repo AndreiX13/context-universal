@@ -146,6 +146,15 @@ the rendered file.
   everything that matters between rows 285 and 1635, so the profile grid does not cut it. It is set while
   uploading: in TikTok Studio on the web it could not be changed after posting (seen 24 December 2026). YouTube asks
   for a phone-verified channel before it accepts a custom Shorts thumbnail.
+- **Seven clips in one sitting** (25 Dec 2026), what the control frames caught before rendering:
+  - Unspoken words are grey. Over a photo they disappear unless the plain veil is at least 0.55, even when the
+    photo is out of focus.
+  - The last word of a sentence never goes alone into the next group: the next picture cut may fall on it.
+  - When an object flies from one scene to the next, the original is hidden for exactly the length of the flight.
+    A shorter flight leaves an empty scene for a few frames.
+  - An empty card waiting for the voice shows skeleton rows, not a white page.
+  - What the card says changes together with the voice. A line left over from the previous sentence reads as a
+    mistake.
 
 ## Listening without ears
 
