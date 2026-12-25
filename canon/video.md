@@ -16,6 +16,16 @@
      engagement on all seven networks measured, and a bold statement did better
      ([Vista Social, 26 Nov 2026](https://www.martechcube.com/?p=328362); a vendor's correlation, not an
      experiment).
+   - **The first second (24 Dec 2026, in test until 7 Jan 2027):** at most 8–9 words, spoken within about 3 seconds,
+     and the first word is about the viewer, not about the market or the law. The voice starts within 0.1 s. The
+     footage keeps its own colours and is already moving; one line sits on a brand-colour band; the logo is small and
+     low. We measured 915 Shorts on 20 channels in dry niches: most of the ones far above their channel's median open
+     on a person talking to the camera (a correlation; weak clips have people too). Two tender platforms that publish
+     one template with no person have medians of 19 and 3 views.
+   - **Footage keeps its own colours from the first frame to the last** (owner, 25 Dec 2026). Never tint it in the
+     brand colour (duotone, multiply layers), and never open tinted and then switch to natural: it reads as a fault.
+     The brand colour belongs on bands, marks, the cover and the closing scene. Check the rendered file: a frame where
+     more than 60% of the pixels share one saturated hue and still has photographic texture is tinted footage.
    - TikTok asks for the proposition in the first 3 seconds and the hook in the first 6
      ([TikTok](https://ads.tiktok.com/help/article/creative-best-practices?lang=en)).
    - Good material: a real figure with its period, a real case with its value, a belief the viewer
@@ -90,6 +100,14 @@ stays as it is.
   in its own size and flown between its place in the old scene and its place in the new one, both computed from
   the scene's own camera, never typed by eye. The cut falls in the middle of the flight; the object is hidden in
   both scenes while it flies. Two or three per clip, each with a meaning.
+- **The larger count agrees** (read 24 Dec 2026): in 61 launch films with 1,659 transitions, 83% were plain cuts,
+  dissolves 5%, blur 3%, shared element 3%, matching shapes 2%, zoom through 2%, whip 1%
+  ([Cutsheet](https://cutsheet.studio/insights/launch-video-report); a chosen collection, mostly software). Their rule:
+  plain cut plus one signature transition.
+- **Which effect for which moment**, with tested code: the [`remotion-effects`](../skills/remotion-effects/SKILL.md)
+  skill. Owner, 24 Dec 2026: "Vreau sa ai in biblioteca cele mai noi si mai estetice animatii si tranzitii pentru
+  remotion, zoom uri etc." (have the newest and most beautiful animations and transitions in the library).
+- **The idea, the filming, the finish:** [`film.md`](film.md).
 - **What we do not know:** we found no study that measures whether transitions raise watch time in clips under
   90 seconds. They are a matter of clarity and craft; the published clips' own statistics decide.
 
@@ -123,7 +141,20 @@ the rendered file.
   is said. Only the colour changes, the lines do not move.
 - **Zoomed interface lives inside a window** with rounded corners under the spoken text, so the camera can go in
   without covering the words. No row may be cut in half by the edge of the window.
-- **Frame 0** has the complete hook, the exact figure and the brand mark. It is also the cover.
+- **Frame 0** has the complete hook, the exact figure and the brand mark.
+- **The cover is a separate image**, in the style of the project's posts, 1080×1920 (2160×3840 for YouTube), with
+  everything that matters between rows 285 and 1635, so the profile grid does not cut it. It is set while
+  uploading: in TikTok Studio on the web it could not be changed after posting (seen 24 December 2026). YouTube asks
+  for a phone-verified channel before it accepts a custom Shorts thumbnail.
+- **Seven clips in one sitting** (25 Dec 2026), what the control frames caught before rendering:
+  - Unspoken words are grey. Over a photo they disappear unless the plain veil is at least 0.55, even when the
+    photo is out of focus.
+  - The last word of a sentence never goes alone into the next group: the next picture cut may fall on it.
+  - When an object flies from one scene to the next, the original is hidden for exactly the length of the flight.
+    A shorter flight leaves an empty scene for a few frames.
+  - An empty card waiting for the voice shows skeleton rows, not a white page.
+  - What the card says changes together with the voice. A line left over from the previous sentence reads as a
+    mistake.
 
 ## Listening without ears
 
@@ -162,3 +193,8 @@ the rendered file.
 - Every figure is read again from its source on the day of publishing.
 - Checklist: hook in frame 0; statement, not question; real footage; the difference said; price scene;
   "Urmărește-ne" with a reason; licences written; nothing published without the owner's yes.
+- **Free the disk before a long render.** Remotion copies the whole `public/` folder into the system temp folder
+  at every render and every still, and leaves it there: 61 copies had filled 9 GB, and a finished render died at
+  the last step with "No space left on device" (24 Dec 2026). With no render running, delete the
+  `remotion-webpack-bundle-*` folders that hold this project's files. Two renders in parallel: check that **both**
+  exit codes are 0, not only the last one.

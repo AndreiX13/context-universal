@@ -115,7 +115,8 @@ These are not style preferences. They override the urge to produce fast, generic
     others, without naming them. Real footage comes before photos. Six rules of motion (owner, 23 Dec 2026): match
     cuts with a meaning, a living ending, the camera on what the voice says, focus that changes like a lens, real
     footage, and a vertical version that is rearranged, not cropped, with words that light up as they are spoken.
-    See [`canon/video.md`](canon/video.md).
+    See [`canon/video.md`](canon/video.md), and [`canon/film.md`](canon/film.md) for the idea, the filming and the
+    finish (owner, 24 Dec 2026: study the big agencies, studios and film crews too).
 16. **Clips are posted by a system, and ads start with a sum.** Owner, 23 Dec 2026: "Vreau sa faci
     research ca sa avem un sistem bine pus la punct, din toate pucntele de vedere", then "sa tinem cont
     de el in memorie si pe viitor pt toate proiectele. Fa si pe parte de Google Ads, Meta Ads" (a
@@ -148,6 +149,7 @@ disagrees with canon, **canon wins.**
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
 | [`canon/greetings.md`](canon/greetings.md) | Greetings and holiday cards: one idea from the trade's own words, no salutation, no offer; what the evidence says about humour and thanks |
 | [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
+| [`canon/film.md`](canon/film.md) | The idea, the brief, one motion page per brand, filming with a phone, cutting: lessons from agencies, studios and film crews |
 | [`canon/social.md`](canon/social.md) | Short videos on TikTok, Shorts, Reels: rhythm, subjects, AI labels, links, how a clip is judged and measured |
 | [`canon/ads.md`](canon/ads.md) | Paid ads: the sum before the first leu, Google and Meta settings, consent, stop rules, prices for Romania |
 | [`canon/mobile-apps.md`](canon/mobile-apps.md) | iOS and Android apps for an existing product: what stores reject, accounts and papers, technical floor, builds on GitHub, store texts and pictures |
@@ -191,6 +193,7 @@ Load a skill when its trigger matches; otherwise stay lean. Full authoring rules
 - **Marketing** — `product-marketing` (the positioning hub the others read first), `copywriting`,
   `cro`, `seo-audit`, `ai-seo`, `analytics`, `emails`, `marketing-psychology`, `pricing`,
   `customer-research`.
+- **Video** — `remotion-effects`: which zoom, transition or text effect fits which moment, with tested code.
 - **Specialized (gated — only on explicit request)** — `android-reverse-engineering`.
 - **Personas** — reusable agent identities in [`agents/personas/`](agents/personas/).
 - **References** — [`docs/flutter-best-practices.md`](docs/flutter-best-practices.md),
