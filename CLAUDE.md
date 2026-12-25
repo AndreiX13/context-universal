@@ -147,6 +147,7 @@ disagrees with canon, **canon wins.**
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
 | [`canon/greetings.md`](canon/greetings.md) | Greetings and holiday cards: one idea from the trade's own words, no salutation, no offer; what the evidence says about humour and thanks |
+| [`canon/public-money.md`](canon/public-money.md) | Rankings and tables from public spending data: auditing the data first, what goes in a top 10, what is stated next to it |
 | [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
 | [`canon/social.md`](canon/social.md) | Short videos on TikTok, Shorts, Reels: rhythm, subjects, AI labels, links, how a clip is judged and measured |
 | [`canon/ads.md`](canon/ads.md) | Paid ads: the sum before the first leu, Google and Meta settings, consent, stop rules, prices for Romania |
