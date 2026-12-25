@@ -114,6 +114,15 @@ ask for a search by name or for a message instead.
 - **A cover fixes the profile page, not the reach:** Shorts viewers do not see it in the feed.
 - **Do not re-upload to restart a clip.** Check cover, text and settings before posting; let the content check finish.
 - **Judge an account after about 20 clips.** We found no study on brand-new accounts.
+- **Where TikTok views come from:** For You 73%, profile 11%, hashtags 10%, search 4%, followers 2% (Metricool, 2.31 million
+  posts by its own users, January and February 2025 and 2026,
+  [read through Net Influencer](https://www.netinfluencer.com/tiktok-content-volume-up-nearly-80-percent-in-early-2026-as-per-post-performance-declined-report-finds/)
+  on 25 December 2026) **[vendor]**. The same report puts the viewing peak at 6–9 p.m., with the top at 8 p.m., and
+  finds 26% more comments on posts that ask a question. Both are correlations.
+- **A person on camera is not a guaranteed lift.** In 58,037 US posts from the first half of 2026, talking-head clips had a
+  6.2% engagement rate and raw phone footage 6.5%, against 6.4% overall; clips tagged for shopping had 1.4%
+  ([Net Influencer, 12 September 2026](https://www.netinfluencer.com/tiktok-audiences-are-pulling-toward-six-formats-and-scrolling-past-the-ones-built-to-sell-q2-editing-format-index-finds/)) **[vendor data]**.
+  Test it in pairs with the usual clip. In Business, raw phone footage has the highest typical rate.
 
 ## Measuring what it brings
 

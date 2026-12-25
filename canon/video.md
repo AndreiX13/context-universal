@@ -81,6 +81,19 @@ stays as it is.
   that touches the end of the file after at least 0.15 s of silence is cut, and the build stops if one is
   left. Look at the end of every take, not only at the one that was reported.
 
+- **A generated voice can misread a word, and a transcript can hide it.** The Romanian "OPT" (eight), written in capitals
+  for emphasis, was spelled out as "O-P-T"; the speech-to-text model still wrote "opt", because it repairs what it
+  hears. Owner, 25 Dec 2026: "sa nu se mai repete vreodata" (never again). Two gates, both automatic:
+  - **Before generating,** a script refuses capitals on short words (under 5 letters or 2 syllables), digits, symbols,
+    abbreviations and any acronym that has no written reading ("DUAE" is sent as "du-a-e").
+  - **After generating,** every take is scored four ways: the word as written against the same word spelled out;
+    the probability of each word; the time spent per letter; a free transcript compared with the script, numbers
+    compared as values. The build refuses a take that has not passed.
+  - **The gates are tested first,** on takes with known faults and takes the owner approved: 23 of 23 correct.
+- **Choosing a voice:** the same two sentences for every candidate, all brought to the same loudness, because the
+  louder one sounds better. Measure background noise, pace and pitch range, leave out voices people know from
+  television, then let the owner choose by ear.
+
 ## Cuts and transitions
 
 - **The plain cut is the base.** In six product launch clips broken down shot by shot on
@@ -127,8 +140,16 @@ stays as it is.
 5. **Real footage instead of photos**, wherever a licensed clip exists.
 6. **Words light up with the voice** in the vertical version (below).
 
-A scene should not hold still for more than about half a second, except when a figure must be read. Measure it on
-the rendered file.
+7. **Nothing waits for the voice.** Owner, 25 Dec 2026, about a white card that stood still until the voice reached
+   it: "Asta plictiseste si da si impresia de neterminat" (it is boring and looks unfinished). A card, chart or
+   screen starts doing something the moment it appears, and what it does belongs to the sentence being heard: a form
+   fills itself in, a list reorders, a lens searches, coins move along the path. No blank card, no skeleton rows that
+   wait, no finished graphic that just stands there.
+
+The drawing should not hold still for more than 0.6 s. Measure it with the camera push, the grain and the lit words
+switched off, because those three hide a dead graphic: two clips that looked alive had 16.3 s out of 29.4 and 10.1 s
+out of 27.0 with nothing moving in the drawing (25 Dec 2026). After the rework, seven clips have no such pause.
+Counters never pass through a value that would be false on screen ("0%", or a "1" on a card that ends at 3).
 
 ## The vertical version (TikTok, Shorts, Reels)
 
@@ -152,7 +173,7 @@ the rendered file.
   - The last word of a sentence never goes alone into the next group: the next picture cut may fall on it.
   - When an object flies from one scene to the next, the original is hidden for exactly the length of the flight.
     A shorter flight leaves an empty scene for a few frames.
-  - An empty card waiting for the voice shows skeleton rows, not a white page.
+  - A card that waits for the voice is a fault, with or without skeleton rows (rule 7 in "Motion inside a scene").
   - What the card says changes together with the voice. A line left over from the previous sentence reads as a
     mistake.
 
