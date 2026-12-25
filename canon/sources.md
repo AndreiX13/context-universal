@@ -69,3 +69,18 @@ Good: "The call queue only takes companies without an account (`src/lib/queue.ts
 ---
 *From: owner rule, 6 Dec 2026. Extends prime directive 1 ("a rule without proof is an opinion") and
 the no-assumptions rule behind directive 9.*
+
+## Official data files: read them, then prove you read them right
+
+Learned on 25 Dec 2026 from the quarterly contract files on [data.gov.ro](https://data.gov.ro/organization/agentia-pentru-agenda-digitala-a-romaniei),
+read file by file. The same publisher changes the file from one quarter to the next.
+
+- **Day and month:** the extension does not tell the order. One quarter writes `31/03/2022`, the next
+  writes `12/27/2022`, both as `.xls`. Take the order from the file: a second part above 12 can only be
+  a day. Then store ISO dates. A swapped date is still a valid date, so nothing fails.
+- **Column names:** the same column has a new name, or a typo, in another quarter. After each import,
+  count the empty values per column and per file; a column that is suddenly empty was not read.
+- **Several rows per notice:** lots, winners and later contracts share one notice number. Decide which
+  row gives the date and the value before you add anything up.
+- **The check:** read the file a second time with separate code and compare row by row. Comparing the
+  database with itself does not find a swapped date.
