@@ -22,6 +22,10 @@
      low. We measured 915 Shorts on 20 channels in dry niches: most of the ones far above their channel's median open
      on a person talking to the camera (a correlation; weak clips have people too). Two tender platforms that publish
      one template with no person have medians of 19 and 3 views.
+   - **Footage keeps its own colours from the first frame to the last** (owner, 25 Dec 2026). Never tint it in the
+     brand colour (duotone, multiply layers), and never open tinted and then switch to natural: it reads as a fault.
+     The brand colour belongs on bands, marks, the cover and the closing scene. Check the rendered file: a frame where
+     more than 60% of the pixels share one saturated hue and still has photographic texture is tinted footage.
    - TikTok asks for the proposition in the first 3 seconds and the hook in the first 6
      ([TikTok](https://ads.tiktok.com/help/article/creative-best-practices?lang=en)).
    - Good material: a real figure with its period, a real case with its value, a belief the viewer
