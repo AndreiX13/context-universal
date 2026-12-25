@@ -39,6 +39,36 @@
    <site>". On TikTok a small business profile may have no link; links in Shorts descriptions and comments
    cannot be tapped ([YouTube](https://support.google.com/youtube/answer/13748639?hl=en)) **[official]**.
 
+## What moves someone to act (25 December 2026)
+
+> Owner: "ceva care sa starneasca ceva in ascultator" (something that stirs the listener).
+
+**The limit first.** No study below is about small-business owners or unpaid clips; they are headlines, tenders and
+experiments elsewhere. Wording effects are small. Use this to choose what to try, not as a promise.
+
+1. **Start from a real reason people do not buy or take part.** List the reasons once per project, from surveys and
+   from sales calls; each reason becomes one clip that answers it.
+2. **The path:** their situation (0–3 s), the proof (3–12 s), "so you can", one small step, the closing line.
+3. **Sell "you can", not "you will be told".** In Uganda, giving firms timely access to tender notices for two years
+   did not raise participation; correcting what they believed about the buyers did
+   ([Colonnelli et al., 2024](https://www.theigc.org/sites/default/files/2024-09/Colonnelli%20et%20al.%20Working%20Paper%20September%202024_0.pdf))
+   **[study, abstract read]**.
+4. **Fear only with its solution next to it.** Across 22,743 headline experiments each negative word raised
+   click-through by 2.3%, but words of fear lowered it and anger showed no clear effect
+   ([Robertson et al., 2023](https://doi.org/10.1038/s41562-023-01538-4)) **[study]**.
+5. **One emotion per clip:** recognition, annoyance with a way out, relief, hope that *they* can. Never shame.
+6. **The hook has 6–9 words, names the subject and hides one piece;** the piece arrives within 10 seconds. Headlines
+   win when they are neither too vague nor too concrete
+   ([Scientific Reports, 2025](https://doi.org/10.1038/s41598-024-81575-9)) **[study, abstract]**. Write three, publish one.
+7. **Rotate the patterns:** an avoidable loss, a right they did not know, a secret in plain sight, a number next to an
+   ordinary object, a running deadline. Not the same one twice in a row.
+8. **Avoid** "nobody tells you this", "stop scrolling", invented cases, false deadlines.
+9. **Say and write the brand name at least 5 seconds before the end,** as the solution, not as a big logo at the start.
+10. **Do not ask aloud for comments or shares:** Facebook demotes posts that do
+    ([Meta](https://about.fb.com/news/2017/12/news-feed-fyi-fighting-engagement-bait-on-facebook/)) **[official]**.
+11. **"What you lose" is not proven stronger than "what you gain"** in messages. The 1.96 ratio is about choices with
+    money. If a closing line uses the fear of missing out, it must be true, and it is worth testing.
+
 ## AI labels: check per network, before posting
 
 | Network | What it asks | Read on |
