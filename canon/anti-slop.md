@@ -119,6 +119,36 @@ ce ține de AI GENERIC". Repeated for latoma.ro on 24 Oct 2026.
 Two different briefs must not yield the same **hero → 3-feature → CTA → footer** rhythm. Vary the
 *macrostructure*, not just the colors. A colour-swap of the same skeleton is still slop.
 
+**The shuffle test (24 Dec 2026).** Reorder the sections of a landing page in your head. If nothing breaks, the page is a
+list, not a story. Fix it with one thread:
+
+- **One real object, carried from the hero to the last section** (a case, an order, a project), whose state changes as you
+  scroll. Every feature appears at the moment that object needs it, and prices show how far each plan takes it.
+- **References read on 24 Dec 2026:** linear.app (the same project in the hero and further down), stotles.com ("One platform,
+  from first signal to signed contract."), gov.uk step by step (named steps, one under another), deel.com (Today, Hours
+  later, Tomorrow), sendcloud.com (Checkout to Returns).
+- **Before moving a section, write the map:** each old section, its new place, and what gets lost on the way.
+- **Two-tone headlines** (second half in grey or in the accent) repeated on every section are a tell. Use one colour.
+- A public list of the tells: [utsubo.com](https://www.utsubo.com/blog/built-with-ai-trust-signals-2026) (23 Jun 2026).
+
+**Checking a whole site.** Measure every page at 320, 390, 820, 1280 and 1440 px and count the distinct H1 styles, text
+sizes, button shapes and left margins: the drift shows in the counts, not in single screenshots. Then look by eye at list
+rows on the phone, and at floating buttons over drawers and pagination. Take delivery screenshots while really
+scrolling; full-page captures leave lazy images blank.
+
+**Comparing before and after (24 Dec 2026).** Three mistakes caught on a real repair, now rules:
+
+- Check that every page really loaded in both runs (page height, H1) before adding up totals: one page that failed to
+  render made a count look better than it was. Report totals without the pages that were not meant to change.
+- One outlier can carry an average: total page height fell 26%, but only 3% without a single legal text. Give both.
+- Before saying "done", go back to the written list and tick it row by row. Two items were still open.
+
+**One thread, but not on the landing page by default (24 Dec 2026).** The owner of the project rejected the carried object
+on the home page because it took too much room there. Offer it first for a feature or product page, and keep it short.
+
+**Floating buttons on the phone.** Hide the support button while a drawer or dialog is open, and keep row actions on the
+left, under the deadline or price, so the bottom-right corner stays free.
+
 ## Fake data
 
 - **Nothing invented, not even "realistic" values.** No `John Doe` / `Acme` / `Nexus`, no made-up
