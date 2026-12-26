@@ -30,7 +30,8 @@ Each of these can go unnoticed for a long time, because the pages still look ful
   winners keeps only its first row. Key contracts by notice, authority, contract number and winner.
 - **Old notice numbers repeat.** Two authorities can share a number, and one record replaces the other.
 - **Day and month swapped.** Files switch between day-first and month-first. Decide per file, from a value
-  above 12, and check that every date falls inside the file's own quarter.
+  above 12, and check that every date falls inside the file's own quarter. If the first rows only hold days
+  1-12, they prove nothing: let the quarter in the file name decide (26 Dec 2026, one file was sorted by day).
 - **"Missing" can mean "undated".** Rows without a date vanish from monthly counts. Search by code before
   saying that data is missing.
 - **The same purchase under two identifiers.** Live rows and bulk rows may use different keys. Match them
@@ -47,10 +48,22 @@ Each of these can go unnoticed for a long time, because the pages still look ful
 - **One amount in two currencies.** The same figure listed once in local currency and once in dollars is
   unclear. List it apart until a document settles it.
 - **Two formats of one file can differ.** The CSV held records that the spreadsheet did not. Read both.
+- **A comma inside a text shifts the row.** A code or quantity lands in the amount column and one row can add
+  millions. Compare the total before and after the repair.
+- **Impossible amounts have a newer version.** Before setting a row aside, look for the same code in later files.
 - **The publisher errs too.** One quarter was a copy of the next; one file had unquoted commas while a second
   copy was clean. Files are also replaced later: record size and date, and compare again.
 
 Run the comparison monthly by script and send an alert above 1%.
+
+## Repairing a live database (26 Dec 2026)
+
+1. **Dry run first,** row by row: old value, new value. That file is also the backup.
+2. **Write only where the old value is still there.** A row changed meanwhile by someone else stays untouched.
+3. **Small batches that give way.** Stop when visitors' queries wait, and start again from the saved position.
+4. **Read back every row** and compare it field by field with the official file. Counts alone hide wrong values.
+5. **Close the sum.** Rows in the file = rows in the database + rows set aside. Look for the difference even if
+   it is five rows in a million.
 
 ## What others do (read 25 Dec 2026)
 
