@@ -55,12 +55,20 @@ found showing how much onboarding emails raise activation, so never promise the 
 - **Where:** in emails people receive regularly (digests, summaries, news, welcome), under the contact
   lines. Never in an email that asks for one thing (password, payment, upgrade): rule 4 wins.
 - **How:** one row of small icons aligned with the rest of the footer, no text next to them.
-- **Don't recolour them.** Facebook: "Do not recolor our logo to your own brand colors", at least 16 px
-  wide ([Meta](https://www.meta.com/brand/resources/facebook/logo/)). TikTok: "Don't redraw, recolor, or
-  modify them", and it asks for written permission; the page is written for apps and states no exception
-  for a link to your own profile ([TikTok](https://developers.tiktok.com/doc/getting-started-design-guidelines)).
-- **Dark mode:** give each icon its own tile (white logo on a dark tile). A dark logo on a transparent
-  background disappears.
+- **Use the official files, only scaled down.** Don't redraw or recolour them. What each brand page says:
+  - LinkedIn allows the [in] logo "in a series of social media icons" and in email signatures, in blue,
+    black or white only ([LinkedIn](https://brand.linkedin.com/in-logo)).
+  - Facebook: "Do not recolor our logo to your own brand colors", at least 16 px wide
+    ([Meta](https://www.meta.com/brand/resources/facebook/logo/)).
+  - YouTube: red, almost black or white. The page gives a 100 px digital minimum, which no icon row can
+    meet; tell the owner ([YouTube](https://brand.youtube/youtube-icon)).
+  - TikTok: "Don't redraw, recolor, or modify them", with written permission. The page is written for apps
+    and states no exception for a link to your own profile
+    ([TikTok](https://developers.tiktok.com/doc/getting-started-design-guidelines)).
+- **Dark mode:** give each icon its own tile. Colour logos on a white tile, or white logos on a dark tile.
+  A dark logo on a transparent background disappears.
+- **Never delete or rename the hosted files:** emails already sent keep loading them.
+- **Publish the images before the emails that use them,** and compare the live files with yours.
 - **PNG, not SVG,** at 3x. Outlook on Windows blocks remote images, and `alt` text doesn't fit a 28 px
   square: give it the network names as text links in an `<!--[if mso]>` block.
 - **No `align="left"` on the icon table:** it floats, and the text below climbs next to the icons.
