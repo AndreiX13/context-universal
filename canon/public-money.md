@@ -37,6 +37,16 @@ Each of these can go unnoticed for a long time, because the pages still look ful
   before an import, or it doubles them.
 - **A re-import that only fills blanks repairs nothing wrong.** Bad values need their own correction.
 - **A whole file type never imported.** List what the publisher offers and tick each type.
+- **Yearly totals do not add up to a grand total.** A notice whose contract is amended comes back in later
+  files. Count distinct records over all years, or the total and the gap are both inflated.
+- **A consortium on one line.** Some files list "Consortium of A and B" once, under the leader's tax number.
+  Look at the name too, not only for several winners on the same contract.
+- **Do not put a date in the key.** One later file left the contract date empty, so the same contract looked
+  new. Key by number and keep the last known date.
+- **Amounts change between files.** Keep the newest file's value, whatever the import order.
+- **One amount in two currencies.** The same figure listed once in local currency and once in dollars is
+  unclear. List it apart until a document settles it.
+- **Two formats of one file can differ.** The CSV held records that the spreadsheet did not. Read both.
 - **The publisher errs too.** One quarter was a copy of the next; one file had unquoted commas while a second
   copy was clean. Files are also replaced later: record size and date, and compare again.
 
