@@ -50,6 +50,30 @@
 likely if you call within the hour" (only second-hand figures found). No rigorous public study was
 found showing how much onboarding emails raise activation, so never promise the owner a percentage.
 
+## Social network icons in the footer (read 26 Dec 2026)
+
+- **Where:** in emails people receive regularly (digests, summaries, news, welcome), under the contact
+  lines. Never in an email that asks for one thing (password, payment, upgrade): rule 4 wins.
+- **How:** one row of small icons aligned with the rest of the footer, no text next to them.
+- **Use the official files, only scaled down.** Don't redraw or recolour them. What each brand page says:
+  - LinkedIn allows the [in] logo "in a series of social media icons" and in email signatures, in blue,
+    black or white only ([LinkedIn](https://brand.linkedin.com/in-logo)).
+  - Facebook: "Do not recolor our logo to your own brand colors", at least 16 px wide
+    ([Meta](https://www.meta.com/brand/resources/facebook/logo/)).
+  - YouTube: red, almost black or white. The page gives a 100 px digital minimum, which no icon row can
+    meet; tell the owner ([YouTube](https://brand.youtube/youtube-icon)).
+  - TikTok: "Don't redraw, recolor, or modify them", with written permission. The page is written for apps
+    and states no exception for a link to your own profile
+    ([TikTok](https://developers.tiktok.com/doc/getting-started-design-guidelines)).
+- **Dark mode:** give each icon its own tile. Colour logos on a white tile, or white logos on a dark tile.
+  A dark logo on a transparent background disappears.
+- **Never delete or rename the hosted files:** emails already sent keep loading them.
+- **Publish the images before the emails that use them,** and compare the live files with yours.
+- **PNG, not SVG,** at 3x. Outlook on Windows blocks remote images, and `alt` text doesn't fit a 28 px
+  square: give it the network names as text links in an `<!--[if mso]>` block.
+- **No `align="left"` on the icon table:** it floats, and the text below climbs next to the icons.
+- The footer counts towards Gmail's size limit. Re-measure long digests after adding it.
+
 ## Check before sending
 
 - Open the exact email a real recipient would get, with today's data, and follow the button to the end

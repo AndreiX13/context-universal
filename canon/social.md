@@ -73,6 +73,22 @@ experiments elsewhere. Wording effects are small. Use this to choose what to try
 two almost identical things and one difference, in numbers; a small gesture and a large loss; a new right, then its conditions;
 numbered steps with the answer delayed once. Titles built on a percentage ("94%", "99%") were below the median.
 
+## The profile itself: name, bio, cover (read 28 December 2026)
+
+- **Display name = brand, then what the business does,** 30 characters at most, the same on TikTok and Instagram.
+  TikTok caps the nickname at 30 and allows one change every 7 days (support.tiktok.com, Hungarian and Norwegian
+  pages, read through a search result). Instagram: two changes in 14 days, from secondary sources only.
+- **Pick the word from local search suggestions,** per country and per network, before choosing by ear. A word that is
+  right in the trade can mean something else to the public. Suggestions show the meaning, not the volume.
+- **Put the second word in the bio.** Instagram matches text against usernames, bios and captions, and advises a name
+  related to the content (about.instagram.com, 2021).
+- **Do not put the name of a state system in yours:** it can read as the official account (our judgement).
+- **LinkedIn Page cover: 1512 x 256 px,** PNG or JPEG, 3 MB at most; logo 400 x 400
+  (linkedin.com/help/linkedin/answer/a563309). Guides that print 1128 x 191 are out of date. The logo covers about
+  x 45-286, y 134-256 on desktop (manypixels.co, 10 October 2026); on the phone app we have no measurement.
+- **Fill in industry, company size and overview:** without them "Invite to follow" is not available, and the custom
+  button needs a Premium Page (linkedin.com/help/linkedin/answer/a553372).
+
 ## AI labels: check per network, before posting
 
 | Network | What it asks | Read on |
