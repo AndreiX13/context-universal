@@ -65,6 +65,22 @@ Run the comparison monthly by script and send an alert above 1%.
 5. **Close the sum.** Rows in the file = rows in the database + rows set aside. Look for the difference even if
    it is five rows in a million.
 
+### Check with a second reader, not with the importer (27 Dec 2026)
+
+A table was declared identical to the official files because the same importer had read both sides. A reader
+written from scratch found the faults that both sides shared.
+
+- **Count record starts in the raw file** with a separate script, then compare with the rows imported. The two
+  numbers must be equal, file by file.
+- **Zero rows is a fault, not a result.** Three quarterly files had no header and another separator.
+- **A line break inside unquoted text** splits a row. Join the pieces, but never when the next line already
+  looks like a new record: a leftover joined to it shifts every column.
+- **Letters: read the bytes.** Older files were in Windows-1252, a later one in Windows-1250, with a few UTF-8
+  lines mixed in. "½", "Ø" and "²" settle the first, the national letters the second. Decide line by line.
+- **Header typos.** One missing letter in a column name left the buyer's tax number empty for nine years.
+- **Files saved through a spreadsheet** carry trailing commas and `#NUM!` in place of amounts. The amount is lost
+  at the source: leave it empty and say so.
+
 ## What others do (read 25 Dec 2026)
 
 | Site | Worth taking |
