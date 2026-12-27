@@ -54,6 +54,73 @@
 This outro is part of the video. The rule against a signature line in post descriptions (directive 13)
 stays as it is.
 
+## What makes a clip better (read on 26 December 2026)
+
+Correlations, mostly from companies that sell testing or launch films. Our own clips decide.
+
+- **Two kinds of clip.** System1 and TikTok, 887 ads
+  ([page](https://system1group.com/creative-effectiveness-tiktok)): "showmanship" (characters, story, a place,
+  people talking to each other, a pause or a whisper) went with +54% attention, +39% memory and, for small brands,
+  2.4x conversion. "Salesmanship" (heavy text, fast cuts, figures, demo) went with +88% conversion, but −76% awareness
+  for small brands. Ads that stir nothing: −27% conversion. A feed made only of explainers needs some stories.
+- **The brand in the first two seconds**
+  ([same study](https://system1group.com/blog/how-to-make-entertaining-short-form-ads-for-tiktok-social)): a sound cue
+  +191% recognition, the logo in context +182%, a character +57%; a bare logo −30%. Up to four cues, not more. Put the
+  logo on something the product really does (its alert, its ticket), and let the sound land on that same frame.
+- **The sound sign.** Known ones have five or six notes over about three seconds, and some were later cut to three;
+  notes may follow the syllables of the name; rising reads as livelier, falling as more pleasant
+  ([Keller and Spence, 2023](https://expertjournals.com/ark:/16759/EJM_1108spence91-117.pdf)). Measure the key of the
+  music first and write the sign in it, without a third, so it fits major and minor. A short form at the start, the
+  long form after the last word. It wins by repetition. "8.53 times more recall" is a misquote of Ipsos.
+- **Pace.** Engagement peaks at moderate stimulation: about 12 shots in 60 seconds; 24 is already too much
+  ([arXiv 2604.19995](https://arxiv.org/abs/2604.19995), 1,200 Reels plus 14,492 clips).
+- **One thread.** Fragmented short clips are remembered worse than one continuous video
+  ([Communications Psychology, 2026](https://www.nature.com/articles/s44271-026-00476-x), abstract). Carry one object
+  from the first frame to the last. Applying this to a 25-second clip is our inference.
+- **Proof before explanation.** The most liked launch of the year opens on the product working, before it is explained
+  ([Launch Archive](https://launcharchive.ai/blog/launch-video-examples), 28 launches taken apart). Other openings that
+  are not questions: what the thing is *not*, one piece at a time; a number as the set behind the speaker.
+- **The awarded films of 2026** share one visual rule for the whole world, one person to follow, and a change that is
+  felt rather than seen ([Coinbase](https://musebyclios.com/?p=127910),
+  [Hornbach](https://www.epica-awards.com/news/film-grand-prix-hornbachs-perfect-storm)).
+- **Not found:** a study that isolates a hook without words. The "1.3 seconds" and "1.7 seconds" on blogs have no
+  primary source; do not use them.
+
+## A person walking in front of the animation (tested 26 December 2026)
+
+The look: someone walks and talks, while words and buildings appear behind them.
+
+- **Smooth footage first.** 24–30 fps footage inside a 60 fps video holds frames unevenly (2, 2, 3), and a camera that
+  follows the person turns each hold into a jump. Convert the footage to 60 fps first (on a Mac, VideoToolbox
+  `VTFrameRateConversion`, about 10 s for 5 s of 1080p; give it your own copies of the frames, otherwise the output can be
+  black with no error), then cut the person out, then smooth the track the camera follows. Check the render: the difference
+  between neighbouring frames should not alternate between large and small.
+- **Three layers:** the footage, the graphics, and the person cut out and placed again on top. Remotion documents the
+  same recipe ([video matting guide](https://www.remotion.dev/docs/video-matting-guide)); on a Mac, Apple Vision does
+  the cut locally: `VNGeneratePersonSegmentationRequest` for the person, plus `VNGenerateForegroundInstanceMaskRequest`
+  when they hold or push something.
+- **What made our test look real:** the mask averaged over three frames (no flicker), its edge pulled in by 3 px (the
+  old wall's light stays out), a soft shadow under the feet, one grain over everything, and graphics in a colour the
+  clothes are not.
+- **One perspective.** Walls, windows and lettering live in the same CSS 3D scene, so the words turn with the building.
+- **Carry something over.** The word seen in the real corridor became the sign on the drawn building.
+- **Filming:** phone on a tripod, vertical, chest height; the person walks 6–8 steps towards it; a background that
+  differs from the clothes; free space above and beside. Then no camera tracking is needed. Handheld needs it: 1/250 s
+  shutter, exposure, focus and white balance locked, no zoom, stabilisation off
+  ([MotionMaster](https://www.motionmaster3d.com/blog/how-to-shoot-footage-for-camera-tracking)); Blender's tracker is
+  free. We have not tested the handheld route.
+- **What two strong clips of this kind do** (108 s and 144 s, watched frame by frame on 26 December 2026): the presenter
+  is in about four frames out of five; they point and the word appears where the hand points; each word is attached to
+  something in the shot (a tank, a truck, a sample), lit like the place, with a shadow on the ground; the subtitle does not
+  repeat a word already in the scene; at the hardest word the world turns black and white while the person keeps their
+  colours. In the story clip, big words appear only in the first 31 seconds; after that the person, the places and one
+  object carry it.
+- **Moving between places without an effect:** the person leaves the frame on the right and enters the next place from
+  the left, at the same pace. Save the whip (0.4–0.6 s, mirrored edges) for the turn of the story.
+- **Do not cover the word:** the head may hide the lower part of one or two letters, not half the word.
+- The effect alone does not bring views: on one channel we measured, clips with words set in the scene had the same
+  median as the rest.
+
 ## Real footage first
 
 - Each scene that names something from the real world shows it filmed; a photo only when no footage can
@@ -62,9 +129,16 @@ stays as it is.
   (`filetype:video incategory:"CC-Zero" construction`), one request every 5–6 seconds. Pexels, Pixabay,
   Unsplash and Mixkit are downloaded by hand by the owner; never work around a site's check.
 - Read the licence on each file's own page and write it in `SURSE.md`, next to the files.
-- Crop out shop names, brands and number plates. People in stock footage are never presented as our
+- Once the shots are cut for the edit, delete the downloaded original (owner, 27 Dec 2026); keep the cut pieces and the `SURSE.md` row.
+- Crop out shop names, brands and number plates. The Pexels terms (sections 5–6, read 27 Dec 2026) allow commercial,
+  modified use without credit, but not visible trademarks or logos next to goods and services. The small ones hide on
+  gloves, tools and clothing: check at full size, on the rendered frames. A mark that cannot be cropped out is
+  blurred frame by frame; when the lettering is smeared or near the edge, track a sharp spot beside it and blur at a fixed offset. People in stock footage are never presented as our
   team, and foreign footage is never presented as a Romanian project.
 - One look for all footage: the same colour table, a flat veil under the text, common grain.
+
+- **One object crosses the whole clip (owner-approved pattern, 28 December 2026).** The hook is real footage; an object from it (a pellet held in a hand) drops into a drawn world and passes through every scene until the deadline. 17–23 seconds, for clips about one trade.
+- **Small landscape footage (1280×720) can still fill a vertical frame** when part of it is plain and light: the title goes there, in dark text. Convert to 60 fps first, then crop and enlarge. If the footage shows a different species, breed or product than the text names, crop it out and draw the right one.
 
 ## Voice, sound, text
 
@@ -96,12 +170,47 @@ stays as it is.
   voices, 25 Dec 2026: CUI and DUAE in capitals were spelled out by all three; written as "cui" and "du-a-e", none did.
   A hyphen can change a sound ("ai-ti" came out as "aiți", "ai ti" did not). Where a transcript writes the same thing for
   both readings, measure the sound itself (the first vowel of "ai ti" is open, that of "it" is closed).
+- **Whose voice it is.** Library voices cannot be exported; the provider keeps the model and you get audio. Cloning one from
+  its own output needs that person's consent ([use policy](https://elevenlabs.io/use-policy)). A library voice with no notice period can vanish at once
+  ([voice library docs](https://elevenlabs.io/docs/product-guides/voices/voice-library)), so check it before building a series on it. Your own voice: an instant clone wants 1–2 clean
+  minutes, at most 3; a professional one wants 30 minutes to 3 hours. Eleven v4 also copies breath, noise and room echo
+  (read 27 Dec 2026). Reading each short script yourself costs no credits at all.
+- **No coughs, sighs or breaths (owner, 27 Dec 2026).** A generated voice adds them by itself, without any tag asking:
+  0.2–0.5 s of blown air after a word, and a loud throat noise at the start of a line that was generated alone. The
+  provider's timestamps count that noise as the first word, so a check on timestamps or on the transcript misses it.
+  What works: align the letters on the sound (CTC), find where each word really ends and the next one starts, and
+  silence what is left between them. Below 400 Hz, speech, even hoarse, stayed above −40 dB and breath stayed below
+  (measured on 6 voiced endings and 11 breaths, voice at −16 LUFS). Fade out over 70 ms, back in over 10 ms.
+  Effects can sound human too: an air whoosh reads as a sigh, a short scrape as a sneeze. Run every new effect through
+  an AudioSet tagger that works offline (AST, 527 classes, BSD-3) and reject it if a body sound is among the first labels.
 - **One take per clip, with a direction on every line.** Lines bought one by one all start and end alike, and sound read
   word by word. The whole script goes in one request, each line with a short direction for tone that follows the meaning
   ("matter-of-fact, clear", then "warm, encouraging"). Measured on one clip and one voice: the pitch difference between
   lines rose from 0.2 to 1.1 semitones, the pace from 4.2 to 4.8 syllables per second. Then cut the take into lines at
   the silence measured in the audio: the returned timings were 0.1–0.2 s late, and cutting by them left the start of the
   next line at the end of the previous one. A line is verified again after every new cut.
+- **Right words can still be said wrong.** A transcript and a pause length do not hear melody. Two more automatic checks
+  (26 Dec 2026), after the owner heard a sentence broken in two and an acronym stressed on the wrong syllable:
+  - **The phrase must hold together.** Align the audio to letters, read the pitch. If the voice falls to its own floor, as
+    at a full stop, goes silent and restarts high while the sentence is not finished, the take fails. In our case the
+    cause was a comma followed by a word in capitals; sending the text without that comma fixed all four new takes.
+    The comma stays on screen.
+  - **Acronyms are compared with a sample the owner picked,** and with the one the owner rejected: length, loudness and
+    pitch of each vowel. How an acronym is stressed is the owner's choice, not a guess.
+  - **Every fault the owner reports becomes a permanent example** before the check is changed: rejected takes must fail,
+    approved takes must pass. If one is judged wrong, the check is not used.
+  - **What did not work:** a general stress detector trained on 1,417 words, with stress marks from the RoLEX dictionary,
+    was right on only 69% of unseen clips. Say so, and do not use it as a gate.
+- **Paid voice has a budget, checked before every request** (owner, 26 Dec 2026: "a system that does not use up the
+  monthly limit, and still one clip a day"). One full reading of a 30-second clip costs about 240 credits. Most of the
+  money goes elsewhere: on several variants of every sentence, on voice and pronunciation trials, and on readings bought
+  by a faulty check. The rules, kept in code and not in a note:
+  - One function buys. It reads the real use from the provider first (a free request) and refuses if the credits left
+    would not cover one reading for every remaining day without a voice.
+  - One reading per clip, after the text is approved. If one sentence fails, only that sentence is read again.
+  - The same complaint twice in a row means the check or the text is wrong. Stop buying and look at the recording.
+  - A check that can trigger a purchase is itself tested first, on recordings known to be good and known to be bad.
+  - Tone tags are billed like text: two or three words each, and no pause tag after punctuation.
 - **More than one voice:** each voice has a role (numbers and law; stories and courage; explanations), and the same voice
   never runs two days in a row. The clip keeps one voice from start to end.
 - **Choosing a voice:** the same two sentences for every candidate, all brought to the same loudness, because the

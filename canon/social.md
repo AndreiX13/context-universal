@@ -131,7 +131,23 @@ ask for a search by name or for a message instead.
   evidence for a hidden "shadowban"; [low views do not necessarily mean a broken rule](https://www.tiktok.com/community-guidelines/en/fyf-standards) **[official]**.
 - **Tell two problems apart:** not shown (few impressions) or shown and skipped (many impressions, few who stay).
   The second is about the first second and the length, not about the account.
-- **A cover fixes the profile page, not the reach:** Shorts viewers do not see it in the feed.
+- **A cover fixes the profile page, not the reach:** Shorts viewers do not see it in the feed. For TikTok we found no
+  independent test showing that covers raise For You views (searched 27 Dec 2026).
+- **The brand colour is an accent, not the paint.** We measured the last nine covers of 13 respected YouTube channels
+  (27 Dec 2026): the red range filled 1–7% of the surface on 12 of them and 30% on The Economist. A profile where one hue
+  fills most of every cover reads as one repeated picture. Keep photos in their own colours and put the brand colour on
+  one band.
+- **A little clickbait: name the subject, hide one piece, give it within 10 seconds.** In 8,977 headline experiments the
+  best click rate sat between too vague and too concrete ([Scientific Reports](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11704130/)).
+  Simpler words won in over 30,000 tests at The Washington Post and Upworthy (Science Advances, "Reading dies in
+  complexity"). All of it is US news, not clips. Meta demotes posts that withhold information or sensationalise
+  ([Meta](https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/clickbait-links/)).
+  Patterns: a big sum next to a banal object; two halves that clash; a scare resolved on the same image.
+- **Judge the profile as one grid.** Bright daylight photos, brought to the same average light; the title at the same
+  height on clips and photo posts (3:4 for both); one brand-colour band per image. Photos shot dark for a duotone do
+  not fit next to natural ones: replace them, do not brighten them.
+- **Clickbait that stays honest:** the hook is the true fact, shortened. Faces are not a rule: thumbnails with and
+  without them performed about the same ([Search Engine Journal](https://www.searchenginejournal.com/do-faces-help-youtube-thumbnails-heres-what-the-data-says/563944/)).
 - **Do not re-upload to restart a clip.** Check cover, text and settings before posting; let the content check finish.
 - **Judge an account after about 20 clips.** We found no study on brand-new accounts.
 - **Where TikTok views come from:** For You 73%, profile 11%, hashtags 10%, search 4%, followers 2% (Metricool, 2.31 million
@@ -143,6 +159,32 @@ ask for a search by name or for a message instead.
   6.2% engagement rate and raw phone footage 6.5%, against 6.4% overall; clips tagged for shopping had 1.4%
   ([Net Influencer, 12 September 2026](https://www.netinfluencer.com/tiktok-audiences-are-pulling-toward-six-formats-and-scrolling-past-the-ones-built-to-sell-q2-editing-format-index-finds/)) **[vendor data]**.
   Test it in pairs with the usual clip. In Business, raw phone footage has the highest typical rate.
+
+## A new account with few views (27 December 2026)
+
+- **Know the normal range first.** Accounts under 1,000 followers: median 406 views, 62% of clips under 500, and no baseline
+  before 20 clips ([Viewlify, 1 Dec 2026](https://viewlify.app/blog/how-many-views-is-good-on-tiktok), 137 accounts in that
+  group, more active than average) **[vendor]**.
+- **Measure the closing line as a share of the clip.** Six seconds is 7% of an 84 s clip and 28% of a 21 s one. Finishing the
+  clip is an official signal, so a short clip needs a shorter ending. Our reading; to be tested in pairs.
+- **Read the retention curve before blaming the account.** On one new account almost all views came from For You, yet most
+  viewers left within the first 3 seconds. The account was being shown; the opening was skipped. When almost nobody
+  reaches the end, the closing line matters far less than the first second.
+- **One clip, one trade.** The trade's object is moving in the first frame, and the same words are in the voice, on screen, in the
+  description and in the hashtags. A test in progress, not a result.
+- **Hashtags: up to five, about the subject.** Posts with five reached 18% more people than the same account's posts without
+  ([Buffer, 1 Dec 2026](https://buffer.com/resources/tiktok-hashtags-data/), 9.5 million posts) **[vendor study]**; Viewlify
+  finds no difference in views. Nobody measured niche against broad tags.
+- **Posting hour, short video (tables read 28 Dec 2026):** evenings win in the three large 2026 studies, by a small margin.
+  YouTube Shorts: 7 p.m. is among the top three slots every day, noon to 5 p.m. is weak except on Friday
+  ([Buffer](https://buffer.com/library/best-time-to-post-on-youtube/), 1.8 million videos). TikTok: 6–8 p.m.
+  ([Metricool](https://metricool.com/best-time-to-post-social-networks/), 2 million posts) or 6–11 p.m., with Sunday 9 a.m. and Monday 1 p.m. as single peaks
+  ([Buffer](https://buffer.com/resources/best-time-to-post-on-tiktok/), 7.1 million). Instagram: about 8 p.m.; Facebook: noon to 2 p.m. (Metricool) or evenings
+  ([Iconosquare](https://www.iconosquare.com/blog/best-time-to-post-on-social-media), 4 million posts, each compared with the account's usual post: +2 to +11%).
+  No study covers Romania. The gain is too small to redo posts already scheduled; the first second matters more. Compare with your own numbers after 20 clips.
+- **Mentioning another account** goes with over 20% more reach under 10,000 followers
+  ([Metricool, 16 Jul 2026](https://metricool.com/how-to-get-more-views-on-tiktok/)) **[vendor, correlation]**.
+- **No study found** for following others, commenting on others' clips or video replies as a cause of reach.
 
 ## Measuring what it brings
 
