@@ -149,6 +149,8 @@ it on day one.
 - **Row to page:** same `view-transition-name` on the row and the page, and on the number alone. The page must
   have content on the first frame: fill it from the list's cached item (`placeholderData`), otherwise the
   number has nowhere to land. View Transitions need WebView 111+ and iOS 18+; keep a plain fallback.
+  Two elements with the same name cancel the whole transition, and a page opened from another page has two. Set
+  the names in code only while the row grows, and let every other screen slide in.
 - **Springs:** compute the keyframes once and give them to `element.animate`, with the finger's speed as the
   starting velocity. Do not draw with `requestAnimationFrame`: iPhone web views hold it at about 60 a second
   ([WebKit 294338](https://bugs.webkit.org/show_bug.cgi?id=294338)). Android values:
@@ -166,6 +168,17 @@ it on day one.
   scrolling, longest frame when a page opens. Report what got slower too.
 - **Let the owner hold it.** Serve the built app and the probe API from the Mac over Wi-Fi (`vite preview --host`
   with a proxy to the API) and open it on their own phone. No store, no build minutes. Haptics do not work there.
+
+From prototype to product (28 Dec 2026):
+- **Read the real server's routes before trusting the prototype.** The probe server had been kinder than the real
+  one: it cleared the "new" mark on a route that does not do that, and it sent a date under another name. Kept
+  items would have come back as new. Make the probe server answer exactly like the real one, then test.
+- **"Remove" on the phone must mean what it means on the site.** Archiving filled another list; deleting also told
+  the automatic search not to add the item again.
+- **Fast gestures make many requests.** Send one per card, batch the rest at the end, and check the rate limit.
+- **Say what did not reach the server** on the last screen, and let the person take those again.
+- **Test the card at 320 x 568 and with text at 150%.** A fixed-height card lost its title and ran over the buttons;
+  container queries on the card's height plus an inner scroll fixed both.
 
 Traps while testing in headless Chrome:
 - A weak test password opened Chrome's leaked-password warning, which silently blocks every touch. Use a long
