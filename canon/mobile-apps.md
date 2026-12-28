@@ -131,3 +131,45 @@ it on day one.
 - **Invoices:** kept 5 years, counted from 1 July of the year after the financial year ends (Law 36/2023,
   new art. 25 of the Accounting Law 82/1991, [text](https://legislatie.just.ro/Public/DetaliiDocument/263884)).
   Many privacy policies still say 10.
+
+## 8. Interface and motion: what makes an app feel special (read 28 Dec 2026)
+
+> Owner, 28 Dec 2026: "Fa research pe partea de UI UX ... sa avem totul impecabil, smooth ... ceva special,
+> inedit". Method: read the platform docs, the award winners and the competitors' store pages, pick **one
+> object**, build it with real data, measure it against the current version.
+
+- **One object carries the app.** Flighty follows a flight; every screen, widget and lock screen shows the same
+  thing in the same shape ([Behind the Design](https://developer.apple.com/news/?id=970ncww4)). Choose the
+  number people open the app for (time left, ACWR, order status), make it the first thing in the row, let it
+  grow into the detail page and put it on the lock screen.
+- **Check what is already common before calling it new.** Read the competitors' store pages, version notes and
+  low-star reviews on the day. An AI assistant and a morning digest were already taken; the lock screen was not.
+- **A finite pile beats an endless feed for new items:** one question per item, progress, undo, an end screen.
+  Gestures are hard to discover, so every swipe also has a visible button.
+- **Row to page:** same `view-transition-name` on the row and the page, and on the number alone. The page must
+  have content on the first frame: fill it from the list's cached item (`placeholderData`), otherwise the
+  number has nowhere to land. View Transitions need WebView 111+ and iOS 18+; keep a plain fallback.
+- **Springs:** compute the keyframes once and give them to `element.animate`, with the finger's speed as the
+  starting velocity. Do not draw with `requestAnimationFrame`: iPhone web views hold it at about 60 a second
+  ([WebKit 294338](https://bugs.webkit.org/show_bug.cgi?id=294338)). Android values:
+  [Material, Motion](https://github.com/material-components/material-components-android/blob/master/docs/theming/Motion.md).
+- **120 Hz iPhones** need `CADisableMinimumFrameDurationOnPhone` in `Info.plist`. Public key; skip plugins that
+  use private APIs. Confirm on a real Pro phone.
+- **Lock screen, iPhone:** a Live Activity stays active at most 8 hours and carries 4 KB, so it fits the last day,
+  not the whole wait. From iOS 26 the app can schedule its start with no server. AlarmKit (iOS 26) rings
+  through Silent mode, with consent.
+- **Lock screen, Android:** Live Updates (Android 16) are only for something under way that the person started;
+  upcoming calendar events are not allowed. Exact alarms are refused by default from Android 14.
+- **Native bottom bar with Liquid Glass over a web view:**
+  [@capawesome/capacitor-tab-bar](https://capawesome.io/docs/sdks/capacitor/tab-bar/), Capacitor 9, iOS only, version 0.2.
+- **Measure before and after with the same script,** CPU slowed 4 times: first data on screen, late frames while
+  scrolling, longest frame when a page opens. Report what got slower too.
+- **Let the owner hold it.** Serve the built app and the probe API from the Mac over Wi-Fi (`vite preview --host`
+  with a proxy to the API) and open it on their own phone. No store, no build minutes. Haptics do not work there.
+
+Traps while testing in headless Chrome:
+- A weak test password opened Chrome's leaked-password warning, which silently blocks every touch. Use a long
+  random one and `--disable-features=PasswordLeakDetection`.
+- `Page.startScreencast` records at 1x. Start Chrome with `--force-device-scale-factor=2` and set
+  `deviceScaleFactor: 0` in the emulation to record at 2x.
+- Give every DevTools call a timeout, or one stuck call hangs the whole run.
