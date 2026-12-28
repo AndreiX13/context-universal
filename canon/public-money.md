@@ -31,7 +31,7 @@ Each of these can go unnoticed for a long time, because the pages still look ful
 - **Old notice numbers repeat.** Two authorities can share a number, and one record replaces the other.
   Before joining two tables by a number, count how many buyers share it. The key is number plus buyer, in the
   import, in every join and in the "fill the blanks" step. Without it, one record keeps its name and takes the date,
-  the tender and the bid count of another (28 Dec 2026: more than a quarter of the old award-to-tender links).
+  the tender and the bid count of another (seen 28 Dec 2026).
 - **Name and tax number must come from the same row.** When the winner has no code in the file, leave it empty. A code
   borrowed from the next row puts a foreign builder's bridge on a furniture maker's page. Check every pair against the
   file, largest amounts first.
