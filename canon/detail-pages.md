@@ -56,3 +56,10 @@
 - **The record must not wait for the lists under it.** Similar items and history scan a whole category and are slow exactly
   when nobody has opened it lately. Load them after the record, and request a list only if the page will show it: measure
   first how often it is fetched and then hidden. Draw the placeholder with the same table, so the page barely moves.
+
+## Before calling it done (added 2026-12-28)
+
+- **Open the record with the least data, not only the richest one.** Every section title must disappear, or be followed by one useful sentence, when its content is empty. A component that returns nothing still leaves the title its parent wrote.
+- **Press every button until its result shows.** A button named after a tab ("Upload in Submission") says nothing; name the action ("Upload the documents") and do it in place. Switching tabs and scrolling to a box that loads later fails silently on a slow request.
+- **A category photo appears only on categories that say the same thing.** Keep an explicit "no photo" entry for the sub-categories the parent's photo would misrepresent, then count the effect on a few hundred real records.
+- **On a phone, a separator after an inline button falls to the start of the next line.** Put the separator and the trailing word inside the same inline element.
