@@ -29,6 +29,14 @@ Each of these can go unnoticed for a long time, because the pages still look ful
 - **One winner kept per notice.** If the notice number is the unique key, a notice with many lots or many
   winners keeps only its first row. Key contracts by notice, authority, contract number and winner.
 - **Old notice numbers repeat.** Two authorities can share a number, and one record replaces the other.
+  Before joining two tables by a number, count how many buyers share it. The key is number plus buyer, in the
+  import, in every join and in the "fill the blanks" step. Without it, one record keeps its name and takes the date,
+  the tender and the bid count of another (28 Dec 2026: more than a quarter of the old award-to-tender links).
+- **Name and tax number must come from the same row.** When the winner has no code in the file, leave it empty. A code
+  borrowed from the next row puts a foreign builder's bridge on a furniture maker's page. Check every pair against the
+  file, largest amounts first.
+- **After a bulk correction, export again and repeat the whole comparison.** Build the key from another column than
+  the first time. That is how a few rows matched to the wrong buyer were found and restored from the saved copy.
 - **Day and month swapped.** Files switch between day-first and month-first. Decide per file, from a value
   above 12, and check that every date falls inside the file's own quarter. If the first rows only hold days
   1-12, they prove nothing: let the quarter in the file name decide (26 Dec 2026, one file was sorted by day).
