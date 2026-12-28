@@ -86,8 +86,10 @@ written from scratch found the faults that both sides shared.
 Measured on all official contract files, about 2.4 million contracts. The first authority looked right; the faults showed
 on the next three. Always try the table on at least four buyers of different kinds.
 
-- **Wrong amounts: compare with the buyer's own estimate.** Up to 3–5 times the estimate, contracts are plausible. Above
-  5 times start the amounts with one extra digit, near 100 and 1,000 times the ones with a lost decimal point. When the
+- **Wrong amounts: compare with the buyer's own estimate.** Plot the ratio on all files before
+  choosing the limit. Ours had a peak at 4.5–5.5: good contracts whose estimate was written in euro and labelled in the
+  local currency. Above 6 start the amounts with one extra digit, near 100 and 1,000 the ones with a lost decimal point.
+  A limit set at 5, from the first sample, would have thrown out good contracts. When the
   estimate itself is tiny (1, 185), the estimate is wrong, not the contract: use the test only from a sensible minimum.
   A few hundred contracts held tens of billions. List them beside the table, with both numbers; do not add them.
 - **The same figure in two currencies** on one contract is one contract. Keep the local currency.
