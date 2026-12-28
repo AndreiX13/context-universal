@@ -10,7 +10,8 @@ For any rule that picks things for a person: alert filters, recommended categori
 4. **Split the groups.** People with history and people without it are two different products. One average hides the weak one.
 5. **Give the interval.** Resample people, not events: one busy person must not decide the result.
 6. **Compare variants on the same sample.** A difference between two samples proves nothing.
-7. **Check the simulation against the real code** on a few cases before believing a number. Explain every difference.
+7. **Confirm on people the tuning never saw.** Ours fell from 8.5 points on the tuning sample to 4.1 on fresh companies. Quote the second number.
+8. **Check the simulation against the real code** on a few cases before believing a number. Explain every difference.
 
 ## Traps we hit
 
