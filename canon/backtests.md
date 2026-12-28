@@ -13,6 +13,13 @@ For any rule that picks things for a person: alert filters, recommended categori
 7. **Confirm on people the tuning never saw.** Ours fell from 8.5 points on the tuning sample to 4.1 on fresh companies. Quote the second number.
 8. **Check the simulation against the real code** on a few cases before believing a number. Explain every difference.
 
+## Ranked lists
+
+- **Compare with chance first.** A top-five hit rate means nothing until you know what a random five from the same list would catch.
+- **Ask two questions, in order:** is the right answer in the list at all, then how high does it sit. A better order cannot repair a list that leaves the answer out.
+- **Test one signal at a time, and check it on both halves of the sample.** On first sales to public bodies, size, frequency and number of suppliers ordered the list equally well (10%); putting the seller's own town first took it to 18%, against 4% by chance.
+- **Name the list for what it is.** At 18% it says whom to contact, not who will buy.
+
 ## Traps we hit
 
 - **Catch and cost must use the same matching.** In the first run, very broad categories counted for the catch and not for the cost, so the widest rule looked free. Two paths for one rule will drift; use one function for both.
