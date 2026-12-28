@@ -169,6 +169,9 @@ it on day one.
 - **Let the owner hold it.** Serve the built app and the probe API from the Mac over Wi-Fi (`vite preview --host`
   with a proxy to the API) and open it on their own phone. No store, no build minutes. Haptics do not work there.
 
+- On a busy computer frame times lie (38 to 95 ms for the same code). Compare the thread's CPU time instead
+  (`tdur` in a Chrome trace), several openings, median.
+
 From prototype to product (28 Dec 2026):
 - **Read the real server's routes before trusting the prototype.** The probe server had been kinder than the real
   one: it cleared the "new" mark on a route that does not do that, and it sent a date under another name. Kept
