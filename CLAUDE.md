@@ -145,6 +145,7 @@ disagrees with canon, **canon wins.**
 | [`canon/interaction.md`](canon/interaction.md) | Forms, focus, targets, states, feedback, Romanian number and date formats |
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
+| [`canon/backtests.md`](canon/backtests.md) | Testing a rule that chooses (alerts, recommendations, filters) on the past: freeze a date, catch next to cost, groups, interval |
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
 | [`canon/greetings.md`](canon/greetings.md) | Greetings and holiday cards: one idea from the trade's own words, no salutation, no offer; what the evidence says about humour and thanks |
 | [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
