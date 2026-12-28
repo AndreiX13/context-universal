@@ -1,0 +1,51 @@
+# Canon: Detail pages
+
+> One record opened from a list: a tender, an order, a listing, a client. How to choose the container,
+> what comes first, and how to turn an official text into facts without inventing any. Measured and
+> read on 28 Dec 2026.
+
+## Panel or page
+
+- **A side panel when people go through many records one after another**, and the list behind it still
+  helps them. **A full page when the record has many sections or tabs, or needs its own address.**
+  ([saasframe.io](https://www.saasframe.io/md/blog/saas-detail-page-design-examples),
+  [saasui.design](https://www.saasui.design/blog/saas-slide-over-drawer-panel-ux-patterns))
+- **When both jobs exist, build one component with two modes**, not two screens. The panel carries
+  "previous / next", Escape and a link to the full page; the page keeps the open tab, the position in
+  the list and the way back, filters included.
+- **Moving to the next record keeps the tab open**, so people can compare the same thing across records.
+- Keyboard shortcuts never fire while the person is typing, and never assume the event target is an
+  element.
+
+## What comes first
+
+- **State, title, the two numbers that decide, the action.** Bring a Trailer puts the amount and the time
+  left on one row under the title. Measured there: title 32/38 px on desktop and 22/26 px on phones;
+  facts box 300 px beside a 620 px text column.
+- **Titles written by others can be very long.** Cap them at three lines, with a control that shows the
+  rest. Before the change, one real title filled the whole first phone screen.
+- **The facts box holds what changes the decision**, in pairs of label and value. On phones it comes
+  before the long text; contact details come last.
+- **Never repeat a fact** already in the head of the page inside the tabs.
+- **A photograph stays clean**: no dark layer, no text over it apart from a small label. On phones it goes
+  under the numbers. A picture of the wrong trade is worse than no picture.
+- **When the record is closed**, the countdown becomes the date; the state is already in the label.
+
+## Turning an official text into facts
+
+- **Take the fact from a structured field; show the text under it.** A short list made from fields can be
+  checked line by line. A generated summary cannot, and may need a label.
+- **Test the field against the text before you trust it.** In 100 notices, a field said "no guarantee" 86
+  times, and in 7 of those the text still mentioned one. So "required" is shown, "not required" never is.
+- **Show a sum only when the sentence has one sum and is about that subject.** Otherwise say that it is
+  required and show the paragraph.
+- **Cutting sentences at a full stop breaks on abbreviations** ("no. 2/2017", "art. 178"). Test the cut on
+  real texts, in every place that does it: the same bug was fixed on the server and still lived in the page.
+- **Missing data is named, with where to find it.** Do not fill the page to look complete.
+- **One way to count days.** The list and the detail page use the same function, or they will disagree.
+- **What people see, search engines get too**: same facts in the server HTML and in the structured data.
+
+## Checks
+
+- Real records of every kind: long title, many lots, no description, closed, changed deadline.
+- Contrast, no sideways scroll at 390 px, and every shortcut pressed in a real browser.
