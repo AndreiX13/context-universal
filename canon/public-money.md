@@ -81,6 +81,28 @@ written from scratch found the faults that both sides shared.
 - **Files saved through a spreadsheet** carry trailing commas and `#NUM!` in place of amounts. The amount is lost
   at the source: leave it empty and say so.
 
+## Ranking the winners: what one test page hid (28 Dec 2026)
+
+Measured on all official contract files, about 2.4 million contracts. The first authority looked right; the faults showed
+on the next three. Always try the table on at least four buyers of different kinds.
+
+- **Wrong amounts: compare with the buyer's own estimate.** Up to 3–5 times the estimate, contracts are plausible. Above
+  5 times start the amounts with one extra digit, near 100 and 1,000 times the ones with a lost decimal point. When the
+  estimate itself is tiny (1, 185), the estimate is wrong, not the contract: use the test only from a sensible minimum.
+  A few hundred contracts held tens of billions. List them beside the table, with both numbers; do not add them.
+- **The same figure in two currencies** on one contract is one contract. Keep the local currency.
+- **A personal identity number can sit in the "tax number" field.** The state published thousands. Drop it when reading,
+  never send it in an API answer or a link, show initials. Foreign tax numbers can have the same length: also check
+  that the birth date inside is possible.
+- **Foreign firms come with several codes** (with and without the country prefix). Merge by name when the code is not in
+  the national register, and check the control digit before linking a bare number as a local firm.
+- **A comma is not a joint venture.** A quarter of the names caught by that rule were single firms ("Construction,
+  Installation and Assembly", "..., Inc"). Use the words for partnership, or two legal forms in one name.
+- **Two firms, same notice, same amount, no contract number:** a joint venture only for large sums; under a million they are
+  separate lots.
+- **Close the sum by a second path.** Raw contracts plus direct purchases, minus each excluded item by name, must give the
+  page total to the last unit.
+
 ## What others do (read 25 Dec 2026)
 
 | Site | Worth taking |
