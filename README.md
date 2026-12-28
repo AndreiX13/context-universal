@@ -17,7 +17,7 @@ CLAUDE.md              # the universal context — read every session (start her
 AUTHORING.md           # the one skill-authoring schema (resolves 3 conflicting source schemas)
 canon/                 # ONE source of truth per subject — skills defer to these
   anti-slop · motion · typography · color · spacing-8pt · copy · honesty
-skills/                # 24 curated skills (23 universal + 1 gated specialized)
+skills/                # 25 curated skills (24 universal + 1 gated specialized)
 commands/              # /design-review · /design-deslop · /decompile
 agents/personas/       # 9 reusable agent identities
 tools/                 # validate-skills.mjs (Node, Windows-native) · verifica-diacritice.py
@@ -48,6 +48,7 @@ wins. It applies to **any** visual output — app UI, slides, PDFs, diagrams, ar
 - **Research & knowledge work** — deep-research · capture · reflect · weekly-review · deep-work
 - **Marketing** — product-marketing (hub) · copywriting · cro · seo-audit · ai-seo · analytics ·
   emails · marketing-psychology · pricing · customer-research
+- **Video** — remotion-effects (tested zooms, transitions, text, charts, photo and interface effects)
 - **Specialized (gated)** — android-reverse-engineering
 
 ## How to use it
@@ -106,7 +107,7 @@ Progressive disclosure keeps it cheap — it does **not** load the whole repo ev
 
 | Always loaded (small) | Loaded only when relevant |
 |---|---|
-| the 6 directives + the canon index (Option A), or the 24 short skill descriptions (Option B) | a specific `canon/*.md`, a skill body, its `references/` |
+| the 6 directives + the canon index (Option A), or the 25 short skill descriptions (Option B) | a specific `canon/*.md`, a skill body, its `references/` |
 
 ### Update
 
@@ -123,7 +124,7 @@ node tools/validate-skills.mjs
 ```
 
 Zero dependencies, runs natively on Windows. Checks every skill against the one schema in
-[`AUTHORING.md`](AUTHORING.md). Current state: **24 skills · 0 errors.**
+[`AUTHORING.md`](AUTHORING.md). Current state: **25 skills · 0 errors.**
 
 ## Provenance
 
