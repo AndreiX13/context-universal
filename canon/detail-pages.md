@@ -49,3 +49,7 @@
 
 - Real records of every kind: long title, many lots, no description, closed, changed deadline.
 - Contrast, no sideways scroll at 390 px, and every shortcut pressed in a real browser.
+- **Open the record's address directly on the live site**, not only from the list. Client-side navigation hides a route
+  the server does not know: the page worked from the list and returned 404 on reload and in a shared link (28 Dec 2026).
+- Give every photograph the narrowest category it really shows; the longest matching code wins, and a category without an
+  honest picture stays without one.
