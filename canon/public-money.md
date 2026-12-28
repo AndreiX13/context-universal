@@ -102,6 +102,16 @@ on the next three. Always try the table on at least four buyers of different kin
   Installation and Assembly", "..., Inc"). Use the words for partnership, or two legal forms in one name.
 - **Two firms, same notice, same amount, no contract number:** a joint venture only for large sums; under a million they are
   separate lots.
+- **The same contract in a later file, with the firm's code written another way** (leading zeros, a country prefix, the
+  buyer's own number by mistake) escapes the replace-by-key rule and is counted twice, often with the old amount next to
+  the updated one. Few rows, but the largest contracts. Keep the newest file per notice, contract number and firm, matching
+  the firm by digits without leading zeros and by name.
+- **One contract with no estimate, larger than everything else together,** cannot be proved wrong. Add it, and say so in a
+  note under the table. Some are true (a nuclear plant), some are surely typing errors (a village school).
+- **When filling a column later, use the full unique key.** Contract and amount together; the contract alone gave the wrong
+  title to thousands. Count again with a separate script before publishing.
+- **Several versions of one official file:** take each missing field from whichever version has it.
+- **Test the finished code on the live database, read only, on the ten largest buyers.** Two faults showed only there.
 - **Close the sum by a second path.** Raw contracts plus direct purchases, minus each excluded item by name, must give the
   page total to the last unit.
 
