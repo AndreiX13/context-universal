@@ -53,3 +53,6 @@
   the server does not know: the page worked from the list and returned 404 on reload and in a shared link (28 Dec 2026).
 - Give every photograph the narrowest category it really shows; the longest matching code wins, and a category without an
   honest picture stays without one.
+- **The record must not wait for the lists under it.** Similar items and history scan a whole category and are slow exactly
+  when nobody has opened it lately. Load them after the record, and request a list only if the page will show it: measure
+  first how often it is fetched and then hidden. Draw the placeholder with the same table, so the page barely moves.
