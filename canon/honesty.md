@@ -31,6 +31,39 @@
   2026-08-05)", not "Legitimate ✓".
 - Let the user judge; give them the evidence, not your conclusion dressed as fact.
 
+## A public total is only as good as its largest rows
+
+Lesson from a production check, 23 Dec 2026: a headline sum built from public procurement data was inflated by two
+mistyped records that made up over a tenth of it. It had been on the site for months.
+
+- **Read the 20 largest rows before you publish a sum.** Typing errors (cents instead of units, an ID in the value
+  column) always end up at the top.
+- **For "a typical X", use the median, not the mean.** Here the mean was 17 times the median.
+- **One number, one label.** The same field was shown on two pages under two different names; one was wrong.
+- **Tie a price to the plan's name in code,** so changing the highlighted plan can't leave the wrong label behind.
+- **A list and the page it links to use the same query.** Otherwise the row and the page disagree.
+- **When you check new code against real data, bypass every saved copy.** A cached page proves only the old code.
+
+### Derived answers: percentages, counts, dates (24 Dec 2026)
+
+Same product, next day: sentences computed on the page from data already loaded were wrong, while the data was right.
+
+- **A percentage takes its top and bottom from the same query.** "The top 3 suppliers hold 3%" divided a list without
+  joint ventures by a total that had them; the real figure was 82%.
+- **The length of a list with a LIMIT is not a count.** "Clients (6)" was the page size. Send the real count along.
+- **"Most often" needs its own sort.** Looking for it inside a top 12 by value gives the wrong name.
+- **Import date is not publication date.** Check a displayed date on rows imported in bulk, not only on today's.
+- **A period in a caption ("last 5 years") must be a filter in the query,** or be written from the oldest row.
+- **Merging two sources needs a duplicate check first.** About a quarter of the second source repeated the first.
+- **The same fact, one place.** Status, warning, summary and score read one value, or a bankrupt company is "active".
+- **Read the whole row before you call a jump an error.** A contract that went from 1.4 to 3.6 billion looked like a
+  typo; its title listed two lots, so the larger figure was the full notice.
+- **A search box in a list must find what the site-wide search finds.** Common names worked in one and not the other.
+- **Need more from a rate-limited source? Audit the requests you already make.** Most re-read the same records; moving
+  those to the missing ones filled the gap with no extra calls.
+- **Before merging, build without what only your machine has.** A package installed locally, but not declared, kept
+  every local test green while the CI build failed.
+
 ## No technical leakage on screen
 
 - Internal statuses (`in_transit`, `pending_2fa`, enum values, stack traces) never reach the user.
