@@ -74,6 +74,23 @@ found showing how much onboarding emails raise activation, so never promise the 
 - **No `align="left"` on the icon table:** it floats, and the text below climbs next to the icons.
 - The footer counts towards Gmail's size limit. Re-measure long digests after adding it.
 
+## Linking to clips (read 28 Dec 2026)
+
+- **The clip answers the question the reader has at that moment.** One clip, one line of text with its length
+  ("In 34 seconds: how long you have to appeal"). Link to the clip, not the profile. "Follow us" stays with the icons.
+- **Personal messages: answer in writing first, then add the clip.** The reader must not need it to get the answer.
+- **Not in** urgent alerts, password, payment or upgrade emails: rule 4 wins. Check what the clip says too: a clip that
+  quotes a price does not go to people who already pay it.
+- **A clip-style picture is not a proven lift.** [Wistia](https://wistia.com/blog/testing-video-thumbnails-in-emails)
+  ran seven 50/50 tests and saw about 25% more clicks, fading when the same people got it again.
+  [Wave.video](https://wave.video/blog/images-or-videos-in-email-marketing) found the same 1% click rate with and without
+  a play button. Both sell video tools **[vendor tests]**. Start with the text line and count clicks.
+- **We found no source showing that clicks from email help TikTok's own distribution.** With a small list, the gain
+  is trust, not views: say so before building.
+- **On your own site, play your own file.** A TikTok embed brings a third-party script, may need consent and an
+  exception in the site's security policy.
+- **Open every link on a phone, logged out, before sending.** An age-restricted clip may not play there (not tested).
+
 ## Check before sending
 
 - Open the exact email a real recipient would get, with today's data, and follow the button to the end
