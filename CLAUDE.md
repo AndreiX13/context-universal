@@ -144,6 +144,7 @@ disagrees with canon, **canon wins.**
 | [`canon/copy.md`](canon/copy.md) | Clear-before-clever, banned openings, errors, em-dash rule |
 | [`canon/honesty.md`](canon/honesty.md) | State = mark + text; signals not verdicts; no dead controls |
 | [`canon/interaction.md`](canon/interaction.md) | Forms, focus, targets, states, feedback, Romanian number and date formats |
+| [`canon/detail-pages.md`](canon/detail-pages.md) | One record opened from a list: panel or page, what comes first, facts taken from an official text |
 | [`canon/quantities.md`](canon/quantities.md) | Quantities measured on the drawing, never copied; the check before a list goes out |
 | [`canon/sources.md`](canon/sources.md) | A verifiable source next to every claim: what counts, what doesn't, where it goes |
 | [`canon/emails.md`](canon/emails.md) | Emails that move a customer forward: one obstacle, one click, few reminders; the evidence, with sources |
