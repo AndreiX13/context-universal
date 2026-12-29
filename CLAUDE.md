@@ -152,6 +152,7 @@ disagrees with canon, **canon wins.**
 | [`canon/video.md`](canon/video.md) | Clips: the hook, what makes us different, "Urmărește-ne" at the end; real footage, licences, voice and sound |
 | [`canon/film.md`](canon/film.md) | The idea, the brief, one motion page per brand, filming with a phone, cutting: lessons from agencies, studios and film crews |
 | [`canon/social.md`](canon/social.md) | Short videos on TikTok, Shorts, Reels: rhythm, subjects, AI labels, links, how a clip is judged and measured |
+| [`canon/founder-led.md`](canon/founder-led.md) | Few customers: where the founder's time goes, which networks reach whom in Romania, groups, assistants, partners, events; the evidence and its limits |
 | [`canon/ads.md`](canon/ads.md) | Paid ads: the sum before the first leu, Google and Meta settings, consent, stop rules, prices for Romania |
 | [`canon/mobile-apps.md`](canon/mobile-apps.md) | iOS and Android apps for an existing product: what stores reject, accounts and papers, technical floor, builds on GitHub, store texts and pictures |
 | [`canon/agents.md`](canon/agents.md) | Teams of AI agents: when a second agent is worth it, the lead's mandate, limits in the harness, testing the checker, the evidence |
