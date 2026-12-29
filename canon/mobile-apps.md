@@ -225,3 +225,15 @@ Testing both looks without a phone: inject a fake Capacitor bridge before the pa
 `webkit.messageHandlers.bridge`, plus `Capacitor.PluginHeaders`, `nativePromise` and `nativeCallback`). Desktop Chrome
 then runs the native code paths: push registration, app resume, secure storage. Remove the fix and run again: the
 walk must fail, otherwise it proves nothing.
+
+A walk can pass for the wrong reason (found 29 Dec 2026):
+- **Match only the element that carries the text.** A visible parent also "contains" the text of hidden tabs and of
+  screens underneath, so a step can pass before the app has done anything. Take the deepest element with the text,
+  then check that this element is visible.
+- **A walk that fails once is a finding.** Repeat only the failing steps, a dozen times, in parallel; save a
+  screenshot at the moment of failure. Ours turned from "once in a while" into 12 out of 12, and the wrong step was
+  the test, not the app.
+- **Two quick taps interrupt a view transition.** The first one's clean-up must not clear the direction set by the
+  second: compare with the current transition first, and catch the rejected `ready` promise.
+- **New fields change the store privacy answers.** A company address and turnover fall under "Physical Address" and
+  "Other Financial Info" ([Apple](https://developer.apple.com/app-store/app-privacy-details/)).
