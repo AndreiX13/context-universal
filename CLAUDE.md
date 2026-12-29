@@ -156,6 +156,7 @@ disagrees with canon, **canon wins.**
 | [`canon/mobile-apps.md`](canon/mobile-apps.md) | iOS and Android apps for an existing product: what stores reject, accounts and papers, technical floor, builds on GitHub, store texts and pictures |
 | [`canon/agents.md`](canon/agents.md) | Teams of AI agents: when a second agent is worth it, the lead's mandate, limits in the harness, testing the checker, the evidence |
 | [`canon/releases.md`](canon/releases.md) | Releasing a website: old hashed files, 404s that stick in the browser, checking a release, tests that expire on a date |
+| [`canon/operations.md`](canon/operations.md) | Running a small product like a large firm: response time, outside monitoring, releases after tests, skipped tests, papers for larger clients |
 
 Canon applies to **every visual deliverable**, not just app UI — slides, PDFs, diagrams, and
 published artifacts follow the same grid, motion, and anti-slop rules.
