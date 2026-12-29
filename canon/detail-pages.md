@@ -63,3 +63,11 @@
 - **Press every button until its result shows.** A button named after a tab ("Upload in Submission") says nothing; name the action ("Upload the documents") and do it in place. Switching tabs and scrolling to a box that loads later fails silently on a slow request.
 - **A category photo appears only on categories that say the same thing.** Keep an explicit "no photo" entry for the sub-categories the parent's photo would misrepresent, then count the effect on a few hundred real records.
 - **On a phone, a separator after an inline button falls to the start of the next line.** Put the separator and the trailing word inside the same inline element.
+
+## Text taken from an official form (added 2026-12-29)
+
+- **Judge the closed state, not the open one.** Official forms put their own field names first ("List and brief description of selection criteria"), so a box cut at four lines shows the form and hides the requirement. Capture the section as it looks before any click, on at least ten real records.
+- **Quote the sentence that carries the number.** Find the sentence with the amount or the period, then the one that defines the key term, and quote both word for word. When there are two requirements (design and works), show both; one alone misleads. When nothing is found, show the criterion name and invent nothing.
+- **Move, never drop.** After reordering, check by script that every line of the source is still on the page. In the case behind this note: 392 sections, 0 lines lost.
+- **Tune on one set, report on another.** The rule found the sentence in 48 of 50 records used for tuning, and in 61 of 66 records it had never seen, 4 of them weak.
+- **A record where the rule finds nothing is worth reading.** Several turned out to be wrong labels upstream, not failures of the rule.
