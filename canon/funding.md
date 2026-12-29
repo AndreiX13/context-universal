@@ -19,6 +19,14 @@
 7. **A guide can contradict itself.** Quote both passages and ask the funder in writing.
 8. **Costs before signing usually do not count.** Give the likely signing month, not only the deadline.
 9. **List what does not fit, with the reason,** so the same call is not researched twice.
+10. **A filed balance sheet full of zeros is not a neutral answer.** Development calls often ask for operating
+    profit above zero and at least one employee, on average, in a reference year. Find which year: it can be
+    two years before the call opens. Hiring today does not fix a year that has closed.
+11. **When the company does not fit, check the person.** Start-up schemes may fund only a company registered
+    after the business plan is selected, so an existing one is out, but its owner may not be. Look for age
+    limits and for a ban on people who already hold a majority elsewhere.
+12. **State the cash needed, VAT included.** A 75% grant on EUR 10,000 of services still costs EUR 2,500 plus
+    VAT on the whole amount, and a company not registered for VAT cannot recover it.
 
 ## Where a small software company can look (read 29 Dec 2026)
 
@@ -29,6 +37,10 @@
   scope: ask first.
 - **Regional and Just Transition programmes:** check whether the IT activity group is on the eligible list,
   and whether it also earns extra points in that county.
+- **Just Transition micro-company precedent:** the [guide](https://www.adrmuntenia.ro/download_file/article/1005/Ghidul%20solicitantului%20pentru%20ac%C8%9Biunea%20%E2%80%9EDezvoltarea%20%C3%AEntreprinderilor%20%C8%99i%20a%20antreprenoriatului%E2%80%9D.pdf)
+  (pp. 32-34) asked for a minimum company age, operating profit above zero and one employee in the prior year.
+- **Just Transition start-ups through a grant administrator** (Gorj, Hunedoara, Galați; draft guide, Oct 2026):
+  only companies registered after selection; ICT is on the Gorj list; at least one new job.
 - **National innovation programme:** the IT call (PoCIDIF 2.1) closed on 30 Oct 2026; its conditions show
   what the next one may ask: positive operating profit, a technical team, a market-ready product.
 
