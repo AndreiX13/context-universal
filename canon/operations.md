@@ -30,6 +30,8 @@ percentage nobody measures.
    minutes run out, automatic releases stop too: know the manual path first.
 5. **Something outside your own hosting checks that you are up.** External checks keep working when the
    infrastructure goes down [4]. Pair them with a public status page.
+   If a monitor already exists, read the address it watches. One pointed at the host's own address misses a CDN
+   failure, and one pointed at a liveness path stays green while the database is down.
 6. **The outage message is written before the outage.** Acknowledge early, state the impact, promise the next update
    and keep that rhythm [5]. Keep a separate text for "our supplier is down".
 7. **Decide in advance what gets a written review:** visible downtime, any data loss, a rollback, a monitoring
