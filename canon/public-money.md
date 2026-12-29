@@ -123,6 +123,31 @@ on the next three. Always try the table on at least four buyers of different kin
 - **Close the sum by a second path.** Raw contracts plus direct purchases, minus each excluded item by name, must give the
   page total to the last unit.
 
+## One firm's page: all its contracts, each once (29 Dec 2026)
+
+- **Check how many winners a table can hold.** A table with one row per award notice shows about half of a firm's contracts:
+  one notice may carry dozens of contracts and winners. Compare random firms with the raw file before trusting the page.
+- **The same sum may be written twice at the source.** Three forms, all large: an addendum that repeats the whole contract
+  value; call-off contracts that each carry the framework ceiling; one contract with its number written two ways ("01", "1").
+  Show the rows, leave the repeats out of the total, and say so in one sentence with the count and the amount.
+- **Decide with evidence inside the notice,** never by size alone: the declared framework, the estimate, the word
+  "addendum". Without a declared framework, cut nothing.
+- **A fix for a winner's code needs proof on the same row:** the exact registered name. A renamed firm is not an error.
+- **Link contract changes by contract number,** not by notice. By notice alone, a firm's page shows its rivals' addenda.
+- **One prepared table for the firm page and the authority page.** If each reads its own source, they disagree in public.
+- **Recount in another program** and explain every difference before publishing.
+
+### Filling a period the state did not publish
+
+- The EU's Tenders Electronic Daily keeps monthly archives with the original award notices, with exact sums and tax
+  numbers, for contracts above the EU threshold.
+- **Use a control month** where the state file exists. It shows how well the match works and what TED has that the state
+  file lacks (one month measured: about 11% of notices).
+- **Match whole notices,** not single rows: a notice is either all there or missing. Then search for duplicates by authority
+  and sum, ignoring firm and number. That second search found notices whose authority had no code in TED.
+- **In the months measured, a Romanian award with no value was a framework** and one with a value almost never was.
+- **Name the second source beside the figures,** and say what is still missing: contracts under the threshold.
+
 ## What others do (read 25 Dec 2026)
 
 | Site | Worth taking |
