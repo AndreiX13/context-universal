@@ -41,3 +41,10 @@ For "A happened, so B will follow" (28 December 2026: a design bought directly, 
 - **A rule proven on one market may fail on the next.** Our "few bidders" sign worked on large tenders and vanished on small ones, where the users are. Test where it will be used.
 - **A source that returns zero rows is an error, not a zero.** One quarterly file had another separator and other column names; the reader finished without complaint.
 - **Check what a missing field does to a test.** "Same town" scored 4% because most buyers had no town in the data, not because distance is irrelevant.
+
+## A second official source as the answer key (added 2026-12-29)
+
+- **Look for the same fact, coded, somewhere else.** A text rule that decides whether a tender asks for past experience was checked against the EU notice of the same tender, where the buyer picks a criterion code (field BT-809). 1,122 notices were read in under 20 seconds through the public TED API, with no request to the national portal.
+- **Read both kinds of disagreement.** "Rule yes, code no" gave 16 records, 6 of them true errors. "Code yes, text silent" gave 18: the buyer ticked experience but wrote about samples or licences. The second kind is a decision for the owner, not a bug to fix quietly.
+- **Judge the full text, not the saved quote.** One saved quote looked like a false alarm; the full text asked for works worth millions.
+- **Correcting old records has its own cost.** Raising a rule version may trigger a full re-read of the source. Check what the version number starts before changing it.
