@@ -189,3 +189,39 @@ Traps while testing in headless Chrome:
 - `Page.startScreencast` records at 1x. Start Chrome with `--force-device-scale-factor=2` and set
   `deviceScaleFactor: 0` in the emulation to record at 2x.
 - Give every DevTools call a timeout, or one stuck call hangs the whole run.
+
+## 9. Everything the website has, on the phone (read 29 Dec 2026)
+
+> Owner, 29 Dec 2026: "In principiu tot ce avem in platforma trebuie sa fie si in aplicatie. Doar ca in aplicatie
+> trebuie sa fie totul mult mai intuitiv, mai personalizat pentru ios sau android" (everything the platform has
+> belongs in the app too, but more intuitive and tailored to iOS or Android).
+
+- **Keep one parity table,** read from the code (menu, settings tabs, routes): feature, in the app or not, what it
+  becomes on a phone, stage, or the reason it stays out. A new website feature gets its row in the same change.
+- **What stores keep out:** prices and credits (Apple 3.1.1), pages that compile personal data even from public
+  databases (5.1.1(viii)). AI tools are allowed, with explicit permission before personal data goes to a
+  third-party AI (5.1.2(i), [guidelines](https://developer.apple.com/app-store/review/guidelines/), updated 16 Oct
+  2026) and an in-app way to report generated content
+  ([Google Play](https://support.google.com/googleplay/android-developer/answer/13985936)).
+- **One interface, two accents.** The bars are what people notice first. iPhone: centred title, chevron, floating
+  tab bar ([HIG](https://developer.apple.com/design/human-interface-guidelines/tab-bars)). Android: title at the
+  start, arrow, 64 dp ([App bars](https://developer.android.com/develop/ui/compose/components/app-bars)); bottom bar
+  attached to the edge, 80 dp, with a 64 x 32 pill under the active tab
+  ([Navigation bar](https://developer.android.com/develop/ui/compose/components/navigation-bar)). Colours and font
+  stay the brand's.
+
+Changing the password from inside the app:
+- **Read what the server revokes.** Ours forgets push devices together with sessions, so notifications would have
+  stopped with no sign. The app registers the phone again right after the change.
+- **Requests caught in the middle** still carry the old session. If one of them fails and signs the person out, the
+  change looks broken. Let them wait for the new session. The system's "Save password?" sheet brings the app back to
+  the front at exactly that moment, which triggers a refresh.
+- **Two fields, no "repeat password":** an eye on each field, `autocomplete="current-password"` and `new-password`,
+  plus a hidden `username` field so the password manager updates the right account.
+- **Saved passwords shared between the site and the app** need `webcredentials` in the Apple association file and
+  entitlement, and `delegate_permission/common.get_login_creds` in `assetlinks.json`.
+
+Testing both looks without a phone: inject a fake Capacitor bridge before the page loads (`window.androidBridge` or
+`webkit.messageHandlers.bridge`, plus `Capacitor.PluginHeaders`, `nativePromise` and `nativeCallback`). Desktop Chrome
+then runs the native code paths: push registration, app resume, secure storage. Remove the fix and run again: the
+walk must fail, otherwise it proves nothing.
