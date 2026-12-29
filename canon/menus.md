@@ -1,4 +1,4 @@
-# Canon — Menus and price lists as a social post
+# Canon: Menus and price lists as a social post
 
 > Owner, 29 Dec 2026, for a pastry workshop: research menu graphics, then make the New Year's menu as a
 > post. Applies to any short list of products with prices that people read on a phone and forward.
