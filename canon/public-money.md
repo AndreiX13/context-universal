@@ -136,6 +136,9 @@ on the next three. Always try the table on at least four buyers of different kin
 - **Link contract changes by contract number,** not by notice. By notice alone, a firm's page shows its rivals' addenda.
 - **One prepared table for the firm page and the authority page.** If each reads its own source, they disagree in public.
 - **Recount in another program** and explain every difference before publishing.
+- **Test the write, not only the calculation.** A ranking was fixed for speed and still did not save: a few hundred firms had
+  a tax number and no name, and one empty name cancelled the whole write. Rehearse the full calculation and the full save.
+- **A stale table must report itself.** The page kept showing an old ranking for days, with no error anywhere.
 
 ### Filling a period the state did not publish
 
@@ -146,6 +149,20 @@ on the next three. Always try the table on at least four buyers of different kin
 - **Match whole notices,** not single rows: a notice is either all there or missing. Then search for duplicates by authority
   and sum, ignoring firm and number. That second search found notices whose authority had no code in TED.
 - **In the months measured, a Romanian award with no value was a framework** and one with a value almost never was.
+  Over several years this breaks at large sums (29 Dec 2026): when the text mentions a framework or a call-off and the sum
+  is above one million, show the row and leave it out of the total. Calibrate the rule on years where the state states the
+  type, by bands of amount, not by row count.
+- **Compare a year with all later files, not only with its own** (29 Dec 2026). The state publishes many contracts more than
+  a year late. Against the files of the same year, one year seemed to miss over twice the value it really missed.
+- **Prove "missing" with a second key.** Take one month with an official number in both sources and look for each notice by it.
+- **Say why a contract is missing.** Some never went through the national system: the buyer sent them straight to TED. The
+  sentence "the state file is incomplete" is then false; "they do not appear in the state files" is true.
+- **Exclude duplicates by the same key you found them with,** then run the search again. An exclusion by an internal id
+  that the table had changed removed nothing, and only the second search showed it.
+- **The same sum, another number, another year** is a yearly renewal, not a duplicate.
+- **Change the sentence on the page before the data.** A sentence naming one period is wrong the minute more years arrive.
+- **Rehearse the write with the same script** on a local copy: write, read every row back, compare every authority and firm
+  before and after. Counts and sums may only grow.
 - **Name the second source beside the figures,** and say what is still missing: contracts under the threshold.
 
 ## What others do (read 25 Dec 2026)
