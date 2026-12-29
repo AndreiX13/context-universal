@@ -44,6 +44,18 @@
     ([ZF, 2020](https://www.zf.ro/zf-it-generation/zf-it-generation-radu-hasan-ceo-si-cofondator-smartbill-la-inceput-ne-am-chinuit-foarte-mult-pentru-ca-nu-ne-am-concentrat-pe-o-singura-idee-de-business-18727706))
     **[opinion]**.
 
+## Starting LinkedIn with almost no contacts
+
+- **Contacts first, then posts.** With a handful of contacts a post is read mostly by people who open the profile. Finish
+  the profile and the photo before sending invitations.
+- **People you know come first:** colleagues, suppliers, clients you spoke to, university alumni. LinkedIn asks members to
+  invite only people they know and trust, and restricts accounts whose invitations are often ignored; most restrictions
+  lift within a week ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/a551012)) **[official]**.
+- **A free account can add a message to three invitations a month**
+  ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/a563153)) **[official]**. Keep them for the people who matter most.
+- **Comments on other people's posts and an invitation after every call** do what the post cannot do yet.
+- **Expect little from cold invitations:** 15% were accepted in the RevBoss data.
+
 ## Romania: how many people each network reaches (October 2026)
 
 | Network | Reach | Note |
