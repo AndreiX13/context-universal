@@ -31,13 +31,14 @@
 - Sources: the review body's yearly report for 2025 and its Official Bulletin (`portal.cnsc.ro/buletinoficial.html`),
   which can be filtered by criticism, year and procedure. The filter's internal value is not the code shown.
 - Sample: 96 rulings drawn, 92 read, 65 in which the complainant's own bid was rejected for a readable reason,
-  end of July to December 2026.
+  27 August to December 2026.
 - **44 of 65 (68%, interval 56–78) were rejected also because the answer to the committee's questions was found
   inconclusive.** The bid was lost after submission, in the reply.
 - Main reasons: incomplete or generic technical proposal 23%, missing or unmatched costs 17%, product off
   specification 14%, qualification and staff 14%, unjustified low price 12%.
-- Two errors caught by rule 3 and rule 5: a story assigned to the losing party when that party had won, and
-  several "inconclusive" labels.
+- Errors caught by rules 3 to 5: two stories filed as lost when that party had won, several "inconclusive"
+  labels, and a sample period stated a month too early. The last two were found only when every operative part
+  was reread before writing for the public. Do that rereading before the first report, not after it.
 
 ## What to make from it, cheapest first
 
