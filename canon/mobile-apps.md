@@ -237,3 +237,15 @@ A walk can pass for the wrong reason (found 29 Dec 2026):
   second: compare with the current transition first, and catch the rejected `ready` promise.
 - **New fields change the store privacy answers.** A company address and turnover fall under "Physical Address" and
   "Other Financial Info" ([Apple](https://developer.apple.com/app-store/app-privacy-details/)).
+
+Old data must say it is old (found 30 Dec 2026):
+- **When the server is down, a cached list looks current.** Say since when the data is ("Server not answering. Data
+  from today, 11:42") and give a retry button; pull-to-refresh alone is a gesture nobody sees. The time is that of the
+  last good answer: a change made on the phone must not make it newer. Example of such a line:
+  [Mailtemi](https://mailtemi.com/blog/updated-just-now), where the text stays on the old time when a sync fails.
+- **Check what you persist after a failed refresh.** Saving only the queries with status "success" throws away good
+  data the moment one refetch fails; keep every query that still has data. Test: server down, app to background,
+  restart.
+- **Reopening a sheet in the same instant it closes** fails silently if the choice is stored as the same object. Store a
+  new object on each opening, and ignore a late `close` event when the dialog is open again. We saw it in 2 of about 30
+  runs; provoking it on purpose made it fail every time.
