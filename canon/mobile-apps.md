@@ -268,8 +268,8 @@ Documents that expire, photographed with the phone (built 30 Dec 2026):
 - **No camera plugin needed:** `<input type="file" accept="image/*" capture="environment">` opens the camera. iOS
   still needs `NSCameraUsageDescription`. Decode through `<img>`, so the camera's rotation is kept.
 - **After a renewal, the old photo must not pass for the new document.** Say that it goes away on save.
-- **Reminders belong on the phone:** they ring without a connection. iOS keeps at most 64 pending, so schedule the
-  nearest ones, one batch at a time, and cancel them at sign-out. Ask for permission after the first deadline is
+- **Reminders belong on the phone:** they ring without a connection. iOS keeps only the soonest 64
+  ([Apple](https://developer.apple.com/documentation/uikit/uilocalnotification)), so schedule the nearest ones, one batch at a time, and cancel them at sign-out. Ask for permission after the first deadline is
   saved. The Capacitor plugin adds `SCHEDULE_EXACT_ALARM` on Android; remove it from the manifest when "around 9"
   is good enough, and pass `isExactNotification: false` with `allowWhileIdle: true`.
 - **Join the two halves:** on a tender, list the company documents that will no longer be valid on the submission
