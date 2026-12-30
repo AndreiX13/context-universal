@@ -279,3 +279,42 @@ Long official text on a small screen: a row that already gives the answer ("Requ
 opens on tap ([Disclosure controls](https://developer.apple.com/design/human-interface-guidelines/disclosure-controls)).
 Native `<details>` does it, with the arrow and the screen reader state for free. While the full record is loading,
 show a placeholder: "to be checked" would be a claim about something not read yet.
+
+Text size set in the phone (built 30 Dec 2026):
+- **`overflow: hidden` hides the damage.** With the system text at 150%, sums and dates were cut with no visible sign
+  and every test still passed. Check every screenshot automatically: an element whose `scrollWidth` is larger than its
+  `clientWidth` without an intentional ellipsis is cut; two text rectangles that intersect overlap. Clip rectangles to
+  their `line-clamp` box first, or you get false alarms.
+- **Prove the check:** remove the fix and see it fail, on both platforms.
+- **Switch layout on measured text, not on screen width.** A `ResizeObserver` on a hidden line of digits tells how many
+  fit on a row; under the limit, a "large text" variant puts label and value one under the other. The same phone needs
+  both layouts, depending on its owner.
+
+Dark mode (built 30 Dec 2026):
+- **No switch in the app.** Apple: "Avoid offering an app-specific appearance setting"
+  ([HIG, Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode)). Follow the phone.
+- **Name colours by role and give each two values.** Classes such as `bg-white` and `text-white` are the ones that
+  break: the first is a surface, the second is "text on the dark button", which turns light at night. A raised surface
+  gets lighter, not a stronger shadow.
+- **The native half is separate work:** launch screen, status bar, the background behind the web view, `theme-color`.
+  On Android the web view reports `prefers-color-scheme` from the app theme, so the theme must be DayNight
+  ([Android](https://developer.android.com/develop/ui/views/layout/webapps/dark-theme)); in Capacitor see
+  [System Bars](https://capacitorjs.com/docs/apis/system-bars).
+- **Two automatic checks:** contrast of every visible text against the background actually behind it (4.5:1), and a
+  pixel comparison of the light mode before and after, so the old look does not drift.
+
+Reading, searching and calculating next to a website (built 30 Dec 2026):
+- **Prices hide inside articles.** A line with the subscription price at the end of news items reaches the app together
+  with the text. Search the content, not only the screens, and drop it before display.
+- **Company registers contain people.** Sole traders are named after their owner; show them without name and profile.
+- **Compare filters, not only screens.** A parity table with "search: done" missed four filters of the website. List
+  every field of every form, on both sides.
+- **Two endpoints for the same list may name fields differently.** Translate in one place, and make the fake server
+  answer like each of them.
+- **The phone must not give up before the server.** If a first search can take long, raise the timeout for that request
+  only, and after about two seconds say that it can take a while.
+- **What was opened once stays readable offline,** with a limit on the number of files, and is deleted with the account.
+- **One unit per chart.** Bars in "thousand" next to "million" are read wrong; choose the unit from the largest value.
+- **A calculator opened from a record fills itself in** from that record and says where the values come from.
+- **A test that waits for a word can pass or fail by accident** when the same word appears on a new button. Wait for the
+  whole phrase.
