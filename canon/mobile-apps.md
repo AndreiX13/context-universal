@@ -131,3 +131,190 @@ it on day one.
 - **Invoices:** kept 5 years, counted from 1 July of the year after the financial year ends (Law 36/2023,
   new art. 25 of the Accounting Law 82/1991, [text](https://legislatie.just.ro/Public/DetaliiDocument/263884)).
   Many privacy policies still say 10.
+
+## 8. Interface and motion: what makes an app feel special (read 28 Dec 2026)
+
+> Owner, 28 Dec 2026: "Fa research pe partea de UI UX ... sa avem totul impecabil, smooth ... ceva special,
+> inedit". Method: read the platform docs, the award winners and the competitors' store pages, pick **one
+> object**, build it with real data, measure it against the current version.
+
+- **One object carries the app.** Flighty follows a flight; every screen, widget and lock screen shows the same
+  thing in the same shape ([Behind the Design](https://developer.apple.com/news/?id=970ncww4)). Choose the
+  number people open the app for (time left, ACWR, order status), make it the first thing in the row, let it
+  grow into the detail page and put it on the lock screen.
+- **Check what is already common before calling it new.** Read the competitors' store pages, version notes and
+  low-star reviews on the day. An AI assistant and a morning digest were already taken; the lock screen was not.
+- **A finite pile beats an endless feed for new items:** one question per item, progress, undo, an end screen.
+  Gestures are hard to discover, so every swipe also has a visible button.
+- **Row to page:** same `view-transition-name` on the row and the page, and on the number alone. The page must
+  have content on the first frame: fill it from the list's cached item (`placeholderData`), otherwise the
+  number has nowhere to land. View Transitions need WebView 111+ and iOS 18+; keep a plain fallback.
+  Two elements with the same name cancel the whole transition, and a page opened from another page has two. Set
+  the names in code only while the row grows, and let every other screen slide in.
+- **Springs:** compute the keyframes once and give them to `element.animate`, with the finger's speed as the
+  starting velocity. Do not draw with `requestAnimationFrame`: iPhone web views hold it at about 60 a second
+  ([WebKit 294338](https://bugs.webkit.org/show_bug.cgi?id=294338)). Android values:
+  [Material, Motion](https://github.com/material-components/material-components-android/blob/master/docs/theming/Motion.md).
+- **120 Hz iPhones** need `CADisableMinimumFrameDurationOnPhone` in `Info.plist`. Public key; skip plugins that
+  use private APIs. Confirm on a real Pro phone.
+- **Lock screen, iPhone:** a Live Activity stays active at most 8 hours and carries 4 KB, so it fits the last day,
+  not the whole wait. From iOS 26 the app can schedule its start with no server. AlarmKit (iOS 26) rings
+  through Silent mode, with consent.
+- **Lock screen, Android:** Live Updates (Android 16) are only for something under way that the person started;
+  upcoming calendar events are not allowed. Exact alarms are refused by default from Android 14.
+- **Native bottom bar with Liquid Glass over a web view:**
+  [@capawesome/capacitor-tab-bar](https://capawesome.io/docs/sdks/capacitor/tab-bar/), Capacitor 9, iOS only, version 0.2.
+- **Measure before and after with the same script,** CPU slowed 4 times: first data on screen, late frames while
+  scrolling, longest frame when a page opens. Report what got slower too.
+- **Let the owner hold it.** Serve the built app and the probe API from the Mac over Wi-Fi (`vite preview --host`
+  with a proxy to the API) and open it on their own phone. No store, no build minutes. Haptics do not work there.
+
+- On a busy computer frame times lie (38 to 95 ms for the same code). Compare the thread's CPU time instead
+  (`tdur` in a Chrome trace), several openings, median.
+
+From prototype to product (28 Dec 2026):
+- **Read the real server's routes before trusting the prototype.** The probe server had been kinder than the real
+  one: it cleared the "new" mark on a route that does not do that, and it sent a date under another name. Kept
+  items would have come back as new. Make the probe server answer exactly like the real one, then test.
+- **"Remove" on the phone must mean what it means on the site.** Archiving filled another list; deleting also told
+  the automatic search not to add the item again.
+- **Fast gestures make many requests.** Send one per card, batch the rest at the end, and check the rate limit.
+- **Say what did not reach the server** on the last screen, and let the person take those again.
+- **Test the card at 320 x 568 and with text at 150%.** A fixed-height card lost its title and ran over the buttons;
+  container queries on the card's height plus an inner scroll fixed both.
+
+Traps while testing in headless Chrome:
+- A weak test password opened Chrome's leaked-password warning, which silently blocks every touch. Use a long
+  random one and `--disable-features=PasswordLeakDetection`.
+- `Page.startScreencast` records at 1x. Start Chrome with `--force-device-scale-factor=2` and set
+  `deviceScaleFactor: 0` in the emulation to record at 2x.
+- Give every DevTools call a timeout, or one stuck call hangs the whole run.
+
+## 9. Everything the website has, on the phone (read 29 Dec 2026)
+
+> Owner, 29 Dec 2026: "In principiu tot ce avem in platforma trebuie sa fie si in aplicatie. Doar ca in aplicatie
+> trebuie sa fie totul mult mai intuitiv, mai personalizat pentru ios sau android" (everything the platform has
+> belongs in the app too, but more intuitive and tailored to iOS or Android).
+
+- **Keep one parity table,** read from the code (menu, settings tabs, routes): feature, in the app or not, what it
+  becomes on a phone, stage, or the reason it stays out. A new website feature gets its row in the same change.
+- **What stores keep out:** prices and credits (Apple 3.1.1), pages that compile personal data even from public
+  databases (5.1.1(viii)). AI tools are allowed, with explicit permission before personal data goes to a
+  third-party AI (5.1.2(i), [guidelines](https://developer.apple.com/app-store/review/guidelines/), updated 16 Oct
+  2026) and an in-app way to report generated content
+  ([Google Play](https://support.google.com/googleplay/android-developer/answer/13985936)).
+- **One interface, two accents.** The bars are what people notice first. iPhone: centred title, chevron, floating
+  tab bar ([HIG](https://developer.apple.com/design/human-interface-guidelines/tab-bars)). Android: title at the
+  start, arrow, 64 dp ([App bars](https://developer.android.com/develop/ui/compose/components/app-bars)); bottom bar
+  attached to the edge, 80 dp, with a 64 x 32 pill under the active tab
+  ([Navigation bar](https://developer.android.com/develop/ui/compose/components/navigation-bar)). Colours and font
+  stay the brand's.
+
+Changing the password from inside the app:
+- **Read what the server revokes.** Ours forgets push devices together with sessions, so notifications would have
+  stopped with no sign. The app registers the phone again right after the change.
+- **Requests caught in the middle** still carry the old session. If one of them fails and signs the person out, the
+  change looks broken. Let them wait for the new session. The system's "Save password?" sheet brings the app back to
+  the front at exactly that moment, which triggers a refresh.
+- **Two fields, no "repeat password":** an eye on each field, `autocomplete="current-password"` and `new-password`,
+  plus a hidden `username` field so the password manager updates the right account.
+- **Saved passwords shared between the site and the app** need `webcredentials` in the Apple association file and
+  entitlement, and `delegate_permission/common.get_login_creds` in `assetlinks.json`.
+
+Testing both looks without a phone: inject a fake Capacitor bridge before the page loads (`window.androidBridge` or
+`webkit.messageHandlers.bridge`, plus `Capacitor.PluginHeaders`, `nativePromise` and `nativeCallback`). Desktop Chrome
+then runs the native code paths: push registration, app resume, secure storage. Remove the fix and run again: the
+walk must fail, otherwise it proves nothing.
+
+A walk can pass for the wrong reason (found 29 Dec 2026):
+- **Match only the element that carries the text.** A visible parent also "contains" the text of hidden tabs and of
+  screens underneath, so a step can pass before the app has done anything. Take the deepest element with the text,
+  then check that this element is visible.
+- **A walk that fails once is a finding.** Repeat only the failing steps, a dozen times, in parallel; save a
+  screenshot at the moment of failure. Ours turned from "once in a while" into 12 out of 12, and the wrong step was
+  the test, not the app.
+- **Two quick taps interrupt a view transition.** The first one's clean-up must not clear the direction set by the
+  second: compare with the current transition first, and catch the rejected `ready` promise.
+- **New fields change the store privacy answers.** A company address and turnover fall under "Physical Address" and
+  "Other Financial Info" ([Apple](https://developer.apple.com/app-store/app-privacy-details/)).
+
+Old data must say it is old (found 30 Dec 2026):
+- **When the server is down, a cached list looks current.** Say since when the data is ("Server not answering. Data
+  from today, 11:42") and give a retry button; pull-to-refresh alone is a gesture nobody sees. The time is that of the
+  last good answer: a change made on the phone must not make it newer. Example of such a line:
+  [Mailtemi](https://mailtemi.com/blog/updated-just-now), where the text stays on the old time when a sync fails.
+- **Check what you persist after a failed refresh.** Saving only the queries with status "success" throws away good
+  data the moment one refetch fails; keep every query that still has data. Test: server down, app to background,
+  restart.
+- **Reopening a sheet in the same instant it closes** fails silently if the choice is stored as the same object. Store a
+  new object on each opening, and ignore a late `close` event when the dialog is open again. We saw it in 2 of about 30
+  runs; provoking it on purpose made it fail every time.
+
+Two good layouts: let the person choose (built 30 Dec 2026):
+- **Show the real screen, shrunk, not a drawing.** Render the same components at phone width with the person's own data,
+  scale them into two frames, and mark them `inert` and `aria-hidden`. The preview can then never drift from the app.
+  References: [Appearance in iPhone Settings](https://support.apple.com/en-us/108350) (two thumbnails with a mark under
+  each) and [Display options in Linear](https://linear.app/docs/display-options) (list or board, a personal preference,
+  top right).
+- **Start with one default and never ask on first launch.** One button where the layout is used, one row in settings.
+- **Say what else changes** and where the choice is kept (this phone or the account).
+- **The cost is permanent:** every later change is tested in both layouts. Offer two only when both serve a real habit.
+
+Documents that expire, photographed with the phone (built 30 Dec 2026):
+- **Ask for the date, compute the deadline.** The person picks the document and the day it was issued; the usual
+  validity fills in the rest, marked "check it on the document". A test compares the list with the website's.
+- **The photo can stay on the phone.** Then it is not collected data in the store answers, and the text next to the
+  button says so. Use a folder the system does not back up, and store a small copy for the list.
+- **No camera plugin needed:** `<input type="file" accept="image/*" capture="environment">` opens the camera. iOS
+  still needs `NSCameraUsageDescription`. Decode through `<img>`, so the camera's rotation is kept.
+- **After a renewal, the old photo must not pass for the new document.** Say that it goes away on save.
+- **Reminders belong on the phone:** they ring without a connection. iOS keeps only the soonest 64
+  ([Apple](https://developer.apple.com/documentation/uikit/uilocalnotification)), so schedule the nearest ones, one batch at a time, and cancel them at sign-out. Ask for permission after the first deadline is
+  saved. The Capacitor plugin adds `SCHEDULE_EXACT_ALARM` on Android; remove it from the manifest when "around 9"
+  is good enough, and pass `isExactNotification: false` with `allowWhileIdle: true`.
+- **Join the two halves:** on a tender, list the company documents that will no longer be valid on the submission
+  day. That is worth more than either list alone.
+
+Long official text on a small screen: a row that already gives the answer ("Required", "Price 85, quality 15") and
+opens on tap ([Disclosure controls](https://developer.apple.com/design/human-interface-guidelines/disclosure-controls)).
+Native `<details>` does it, with the arrow and the screen reader state for free. While the full record is loading,
+show a placeholder: "to be checked" would be a claim about something not read yet.
+
+Text size set in the phone (built 30 Dec 2026):
+- **`overflow: hidden` hides the damage.** With the system text at 150%, sums and dates were cut with no visible sign
+  and every test still passed. Check every screenshot automatically: an element whose `scrollWidth` is larger than its
+  `clientWidth` without an intentional ellipsis is cut; two text rectangles that intersect overlap. Clip rectangles to
+  their `line-clamp` box first, or you get false alarms.
+- **Prove the check:** remove the fix and see it fail, on both platforms.
+- **Switch layout on measured text, not on screen width.** A `ResizeObserver` on a hidden line of digits tells how many
+  fit on a row; under the limit, a "large text" variant puts label and value one under the other. The same phone needs
+  both layouts, depending on its owner.
+
+Dark mode (built 30 Dec 2026):
+- **No switch in the app.** Apple: "Avoid offering an app-specific appearance setting"
+  ([HIG, Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode)). Follow the phone.
+- **Name colours by role and give each two values.** Classes such as `bg-white` and `text-white` are the ones that
+  break: the first is a surface, the second is "text on the dark button", which turns light at night. A raised surface
+  gets lighter, not a stronger shadow.
+- **The native half is separate work:** launch screen, status bar, the background behind the web view, `theme-color`.
+  On Android the web view reports `prefers-color-scheme` from the app theme, so the theme must be DayNight
+  ([Android](https://developer.android.com/develop/ui/views/layout/webapps/dark-theme)); in Capacitor see
+  [System Bars](https://capacitorjs.com/docs/apis/system-bars).
+- **Two automatic checks:** contrast of every visible text against the background actually behind it (4.5:1), and a
+  pixel comparison of the light mode before and after, so the old look does not drift.
+
+Reading, searching and calculating next to a website (built 30 Dec 2026):
+- **Prices hide inside articles.** A line with the subscription price at the end of news items reaches the app together
+  with the text. Search the content, not only the screens, and drop it before display.
+- **Company registers contain people.** Sole traders are named after their owner; show them without name and profile.
+- **Compare filters, not only screens.** A parity table with "search: done" missed four filters of the website. List
+  every field of every form, on both sides.
+- **Two endpoints for the same list may name fields differently.** Translate in one place, and make the fake server
+  answer like each of them.
+- **The phone must not give up before the server.** If a first search can take long, raise the timeout for that request
+  only, and after about two seconds say that it can take a while.
+- **What was opened once stays readable offline,** with a limit on the number of files, and is deleted with the account.
+- **One unit per chart.** Bars in "thousand" next to "million" are read wrong; choose the unit from the largest value.
+- **A calculator opened from a record fills itself in** from that record and says where the values come from.
+- **A test that waits for a word can pass or fail by accident** when the same word appears on a new button. Wait for the
+  whole phrase.
