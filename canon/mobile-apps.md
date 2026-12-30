@@ -318,3 +318,25 @@ Reading, searching and calculating next to a website (built 30 Dec 2026):
 - **A calculator opened from a record fills itself in** from that record and says where the values come from.
 - **A test that waits for a word can pass or fail by accident** when the same word appears on a new button. Wait for the
   whole phrase.
+
+## 10. AI features inside the app (read 30 Dec 2026)
+
+Sources: [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) 5.1.2(i) and 3.1.1,
+[HIG, Generative AI](https://developer.apple.com/design/human-interface-guidelines/generative-ai),
+[Google Play, AI-generated content](https://support.google.com/googleplay/android-developer/answer/13985936).
+
+- **Ask before every send, on one sheet:** who receives the data (the provider's name and country), what leaves the phone, what does
+  not, what it costs. The button says what happens ("Send and analyse"), not "OK".
+- **Say what was read and what was not.** Scanned files without text are counted separately and are the user's choice.
+- **Reading comes before starting.** First show the results already made on the website; then let people start the few analyses that
+  need no upload. Long writing and uploads stay on the computer.
+- **Each result says a model made it,** from which documents and when, and shows the quote behind each answer. If the figure is not in the
+  quoted text, say so next to it.
+- **A report button on each result** (Google asks for it), with ready-made reasons, sent to support.
+- **No sale of credits.** The server's "buy more" message must be replaced in the app, and a test checks it.
+- **A push notification only to the person who started it,** also when it failed. It opens the result's place, not the home screen.
+- **Never retry a start automatically:** each start costs money.
+- **Update the store answers in the same change:** privacy form, AI-generated content declaration, review notes.
+- **A failed run does not hide the last good one.**
+- **Browser tests go stale with the browser and the calendar.** Two of our steps failed because of today's date and because the app read
+  the connection state only once in a browser. Before blaming the change, run the same step on the previous version.
