@@ -259,3 +259,23 @@ Two good layouts: let the person choose (built 30 Dec 2026):
 - **Start with one default and never ask on first launch.** One button where the layout is used, one row in settings.
 - **Say what else changes** and where the choice is kept (this phone or the account).
 - **The cost is permanent:** every later change is tested in both layouts. Offer two only when both serve a real habit.
+
+Documents that expire, photographed with the phone (built 30 Dec 2026):
+- **Ask for the date, compute the deadline.** The person picks the document and the day it was issued; the usual
+  validity fills in the rest, marked "check it on the document". A test compares the list with the website's.
+- **The photo can stay on the phone.** Then it is not collected data in the store answers, and the text next to the
+  button says so. Use a folder the system does not back up, and store a small copy for the list.
+- **No camera plugin needed:** `<input type="file" accept="image/*" capture="environment">` opens the camera. iOS
+  still needs `NSCameraUsageDescription`. Decode through `<img>`, so the camera's rotation is kept.
+- **After a renewal, the old photo must not pass for the new document.** Say that it goes away on save.
+- **Reminders belong on the phone:** they ring without a connection. iOS keeps at most 64 pending, so schedule the
+  nearest ones, one batch at a time, and cancel them at sign-out. Ask for permission after the first deadline is
+  saved. The Capacitor plugin adds `SCHEDULE_EXACT_ALARM` on Android; remove it from the manifest when "around 9"
+  is good enough, and pass `isExactNotification: false` with `allowWhileIdle: true`.
+- **Join the two halves:** on a tender, list the company documents that will no longer be valid on the submission
+  day. That is worth more than either list alone.
+
+Long official text on a small screen: a row that already gives the answer ("Required", "Price 85, quality 15") and
+opens on tap ([Disclosure controls](https://developer.apple.com/design/human-interface-guidelines/disclosure-controls)).
+Native `<details>` does it, with the arrow and the screen reader state for free. While the full record is loading,
+show a placeholder: "to be checked" would be a claim about something not read yet.
