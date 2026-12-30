@@ -249,3 +249,13 @@ Old data must say it is old (found 30 Dec 2026):
 - **Reopening a sheet in the same instant it closes** fails silently if the choice is stored as the same object. Store a
   new object on each opening, and ignore a late `close` event when the dialog is open again. We saw it in 2 of about 30
   runs; provoking it on purpose made it fail every time.
+
+Two good layouts: let the person choose (built 30 Dec 2026):
+- **Show the real screen, shrunk, not a drawing.** Render the same components at phone width with the person's own data,
+  scale them into two frames, and mark them `inert` and `aria-hidden`. The preview can then never drift from the app.
+  References: [Appearance in iPhone Settings](https://support.apple.com/en-us/108350) (two thumbnails with a mark under
+  each) and [Display options in Linear](https://linear.app/docs/display-options) (list or board, a personal preference,
+  top right).
+- **Start with one default and never ask on first launch.** One button where the layout is used, one row in settings.
+- **Say what else changes** and where the choice is kept (this phone or the account).
+- **The cost is permanent:** every later change is tested in both layouts. Offer two only when both serve a real habit.
