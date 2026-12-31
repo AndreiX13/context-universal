@@ -139,7 +139,7 @@ disagrees with canon, **canon wins.**
 | [`canon/anti-slop.md`](canon/anti-slop.md) | The "made not generated" bar; the tell catalog, the no-lines rule and its exceptions, self-checks |
 | [`canon/motion.md`](canon/motion.md) | Easing, curves, durations, press feedback, reduced motion |
 | [`canon/typography.md`](canon/typography.md) | Hierarchy, scale, 11px floor, tracking, fonts, diacritics |
-| [`canon/color.md`](canon/color.md) | OKLCH, 60/30/10, neutrals, depth strategy, dark mode, semantics |
+| [`canon/color.md`](canon/color.md) | OKLCH, 60/30/10, neutrals, depth strategy, dark mode, semantics; where the eye goes first: quiet ground, one accent, colour script of a clip |
 | [`canon/spacing-8pt.md`](canon/spacing-8pt.md) | 8pt grid, proximity, whitespace, radius, hit targets |
 | [`canon/copy.md`](canon/copy.md) | Clear-before-clever, banned openings, errors, em-dash rule |
 | [`canon/honesty.md`](canon/honesty.md) | State = mark + text; signals not verdicts; no dead controls |
