@@ -1,0 +1,61 @@
+# Canon: AI in a small firm, and AI that answers from the law
+
+> Owner, 31 Dec 2026, on screenshots of a LinkedIn post and a TikTok with prompts: "Consulta-le, vezi dacă ne ajută cu
+> ceva, eventual fă și research" (look at them, see whether they help us, research if needed). Agent teams:
+> [`agents.md`](agents.md). Funding calls: [`funding.md`](funding.md).
+
+## Before quoting an AI adoption figure
+
+Three true figures describe the same country in the same year. Name the definition next to the number.
+
+| Figure for Romania | What it counts | Source |
+|---|---|---|
+| 61.7% | firms with 10+ employees where anyone uses AI in any form; 13.5% regularly, 3.3% built into processes | Edge Institute and Concordia, 1,003 firms, 30 Jun to 28 Jul 2026 [1] |
+| 12.0% (EU 32.5%) | firms with 10+ employees using at least one AI technology on a fixed list, 2026 | Eurostat, 15 Dec 2026 [2] |
+| 5.2% (EU 20.0%) | the same Eurostat question, 2025 | Eurostat [2][3] |
+
+- **A viral post ages in weeks.** The one we checked said Romania is at "about a quarter" of the EU rate. True for 2025
+  (5.2 against 20.0), no longer for 2026 (12.0 against 32.5, over a third).
+- **Find the survey behind the post, then check each sentence.** The post joined "60% of firms" to "employees use
+  personal accounts". We did not find that second claim in the parts of the survey we read. The nearest figure is about
+  employees, not Romanian firms: 67% of those using AI at work do so from non-corporate accounts (Verizon 2026, read
+  only in the press [4]).
+
+## Staff using AI on their own accounts
+
+74% of firms in the survey have no rule at all for responsible use [1]. A ban without an alternative hides the habit.
+One page is enough:
+
+1. **What never goes in:** identity documents, personal numbers, salaries, client files, contracts, passwords, keys.
+2. **Which tool, on which account:** the firm's account, named. Without one, people use their own.
+3. **Who checks the result** before it reaches a client or an authority.
+
+## An assistant that answers from the law
+
+General model plus indexed text, with only the retrieved articles allowed as citations. The weak link is the search,
+so test the search alone, without the model.
+
+- **One query per question, never one query for all of them.** Joining the clauses and cutting the text at a fixed length
+  searches only the first one or two. Our probe, 12 clauses against 2,032 articles: with six clauses at once, 11% had a
+  right article among the results; searched one by one, within the right law only, 76%.
+- **Search only the law that governs the case.** Sister laws share their wording and push the right one off the list.
+- **Plain full-text ranking favours very long texts.** An annex of 165,000 characters ranked second for a short query.
+  Divide by the logarithm of the length; dividing by the length itself found nothing.
+- **Show as sources only what the text cites,** not everything the search returned.
+- **Write the expected articles down before the first run.** Our figures come from 12 clauses written by us, with the
+  settings chosen on the same 12: repeat on real clauses before publishing a number.
+
+## Prompt lists from social media
+
+Keep one habit: measure, find the actual bottleneck, change it, measure again. Skip "act as a senior architect, refactor
+everything" and "swarm this task": both spend a lot and change what already works. Split a file when a task takes you
+there anyway.
+
+## Sources
+
+Read on 31 December 2026.
+
+1. Edge Institute, *Artificial Intelligence in Romanian Companies*, resources.edgeinstitute.ro/en/artificial-intelligence-in-romanian-companies
+2. Eurostat, *1 in 3 EU businesses used AI in 2026*, 15 Dec 2026, ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2
+3. Eurostat API, dataset isoc_eb_ai, E_AI_TANY, 10+ employees
+4. Verizon DBIR 2026, quoted by economica.net (a paid article by Adfaber); the report itself was not read
