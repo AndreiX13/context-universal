@@ -26,8 +26,12 @@
 
 1. A migration that runs in a transaction at start-up must not build a large index: the service stays down until it ends.
 2. Build it before the release, at night, one at a time, with `CREATE INDEX CONCURRENTLY`. The migration then finds it.
-3. Check free disk first. Run `EXPLAIN` again; an index the planner ignores is removed, not shipped.
-4. Reading production to measure and changing it are two separate approvals.
+3. Before that night, prove the planner will choose the new index. Fill a local database with a million invented rows, the old indexes and the
+   live cost settings, then `EXPLAIN` the real queries. Ours still chose the old text index: the filter matched it too. Adding `|| ''` to
+   the filtered expression keeps the old index out. Small test tables hide this.
+4. Rehearse the night script end to end on a local database, including a lost connection halfway. Give it stop rules: site down, disk, hour.
+5. Check free disk first. Run `EXPLAIN` again; an index the planner ignores is removed, not shipped.
+6. Reading production to measure and changing it are two separate approvals.
 
 ## 4. Page score 100 (Lighthouse, mobile)
 
