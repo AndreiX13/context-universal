@@ -28,6 +28,16 @@ python tools/verifica-diacritice.py <fonts-directory>
 
 Exits non-zero if any glyph is missing — CI-friendly. Run it whenever a brand font changes.
 
+## `privire.py`
+
+Shows where the eye goes, for [`canon/color.md`](../canon/color.md): each image next to its one-glance version, or the
+colour script of finished clips. Needs Pillow, numpy, scikit-image; `ffmpeg` from PATH or `FFMPEG=`.
+
+```bash
+python3 tools/privire.py imagini out.jpg posts/*.jpg --cols 3
+python3 tools/privire.py clip out.png clips/*.mp4 --accent C0392B
+```
+
 ## `verifica-slop.mjs` **[RO]**
 
 Counts the AI tells that can be counted in a project's sources, against the owner's rules in
