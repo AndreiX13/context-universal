@@ -36,14 +36,35 @@ General model plus indexed text, with only the retrieved articles allowed as cit
 so test the search alone, without the model.
 
 - **One query per question, never one query for all of them.** Joining the clauses and cutting the text at a fixed length
-  searches only the first one or two. Our probe, 12 clauses against 2,032 articles: with six clauses at once, 11% had a
-  right article among the results; searched one by one, within the right law only, 76%.
+  searches only the first one or two.
 - **Search only the law that governs the case.** Sister laws share their wording and push the right one off the list.
-- **Plain full-text ranking favours very long texts.** An annex of 165,000 characters ranked second for a short query.
-  Divide by the logarithm of the length; dividing by the length itself found nothing.
-- **Show as sources only what the text cites,** not everything the search returned.
-- **Write the expected articles down before the first run.** Our figures come from 12 clauses written by us, with the
-  settings chosen on the same 12: repeat on real clauses before publishing a number.
+- **Default full-text ranking favours very long texts.** Postgres `ts_rank` ignores length unless told otherwise. BM25,
+  written in plain SQL over a few thousand articles, needed no extension.
+- **People do not use the words of the law.** "10 points per year of experience" shares nothing with the article on
+  award criteria. A short, hand-read map from topic to article found what no ranking could.
+- **A few core articles always go in.** The handful that the authority itself cites most, taken from its decisions.
+- **Strip the portal's amendment notes before cutting the text.** They took 13% of the characters. With the notes gone and
+  2,000 characters per article, the cited paragraph reached the model in 84 of 100 cases, against 57.
+- **Show as sources only what the text cites,** and flag any article it cites that was not on its list. The list gets
+  printed and sent to an authority.
+
+### Test it on decisions, not on your own examples
+
+Published rulings pair a contested clause with the article the authority applied. That is a free answer key.
+
+| Sample | Role | Before | After |
+|---|---|---|---|
+| 12 clauses written by us | first look | 6 of 12 | 11 of 12 |
+| 72 pairs from rulings | tuning | 1 | 47 |
+| 54 pairs | showed the missing topics, so tuning too | 0 | 31 |
+| 54 pairs, untouched | the figure we quote | 0 | 31 (57%, interval 44 to 70%) |
+
+- **Our own examples flattered the old search:** half right on ours, almost nothing on real text.
+- **A sample that changed the design is no longer a check.** Draw a new one.
+- **Test each idea before keeping it.** Picking "the relevant paragraph" by shared words did worse than the first 1,200
+  characters (51 against 57 of 100), so it was dropped.
+- **Say what the test leaves out:** pairs extracted by script carry noise, the governing law was given, and the final text
+  written by the model was not scored.
 
 ## Prompt lists from social media
 
