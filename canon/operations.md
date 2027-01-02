@@ -47,6 +47,20 @@ percentage nobody measures.
     away. Each person keeps a local copy, in case the online one is unreachable [4].
 12. **Error pages belong to the product:** the 404 and the "too many requests" page speak the customer's language.
 
+## When a server runs out of memory (measured 2 Jan 2027, our own incident)
+
+1. **Read two weeks of the memory graph, not the last hour.** Frequent deploys restart the process and hide slow growth.
+   Ours only showed once nothing had been deployed for two days.
+2. **Separate the slope from the jump.** The slope is a cache without a limit; the jump is one job. They add up, and
+   the last job in line gets blamed.
+3. **Match the minute of the jump with the log.** The last line printed before the crash, and the success line that is
+   missing, name the job. Then check what that job was supposed to leave behind: here, two nightly backups were missing.
+4. **"It streams" is a claim to measure.** On Node 24.24.0, `fetch` with a stream as body kept the whole file in memory
+   (597 of 600 MB alive after garbage collection). `https.request` with `pipeline` kept 14 MB.
+5. **Limit caches in bytes, not in keys.** One value can be 8 MB. A key that contains a moving cursor never gets reused,
+   so old entries stay until restart.
+6. **The test measures live memory after garbage collection,** on the real function, and must fail on the old code.
+
 ## How to audit a product against this bar
 
 1. Measure before reading opinions: load times, automated accessibility on phone and desktop, keyboard, forms, error
