@@ -51,6 +51,19 @@ so test the search alone, without the model.
 - **Show as sources only what the text cites,** and flag any article it cites that was not on its list. The list gets
   printed and sent to an authority.
 
+### Measure the error before building the check
+
+On 2 January 2027 we set out to catch wrong legal citations written by a model from memory. On 108 fragments of published
+rulings it cited 78 articles: none was missing from the law, none came from the wrong law, 41 were the very article the
+authority applied, and on 30 it said it did not know.
+
+- **The real errors were in our own fixed texts.** They cited the general procurement law for every procedure, including
+  those under the sectoral law, and applied a turnover cap to concessions, where the law sets none. Check templates first.
+- **The same rule has a different number in each sister law.** Keep one table, read from the law, one column per law.
+- **Do not warn on relevance guessed by search.** It would have flagged about half of the correct citations. Warn only on
+  what is certain: the article or paragraph does not exist, or belongs to another law. Link the rest to the text.
+- **Plant errors and count both sides:** 234 of 234 planted errors caught, 0 false warnings on 156 correct citations.
+
 ### Test it on decisions, not on your own examples
 
 Published rulings pair a contested clause with the article the authority applied. That is a free answer key.
