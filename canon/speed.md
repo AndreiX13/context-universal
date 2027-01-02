@@ -10,6 +10,12 @@
 - One measurement at a time. Two at once measure each other. So do tests or builds running on the same machine.
 - Stay under the site's own rate limit; a 429 page is not a slow page.
 - List every route and screen, then sort by the first-request time. The slowest one is rarely the one people complained about.
+- From a laptop, every trip to the database adds its own delay (ours: 200-260 ms, 10-40 trips per search). The figure that counts is the database
+  time on the first run, and later the time on the live server.
+- **A query cut by a time limit disappears from the sum.** The plan shows only the queries that finished, and the page returns an empty list instead
+  of an error. Look for cancelled statements before writing that a search is fast.
+- Right after a restart the service rebuilds its caches. Wait until the database is quiet, or the "after" figure is worse than real.
+- Take the "before" on the live server too, minutes before the release, with common words as well as rare ones. Rare words were never the problem.
 
 ## 2. Why a query is slow (all found with `EXPLAIN`)
 
@@ -21,6 +27,9 @@
 - **One subquery per row of a list**. Rewrite as one join, and serve the last result while refreshing.
 - **Exact totals are expensive.** Count up to a limit and say "over 1,000".
 - **Vacuum never runs on big tables** at the default 20% threshold, so index-only scans still open the table. Lower it per table.
+- **Ranking people or firms with a common name by a count** stays slow even with a name index: the database counts for thousands of namesakes.
+  Keep a small list of those with many links, refreshed on a schedule. If the list has enough matches, it is the answer. Say how old the count can be.
+- **Ties need a last sort key** (the id). Without it, two correct versions return different rows and the comparison fails.
 
 ## 3. Shipping an index to a live database
 
@@ -30,6 +39,7 @@
    live cost settings, then `EXPLAIN` the real queries. Ours still chose the old text index: the filter matched it too. Adding `|| ''` to
    the filtered expression keeps the old index out. Small test tables hide this.
 4. Rehearse the night script end to end on a local database, including a lost connection halfway. Give it stop rules: site down, disk, hour.
+   Invented rows do not have common names. Repeat the check on the real database, read only, with the most frequent ones.
 5. Check free disk first. Run `EXPLAIN` again; an index the planner ignores is removed, not shipped.
 6. Reading production to measure and changing it are two separate approvals.
 
@@ -49,3 +59,6 @@
 ## 5. Report
 
 Say what was measured, when, on which server, what changed in behaviour (for example prefix match instead of any match), and what was not measured.
+If the approval had a condition ("only if the searches are fast"), read it again before releasing. What stayed slow is said first, and the owner decides.
+
+Tests with a year written in them fail on 1 January. Compute the year, and run the suite with next year's clock before the holidays.
