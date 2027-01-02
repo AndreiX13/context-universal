@@ -40,6 +40,9 @@ so test the search alone, without the model.
 - **Search only the law that governs the case.** Sister laws share their wording and push the right one off the list.
 - **Default full-text ranking favours very long texts.** Postgres `ts_rank` ignores length unless told otherwise. BM25,
   written in plain SQL over a few thousand articles, needed no extension.
+- **Keep the word counts in memory; do not compute them per query.** The plain SQL took 0.8 s on a laptop and 3 to 10 s on
+  the live database. With the counts loaded once and rebuilt only when a law changes, the same eight questions took 0.2
+  to 0.6 s live, with identical scores on 570 queries (2 January 2027). Time the same questions live, before and after.
 - **People do not use the words of the law.** "10 points per year of experience" shares nothing with the article on
   award criteria. A short, hand-read map from topic to article found what no ranking could.
 - **A few core articles always go in.** The handful that the authority itself cites most, taken from its decisions.
