@@ -53,6 +53,13 @@
 - **The placeholder element must be at least as large as the real one,** or the app's version becomes the "largest" and arrives late.
 - **Compare before and after on the same local HTTP/2 server** that answers as the real domain. The final figure comes from the live site:
   three runs, median. 99 and 100 swap on their own.
+- **Measure every template on the live site,** not a sample on a local server. Ours: 30 of 86 pages were 100 locally; live, 13 pages of 110 were 85-94.
+- **The analytics script can enter the first frame by luck.** When it ran before the first paint, the simulated figure went from 0.8 to 1.7 s. Start it with the
+  app, after the first frame; queued events are kept.
+- **Read the tool's own dependency graph before fixing.** A correlation that held in 8 runs out of 8 blamed the stylesheet; the graph named the script.
+- **List the "largest element" candidates with their sizes** (PerformanceObserver) for the server HTML and the app. The server one must win with a margin,
+  since phone fonts differ. Pictures: check the file the phone really picks; 412 px at density 1.75 asks for more than a 640 px file.
+- **Test runs count as visits.** Block the analytics endpoint while measuring.
 - **Do not chase a score against an intended choice.** A sign-in page with `noindex` cannot score 100 for SEO. Say so.
 - **Compare screenshots pixel by pixel.** Speed work must not change the design; the only accepted differences are live values.
 
